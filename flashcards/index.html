@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14543f">
+<title>Flashcards — Créole Madinina</title>
+<style>
+:root{
+  --green:#14543f;--green2:#20765a;--mint:#e4f3eb;--yellow:#f5c451;
+  --sand:#fbf6ec;--paper:#fffefa;--ink:#24332f;--muted:#66766f;
+  --coral:#c45b3c;--viol:#8e24aa;--line:#e5e5d9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+button:focus-visible,a:focus-visible{outline:3px solid #e5a900;outline-offset:3px}
+.topbar{display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:16px 22px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850}
+.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:var(--green);color:var(--yellow);font-size:21px}
+.brand small{display:block;font-size:.72rem;color:var(--muted);font-weight:650}
+.retour{color:var(--green);font-weight:800;text-decoration:none;font-size:.9rem;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px}
+.hero{background:linear-gradient(120deg,#104832,#20765a);color:#fff}
+.hero-inner{max-width:1180px;margin:auto;padding:34px 22px 44px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.hero-txt{flex:1;min-width:250px}
+.eyebrow{display:inline-flex;gap:8px;border:1px solid #ffffff55;background:#ffffff12;border-radius:999px;padding:7px 12px;font-size:.8rem;font-weight:800;letter-spacing:.04em}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.06;letter-spacing:-.04em;margin:14px 0 8px}
+.hero h1 span{color:var(--yellow)}
+.hero p{max-width:560px;color:#e4f3eb;margin:0}
+.hero-img{width:150px;height:150px;object-fit:cover;border-radius:24px;border:4px solid #ffffff44;box-shadow:0 10px 30px #00000033}
+main{max-width:1180px;margin:auto;padding:8px 22px 60px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 6px}
+.filters button{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font-weight:800;color:var(--green);cursor:pointer;font-size:.88rem}
+.filters button.sel{background:var(--green);color:#fff;border-color:var(--green)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 6px;color:var(--muted);font-size:.88rem}
+.meta b{color:var(--green)}
+.stage{display:grid;justify-items:center;padding:10px 0 26px}
+.flash{width:min(520px,100%);perspective:1400px;cursor:pointer}
+.flash-inner{position:relative;width:100%;height:380px;transition:transform .55s;transform-style:preserve-3d}
+.flash.retournee .flash-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 14px 34px #173b2b18;display:flex;flex-direction:column}
+.face.verso{transform:rotateY(180deg)}
+.face .illus{height:200px;object-fit:cover;width:100%}
+.face .corps{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px 24px;gap:10px}
+.tag{font:800 .66rem system-ui;letter-spacing:.12em;text-transform:uppercase;padding:4px 11px;border-radius:999px}
+.tag.salutations{background:var(--mint);color:var(--green)}
+.tag.expressions{background:#f3e5f5;color:var(--viol)}
+.tag.proverbes{background:#fff6dd;color:#b07a00}
+.cr-mot{font-family:Georgia,serif;font-weight:800;font-size:1.7rem;color:var(--coral);letter-spacing:-.01em}
+.fr-trad{font-size:1.25rem;font-weight:750;color:var(--green)}
+.note-mot{font-size:.9rem;color:var(--muted)}
+.aide{font-size:.78rem;color:var(--muted);margin-top:4px}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.controls button,.controls a{border:0;border-radius:12px;padding:11px 20px;font-weight:800;cursor:pointer;font-size:.95rem}
+.btn-nav{background:var(--paper);color:var(--green);border:1.5px solid var(--line)!important}
+.btn-flip{background:var(--yellow);color:#4a3a10}
+.btn-ok{background:var(--green);color:#fff}
+.btn-ok.su{background:#3f8f68}
+.listen{background:var(--mint);color:var(--green);border:1px solid var(--line)!important}
+.note-hon{margin-top:22px;padding:15px 18px;border-left:5px solid var(--yellow);background:#fff9e9;border-radius:0 14px 14px 0;font-size:.9rem}
+footer{background:#18382d;color:#c7d8ce;padding:26px 22px;text-align:center;font-size:.9rem}
+footer a{color:#ffd98a;font-weight:700}
+@media(max-width:600px){.hero{padding-top:24px}.hero-img{width:110px;height:110px}.flash-inner{height:340px}.face .illus{height:160px}}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <div class="brand"><div class="brand-mark">✿</div><div>Créole Madinina<small>Apprendre le kréyol Matinik, ti pa ti pa</small></div></div>
+  <a class="retour" href="../index.html">← Accueil</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-txt">
+      <span class="eyebrow">🃏 RÉVISION TI PA TI PA</span>
+      <h1>Flashcards <span>décorées du pays</span></h1>
+      <p>Colibris, hibiscus, perroquets du pays… retourne chaque carte, dis le mot à voix haute, et coche celles que tu sais. Tes réussites sont gardées dans ton navigateur.</p>
+    </div>
+    <img class="hero-img" src="../img/colibri.jpg" alt="Colibri aquarelle">
+  </div>
+</header>
+
+<main>
+  <div class="filters" id="filtres">
+    <button data-f="toutes" class="sel">🌺 Toutes</button>
+    <button data-f="salutations">👋 Salutations</button>
+    <button data-f="expressions">💬 Expressions</button>
+    <button data-f="proverbes">🌾 Proverbes</button>
+  </div>
+  <div class="meta">
+    <span>Carte <b id="nActuel">1</b> / <b id="nTotal">–</b></span>
+    <span>✔ Réussies : <b id="nSu">0</b></span>
+    <button class="btn-nav" style="border:1.5px solid var(--line);background:var(--paper);border-radius:10px;padding:6px 12px;font-weight:800;cursor:pointer;font-size:.8rem" onclick="raz()" title="Efface les cartes marquées réussies">🧹 Réinitialiser</button>
+  </div>
+
+  <div class="stage">
+    <div class="flash" id="flash" onclick="flip()">
+      <div class="flash-inner">
+        <div class="face recto">
+          <img class="illus" id="imgR" src="../img/hibiscus.jpg" alt="">
+          <div class="corps">
+            <span class="tag" id="tagR">salutations</span>
+            <div class="cr-mot" id="cr">…</div>
+            <div class="aide">👆 Clique pour voir la traduction</div>
+          </div>
+        </div>
+        <div class="face verso">
+          <img class="illus" id="imgV" src="../img/hibiscus.jpg" alt="">
+          <div class="corps">
+            <span class="tag" id="tagV">salutations</span>
+            <div class="fr-trad" id="fr">…</div>
+            <div class="note-mot" id="note"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn-nav" onclick="nav(-1)">← Précédente</button>
+      <button class="btn-flip" onclick="flip()">↺ Retourner</button>
+      <button class="listen" onclick="ecouter()">🔊 Écouter</button>
+      <button class="btn-ok" id="okBtn" onclick="marquer()">✔ Je sais</button>
+      <button class="btn-nav" onclick="melanger()">🔀 Mélanger</button>
+      <button class="btn-nav" onclick="nav(1)">Suivante →</button>
+    </div>
+  </div>
+
+  <div class="note-hon"><strong>🎧 À propos du bouton Écouter :</strong> c'est la voix française de ton navigateur, ralentie — pratique pour mémoriser, mais <b>ce n'est pas une voix martiniquaise authentique</b>. Astuce des anciens : ferme les yeux, dis le mot trois fois, puis retourne la carte.</div>
+  <div class="note-hon" style="border-left-color:#20765a;background:#e4f3eb"><strong>🔗 Pour vérifier un mot :</strong> le dictionnaire en ligne <a href="https://www.potomitan.info/dictionnaire/" target="_blank" rel="noopener" style="font-weight:700">potomitan.info</a> est une référence. Et rien ne remplace une oreille complice sur place.</div>
+</main>
+
+<footer><strong>Créole Madinina · Ti pa ti pa 🌺</strong><br><a href="../index.html">← Retour à l'accueil</a> · <a href="../cours/lecon-01.html">Revoir la leçon 1 →</a></footer>
+
+<script>
+var CARDS=[
+{cr:"Bonjou !",fr:"Bonjour ! (toute la journée)",note:"On passe à « Byenswa » à la tombée du jour.",cat:"salutations",img:"hibiscus"},
+{cr:"Byenswa !",fr:"Bonsoir !",note:"Le salut du soir, tout aussi naturel que Bonjou.",cat:"salutations",img:"plage"},
+{cr:"Sa ou fè ?",fr:"Comment vas-tu ?",note:"La question après le bonjour. Avec respect : « Sa zot fè ? ».",cat:"salutations",img:"colibri"},
+{cr:"Sa i ka di a ?",fr:"Quoi de neuf ?",note:"Plus léger que Sa ou fè. Réponse fréquente : « Anyen non ».",cat:"salutations",img:"perroquet"},
+{cr:"Mwen byen, mèsi.",fr:"Je vais bien, merci.",note:"Attention : pas de « ka » ici. On dit simplement « Mwen byen ».",cat:"salutations",img:"hibiscus"},
+{cr:"Anyen non, é ou mèm ?",fr:"Rien de spécial, et toi ?",note:"La réponse légère à « Sa i ka di a ? ».",cat:"salutations",img:"marche"},
+{cr:"Ki non ou / zot ?",fr:"Comment tu t'appelles / vous appelez-vous ?",note:"« Non » = nom. Zot pour la politesse.",cat:"salutations",img:"colibri"},
+{cr:"Non mwen sé Karin.",fr:"Je m'appelle Karin.",note:"Remplace par ton prénom et c'est ta première présentation !",cat:"salutations",img:"hibiscus"},
+{cr:"Mwen kontan wè zot.",fr:"Ravi·e de vous voir.",note:"La petite phrase qui ouvre tous les sourires.",cat:"salutations",img:"marche"},
+{cr:"ou / zot",fr:"toi (familier) / vous (respect)",note:"Au marché, avec une personne âgée : zot. Entre amis : ou.",cat:"salutations",img:"perroquet"},
+{cr:"Ti pa ti pa",fr:"Petit à petit",note:"Chaque petit pas compte. Presque la devise du pays.",cat:"expressions",img:"colibri"},
+{cr:"Pa ni pwoblem",fr:"Pas de souci",note:"Réponse à un remerciement ou une inquiétude. Une philosophie de vie.",cat:"expressions",img:"plage"},
+{cr:"An nou ay !",fr:"Allons-y !",note:"Pour lancer une sortie, un repas, un projet…",cat:"expressions",img:"marche"},
+{cr:"Kenbe fem !",fr:"Courage, tiens bon !",note:"Très affectueux. À qui traverse une fatigue ou une épreuve.",cat:"expressions",img:"hibiscus"},
+{cr:"An doudou",fr:"Chéri·e",note:"Tendre petit mot pour les gens qu'on aime, amoureux ou enfants.",cat:"expressions",img:"colibri"},
+{cr:"Ka viré-touné",fr:"Ne pas tenir en place / se débrouiller",note:"Bouger dans tous les sens… ou entreprendre mille choses à la fois.",cat:"expressions",img:"perroquet"},
+{cr:"Sé grenn diri ka fè sak diri",fr:"Ce sont les grains de riz qui font le sac de riz",note:"Les petites choses font les grandes. Chaque effort compte.",cat:"proverbes",img:"marche"},
+{cr:"Pa vanté canaval avan mi-carême",fr:"Ne chante pas victoire trop tôt",note:"Attends que la chose soit sûre avant de la célébrer.",cat:"proverbes",img:"plage"},
+{cr:"Ti pa ti pa, zwazo ka fè nich a li",fr:"Petit à petit, l'oiseau fait son nid",note:"La persévérance paie. Brin par brin, on construit du solide.",cat:"proverbes",img:"hibiscus"}
+];
+
+var KEY="madininaFlashcards";
+var su={};
+try{su=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){su={}}
+var filtre="toutes";
+var ordre=[],idx=0;
+
+function cartes(){
+  var l=[];
+  for(var i=0;i<CARDS.length;i++) if(filtre==="toutes"||CARDS[i].cat===filtre) l.push(i);
+  return l;
+}
+function relancer(){
+  ordre=cartes();idx=0;affiche();
+}
+function idCarte(){return CARDS[ordre[idx]].cat+"-"+CARDS[ordre[idx]].cr}
+function compteSu(){
+  var n=0;
+  for(var i=0;i<ordre.length;i++) if(su[CARDS[ordre[i]].cat+"-"+CARDS[ordre[i]].cr]) n++;
+  document.getElementById("nSu").textContent=n;
+}
+function affiche(){
+  if(!ordre.length){relancer();}
+  var c=CARDS[ordre[idx]];
+  document.getElementById("flash").classList.remove("retournee");
+  document.getElementById("cr").textContent=c.cr;
+  document.getElementById("fr").textContent=c.fr;
+  document.getElementById("note").textContent=c.note;
+  var tags=document.querySelectorAll(".tag");
+  for(var t=0;t<tags.length;t++){tags[t].className="tag "+c.cat;tags[t].textContent=c.cat;}
+  document.getElementById("imgR").src="../img/"+c.img+".jpg";
+  document.getElementById("imgV").src="../img/"+c.img+".jpg";
+  document.getElementById("nActuel").textContent=idx+1;
+  document.getElementById("nTotal").textContent=ordre.length;
+  var b=document.getElementById("okBtn");
+  if(su[idCarte()]){b.className="btn-ok su";b.textContent="✔ Connue !";}
+  else{b.className="btn-ok";b.textContent="✔ Je sais";}
+  compteSu();
+}
+function flip(){document.getElementById("flash").classList.toggle("retournee");}
+function nav(d){idx=(idx+d+ordre.length)%ordre.length;affiche();}
+function melanger(){
+  for(var i=ordre.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=ordre[i];ordre[i]=ordre[j];ordre[j]=tmp;}
+  idx=0;affiche();
+}
+function marquer(){
+  var id=idCarte();
+  if(su[id]){delete su[id];}else{su[id]=1;}
+  try{localStorage.setItem(KEY,JSON.stringify(su));}catch(e){}
+  affiche();
+  if(suCartesToutes()){felicitations();}
+}
+function suCartesToutes(){
+  return ordre.length>0 && +document.getElementById("nSu").textContent===ordre.length;
+}
+function felicitations(){
+  alert("Bravo ! Ou konnet tout kat la yo !\nTu connais toutes les cartes de ce paquet. Ti pa ti pa, zwazo ka fè nich a li 🌺");
+}
+function ecouter(){
+  var c=CARDS[ordre[idx]];
+  if(!("speechSynthesis" in window))return;
+  var u=new SpeechSynthesisUtterance(c.cr);
+  u.lang="fr-FR";u.rate=.8;
+  window.speechSynthesis.cancel();window.speechSynthesis.speak(u);
+}
+function raz(){
+  su={};
+  try{localStorage.setItem(KEY,"{}");}catch(e){}
+  affiche();
+}
+document.getElementById("filtres").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  var bs=this.querySelectorAll("button");
+  for(var i=0;i<bs.length;i++)bs[i].classList.remove("sel");
+  b.classList.add("sel");
+  filtre=b.dataset.f;
+  relancer();
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="ArrowRight")nav(1);
+  else if(e.key==="ArrowLeft")nav(-1);
+  else if(e.key===" "){e.preventDefault();flip();}
+});
+relancer();
+</script>
+</body>
+</html>
