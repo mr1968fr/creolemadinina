@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14543f">
+<title>Conjugaison : ka, té, kay, ké — Créole Madinina</title>
+<style>
+:root{
+  --green:#14543f;--green2:#20765a;--mint:#e4f3eb;--yellow:#f5c451;
+  --sand:#fbf6ec;--paper:#fffefa;--ink:#24332f;--muted:#66766f;
+  --coral:#c45b3c;--line:#e5e5d9;--shadow:0 12px 32px #173b2b12;--radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #e5a900;outline-offset:3px}
+.topbar{display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:16px 22px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850}
+.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:var(--green);color:var(--yellow);font-size:21px}
+.brand small{display:block;font-size:.72rem;color:var(--muted);font-weight:650}
+.retour{color:var(--green);font-weight:800;text-decoration:none;font-size:.9rem;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#104832,#20765a);color:#fff}
+.hero-inner{max-width:1180px;margin:auto;padding:40px 22px 52px}
+.eyebrow{display:inline-flex;gap:8px;border:1px solid #ffffff55;background:#ffffff12;border-radius:999px;padding:7px 12px;font-size:.8rem;font-weight:800;letter-spacing:.04em}
+.hero h1{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.04;letter-spacing:-.05em;margin:16px 0 10px}
+.hero h1 span{color:var(--yellow)}
+.hero p{max-width:640px;color:#e4f3eb;font-size:1.05rem;margin:0}
+main{max-width:1180px;margin:auto;padding:8px 22px 60px}
+.section-head{margin:36px 0 16px}
+.section-head h2{font-size:clamp(1.4rem,3vw,1.9rem);margin:0;letter-spacing:-.03em}
+.section-head p{margin:5px 0 0;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 5px 15px #173b2b08}
+.card .son{display:inline-block;background:var(--green);color:#fff;font-weight:900;border-radius:10px;padding:5px 12px;font-size:1.1rem}
+.card .comme{margin:8px 0 2px;font-size:.95rem}
+.card .comme b{color:var(--coral)}
+.card .ex{font-size:.86rem;color:var(--muted)}
+.card .ex b{color:var(--green);font-size:.95rem}
+.listen{margin-top:10px;border:1px solid var(--line);background:var(--mint);color:var(--green);border-radius:10px;padding:8px 13px;font-weight:800;font-size:.85rem;cursor:pointer}
+.listen:hover{background:#d5ecdf}
+.note{margin-top:18px;padding:16px 18px;border-left:5px solid var(--yellow);background:#fff9e9;border-radius:0 14px 14px 0;font-size:.92rem;line-height:1.6}
+.note strong{display:block;margin-bottom:3px}
+.tip{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.tip .ico{font-size:1.5rem}
+.tip p{margin:0;line-height:1.6}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td,th{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top;text-align:left}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--green)}
+.conju{background:linear-gradient(120deg,#0f3d2d,#1c6b50);color:#fff;border-radius:22px;padding:24px;margin:8px 0 12px}
+.conju h3{margin:0 0 14px;font-size:1.25rem;color:var(--yellow)}
+.conju .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.conju label{font-size:.8rem;font-weight:800;color:#bfe3d2;display:block;margin-bottom:4px}
+.conju select{font:700 1rem system-ui;border-radius:10px;border:1px solid #ffffff44;background:#0c2f22;color:#fff;padding:10px 12px}
+.conju .chk{display:flex;align-items:center;gap:8px;font:700 .9rem system-ui;color:#bfe3d2;margin-top:22px}
+.conju .chk input{width:18px;height:18px;accent-color:var(--yellow)}
+.sortie{background:#082a1e;border:1px dashed #4b8a6f;border-radius:14px;padding:18px;text-align:center}
+.sortie .cr{font:900 clamp(1.3rem,3.4vw,1.9rem) system-ui;color:var(--yellow);letter-spacing:.01em}
+.sortie .fr{font:600 .95rem system-ui;color:#bfe3d2;margin-top:6px}
+.q{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--green2)}
+.choix button.bien{background:#dff2e6;border-color:var(--green2);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--green);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--yellow);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--green);color:#fff;font-weight:800;cursor:pointer}
+footer{background:#18382d;color:#c7d8ce;padding:26px 22px;text-align:center;font-size:.9rem}
+footer a{color:#ffd98a;font-weight:700}
+@media(max-width:850px){.grid3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid3,.grid2{grid-template-columns:1fr}.hero-inner{padding:30px 17px 40px}}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <div class="brand"><div class="brand-mark">✿</div><div>Créole Madinina<small>Apprendre le kréyol Matinik, ti pa ti pa</small></div></div>
+  <a class="retour" href="../index.html">← Accueil</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">⏳ UNE MACHINE À VOYAGER DANS LE TEMPS</span>
+    <h1>Le verbe ne change jamais :<br><span>ce sont les petits mots qui voyagent.</span></h1>
+    <p>Bonne nouvelle : en créole martiniquais, pas de terminaisons à mémoriser ! <em>palé</em> reste <em>palé</em> pour tout le monde, tout le temps. C'est le petit mot placé devant qui porte le temps : <strong>ka</strong> pour le présent, <strong>té</strong> pour le passé, <strong>kay</strong> pour le futur, <strong>ké</strong> pour le conditionnel… Cette page te fait la machine complète.</p>
+  </div>
+</header>
+
+<main>
+  <!-- ========== 1. PRONOMS ========== -->
+  <section>
+    <div class="section-head">
+      <h2>D'abord : les 6 pronoms</h2>
+      <p>Ils ne changent jamais non plus, ni comme sujet ni comme objet. Tu les connais déjà depuis la leçon 1.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><span class="son">mwen</span><div class="comme">je / moi</div><div class="ex">ex. <b>Mwen</b> ka palé · vé <b>mwen</b> (moi aussi)</div></div>
+      <div class="card"><span class="son">ou</span><div class="comme">tu / toi</div><div class="ex">ex. <b>Ou</b> ka manjé · koté <b>ou</b> fèt ?</div></div>
+      <div class="card"><span class="son">i</span><div class="comme">il / elle</div><div class="ex">ex. <b>I</b> ka travay · <b>i</b> byen ?</div></div>
+      <div class="card"><span class="son">nou</span><div class="comme">nous</div><div class="ex">ex. <b>Nou</b> ka alé · an <b>nou</b> ay !</div></div>
+      <div class="card"><span class="son">zot</span><div class="comme">vous (respect ou pluriel)</div><div class="ex">ex. <b>Zot</b> ka vini · mèsi a <b>zot</b></div></div>
+      <div class="card"><span class="son">yo</span><div class="comme">ils / elles</div><div class="ex">ex. <b>Yo</b> ka chanté · ba <b>yo</b> sa</div></div>
+    </div>
+  </section>
+
+  <!-- ========== 2. KA ========== -->
+  <section>
+    <div class="section-head">
+      <h2>Le présent avec <span style="color:var(--green)">ka</span></h2>
+      <p>Le marqueur du « maintenant » — et des habitudes, parce qu'en créole, « je mange » et « je suis en train de manger » sont la même chose.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><span class="son">pronom + ka + verbe</span>
+        <div class="comme"><b>Mwen ka palé.</b> = je parle / je suis en train de parler</div>
+        <div class="ex">Man Tine <b>ka</b> vann mango. · Nou <b>ka</b> chanté sanmdi.</div>
+        <button class="listen" onclick="say('Mwen ka palé. Nou ka chanté.')">🔊 Écouter</button>
+      </div>
+      <div class="card"><span class="son">apwé = en train de</span>
+        <div class="comme"><b>Mwen apwé manjé.</b> = je suis en train de manger (insiste sur l'instant)</div>
+        <div class="ex">Pa di mwen ! Mwen <b>apwé</b> domi !</div>
+        <button class="listen" onclick="say('Mwen apwé manjé')">🔊 Écouter</button>
+      </div>
+    </div>
+    <div class="note"><strong>⚠ Le piège numéro 1 (leçon 1 déjà) :</strong>on ne dit jamais <em>mwen ka byen</em> : <b>byen</b> n'est pas un verbe d'action, donc on dit simplement <b>Mwen byen.</b> — Même histoire avec les états : <b>Mwen malad</b>, <b>I kontan</b>. Le ka ne vient taquiner que les verbes d'action.</div>
+  </section>
+
+  <!-- ========== 3. TÉ ========== -->
+  <section>
+    <div class="section-head">
+      <h2>Le passé avec <span style="color:var(--green)">té</span></h2>
+      <p>Deux petites lettres et on retourne hier. Pour le passé en cours, té s'associe à ka.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><span class="son">pronom + té + verbe</span>
+        <div class="comme"><b>Mwen té palé.</b> = j'ai parlé / je parlais</div>
+        <div class="ex">Mwen <b>té</b> o mache yè. · I <b>té</b> malad sémain pase a.</div>
+        <button class="listen" onclick="say('Mwen té o mache yè')">🔊 Écouter</button>
+      </div>
+      <div class="card"><span class="son">té + ka = imparfait</span>
+        <div class="comme"><b>Mwen té ka manjé.</b> = j'étais en train de manger / je mangeais</div>
+        <div class="ex">I <b>té ka</b> fè soley yè. · Nou <b>té ka</b> chanté an tan lontan.</div>
+        <button class="listen" onclick="say('Nou té ka chanté')">🔊 Écouter</button>
+      </div>
+      <div class="card"><span class="son">sotè = venir de</span>
+        <div class="comme"><b>Mwen sotè rivé.</b> = je viens d'arriver (passé tout frais)</div>
+        <div class="ex">I <b>sotè</b> vann tout mango a li. — il vient de tout vendre !</div>
+        <button class="listen" onclick="say('Mwen sotè rivé')">🔊 Écouter</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. KAY ========== -->
+  <section>
+    <div class="section-head">
+      <h2>Le futur avec <span style="color:var(--green)">kay</span></h2>
+      <p>Le marqueur du « bientôt » : annoncer, promettre, prévoir.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><span class="son">pronom + kay + verbe</span>
+        <div class="comme"><b>Mwen kay vini.</b> = je viens demain / je viendrai</div>
+        <div class="ex">Denmen mwen <b>kay</b> ni fig. · Sémain pwochen a, nou <b>kay</b> alé lanplaj.</div>
+        <button class="listen" onclick="say('Mwen kay vini denmen')">🔊 Écouter</button>
+      </div>
+      <div class="card"><span class="son">té + kay = allait…</span>
+        <div class="comme"><b>I té kay vini.</b> = il/elle allait venir (le futur vu d'hier)</div>
+        <div class="ex">Mwen <b>té kay</b> alé, mè lapli ka tonbé. — j'allais y aller, mais il pleut.</div>
+        <button class="listen" onclick="say('I té kay vini')">🔊 Écouter</button>
+      </div>
+    </div>
+    <div class="note"><strong>💡 Un truc de famille :</strong>tu entendras aussi <em>kay allé</em> pour « partir » (Mwen kay allé = je vais y aller / j'y vais). Ne le confonds pas avec <b>alé</b> tout seul, qui veut juste dire « aller ».</div>
+  </section>
+
+  <!-- ========== 5. KÉ ========== -->
+  <section>
+    <div class="section-head">
+      <h2>Le conditionnel avec <span style="color:var(--green)">ké</span></h2>
+      <p>Le marqueur de la douceur et du « si » : ce que tu aimerais, demanderais poliment, ferais dans un monde parfait.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><span class="son">pronom + ké + verbe</span>
+        <div class="comme"><b>Mwen ké alé.</b> = j'irais · <b>I ké chanté.</b> = il chanterait</div>
+        <div class="ex">Si i té la, nou <b>ké</b> byen ri !</div>
+        <button class="listen" onclick="say('Mwen ké alé lanjel')">🔊 Écouter</button>
+      </div>
+      <div class="card"><span class="son">ké = politesse maison</span>
+        <div class="comme"><b>Mwen ké ni…</b> = je voudrais (au marché, ça fait toute la différence !)</div>
+        <div class="ex">Mwen <b>ké ni</b> dé mango, souplé. · Zot <b>ké</b> sivi mwen ?</div>
+        <button class="listen" onclick="say('Mwen ké ni dé mango, souplé')">🔊 Écouter</button>
+      </div>
+      <div class="card"><span class="son">fòk = il faut</span>
+        <div class="comme"><b>Fòk nou pati.</b> = il faut qu'on parte (l'obligation, sans conjugaison non plus !)</div>
+        <div class="ex">Fòk ou di mwen vèveté-a. — il faut que tu me dises la vérité.</div></div>
+    </div>
+  </section>
+
+  <!-- ========== 6. NÉGATION ========== -->
+  <section>
+    <div class="section-head">
+      <h2>La négation : <span style="color:var(--green)">pa</span> avant tout le monde</h2>
+      <p>« Pas » se met simplement au début — les marqueurs restent sagement derrière, dans l'ordre.</p>
+    </div>
+    <div class="card">
+      <table>
+        <tr><td class="cr">Mwen pa sav.</td><td>je ne sais pas (leçon 1 déjà !)</td></tr>
+        <tr><td class="cr">I pa ka manjé.</td><td>il ne mange pas</td></tr>
+        <tr><td class="cr">Nou pa té vini.</td><td>nous ne sommes pas venus</td></tr>
+        <tr><td class="cr">Yo pa kay alé.</td><td>ils n'iront pas</td></tr>
+        <tr><td class="cr">Zot pa ké ri.</td><td>vous ne ririez pas</td></tr>
+        <tr><td class="cr">Mwen poko manjé.</td><td>je n'ai pas encore mangé (<b>poko</b> = pas encore)</td></tr>
+      </table>
+    </div>
+    <div class="note"><strong>⚠ Ordre à retenir :</strong><em>pronom → pa → marqueur → verbe</em>. Comme un train : les wagons ne se dédoublent jamais. <em>Mwen · pa · té · vini.</em></div>
+  </section>
+
+  <!-- ========== 7. IMPÉRATIF ========== -->
+  <section>
+    <div class="section-head">
+      <h2>L'impératif : le verbe tout nu</h2>
+      <p>Pour donner un ordre ou une invitation : pas de pronom, pas de marqueur — juste le verbe, avec le sourire.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><span class="son">verbe seul</span>
+        <div class="comme"><b>Alé !</b> = vas-y ! · <b>Vini !</b> = viens ! · <b>Domi !</b> = dors !</div>
+        <div class="ex">Kenbe fem ! — courage ! (déjà croisé en prononciation)</div></div>
+      <div class="card"><span class="son">an nou + verbe</span>
+        <div class="comme"><b>An nou alé !</b> = allons-y ! · <b>An nou chanté !</b> = chantons !</div>
+        <div class="ex">An nou ay o mache ! — allons au marché !</div></div>
+    </div>
+  </section>
+
+  <!-- ========== 8. CONJUGUEUR ========== -->
+  <section>
+    <div class="section-head">
+      <h2>Le conjugueur du pays</h2>
+      <p>Choisis un pronom, un marqueur, un verbe — la phrase se construit toute seule, avec sa traduction. Teste la négative aussi !</p>
+    </div>
+    <div class="conju">
+      <h3>🧪 Atelier conjugaison</h3>
+      <div class="row">
+        <div><label for="pro">Pronom</label>
+          <select id="pro">
+            <option value="0">mwen (je)</option><option value="1">ou (tu)</option><option value="2">i (il / elle)</option>
+            <option value="3">nou (nous)</option><option value="4">zot (vous)</option><option value="5">yo (ils / elles)</option>
+          </select></div>
+        <div><label for="mar">Marqueur</label>
+          <select id="mar">
+            <option value="ka">ka — présent</option>
+            <option value="te">té — passé</option>
+            <option value="teka">té ka — imparfait / passé en cours</option>
+            <option value="kay">kay — futur</option>
+            <option value="tekay">té kay — futur vu d'hier (« allait… »)</option>
+            <option value="ke">ké — conditionnel</option>
+            <option value="apwe">apwé — en train de, tout de suite</option>
+            <option value="poko">poko — pas encore</option>
+          </select></div>
+        <div><label for="ver">Verbe</label>
+          <select id="ver">
+            <option value="0">palé (parler)</option><option value="1">manjé (manger)</option><option value="2">alé (aller)</option>
+            <option value="3">vini (venir)</option><option value="4">fè (faire)</option><option value="5">ni (avoir)</option>
+            <option value="6">domi (dormir)</option><option value="7">chanté (chanter)</option>
+          </select></div>
+        <label class="chk"><input type="checkbox" id="neg"> à la négative (pa)</label>
+      </div>
+      <div class="sortie">
+        <div class="cr" id="outCr">Mwen ka palé.</div>
+        <div class="fr" id="outFr">je parle / je suis en train de parler</div>
+      </div>
+      <p style="margin:12px 0 0;font-size:.82rem;color:#bfe3d2">Traduction française indicative, générée par la machine de la page — la voix et les nuances viendront des enregistrements authentiques. 🌺</p>
+    </div>
+  </section>
+
+  <!-- ========== 9. QUIZ ========== -->
+  <section>
+    <div class="section-head">
+      <h2>Mini-quiz : as-tu les marqueurs en poche ?</h2>
+      <p>6 questions, explications à la clé.</p>
+    </div>
+    <div id="quiz"></div>
+    <div class="score" id="score"></div>
+    <button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+    <div class="note"><strong>Une langue vivante mérite des sources vivantes.</strong>Les marqueurs présentés ici sont ceux du créole martiniquais courant tels qu'on les apprend aujourd'hui (ka · té · kay · ké · apwé · pa / poko). Guadeloupe et créoles voisins emploient d'autres petites formes (<em>pral</em>, <em>téké</em>…) : chaque île chante différemment. Formulations à faire valider par une personne compétente, comme toujours sur ce site.</div>
+  </section>
+</main>
+
+<footer><strong>Créole Madinina · Ti pa ti pa 🌺</strong><br><a href="../index.html">← Retour à l'accueil</a> · <a href="../cours/">Les leçons →</a></footer>
+
+<script>
+function say(texte){
+  if(!("speechSynthesis" in window))return;
+  var u=new SpeechSynthesisUtterance(texte);
+  u.lang="fr-FR";u.rate=.82;
+  window.speechSynthesis.cancel();window.speechSynthesis.speak(u);
+}
+
+/* ===== conjugueur ===== */
+var PRO=["mwen","ou","i","nou","zot","yo"], PROF=["je","tu","il","nous","vous","ils"];
+/* pour chaque verbe : [créole, infinitif fr, présent(6), imparfait(6), futur(6), cond(6), passé composé : auxiliaire+pp] */
+var VRB=[
+ {cr:"palé",inf:"parler",pres:["parle","parles","parle","parlons","parlez","parlent"],imp:["parlais","parlais","parlait","parlions","parliez","parlaient"],fut:["parlerai","parleras","parlera","parlerons","parlerez","parleront"],cond:["parlerais","parlerais","parlerait","parlerions","parleriez","parleraient"],aux:"avoir",pp:"parlé"},
+ {cr:"manjé",inf:"manger",pres:["mange","manges","mange","mangeons","mangez","mangent"],imp:["mangeais","mangeais","mangeait","mangions","mangiez","mangeaient"],fut:["mangerai","mangeras","mangera","mangerons","mangerez","mangeront"],cond:["mangerais","mangerais","mangerait","mangerions","mangeriez","mangeraient"],aux:"avoir",pp:"mangé"},
+ {cr:"alé",inf:"aller",pres:["vais","vas","va","allons","allez","vont"],imp:["allais","allais","allait","allions","alliez","allaient"],fut:["irai","iras","ira","irons","irez","iront"],cond:["irais","irais","irait","irions","iriez","iraient"],aux:"être",pp:"allé(e)"},
+ {cr:"vini",inf:"venir",pres:["viens","viens","vient","venons","venez","viennent"],imp:["venais","venais","venait","venions","veniez","venaient"],fut:["viendrai","viendras","viendra","viendrons","viendrez","viendront"],cond:["viendrais","viendrais","viendrait","viendrions","viendriez","viendraient"],aux:"être",pp:"venu(e)"},
+ {cr:"fè",inf:"faire",pres:["fais","fais","fait","faisons","faites","font"],imp:["faisais","faisais","faisait","faisions","faisiez","faisaient"],fut:["ferai","feras","fera","ferons","ferez","feront"],cond:["ferais","ferais","ferait","ferions","feriez","feraient"],aux:"avoir",pp:"fait"},
+ {cr:"ni",inf:"avoir",pres:["ai","as","a","avons","avez","ont"],imp:["avais","avais","avait","avions","aviez","avaient"],fut:["aurai","auras","aura","aurons","aurez","auront"],cond:["aurais","aurais","aurait","aurions","auriez","auraient"],aux:"avoir",pp:"eu"},
+ {cr:"domi",inf:"dormir",pres:["dors","dors","dort","dormons","dormez","dorment"],imp:["dormais","dormais","dormait","dormions","dormiez","dormaient"],fut:["dormirai","dormiras","dormira","dormirons","dormirez","dormiront"],cond:["dormirais","dormirais","dormirait","dormirions","dormiriez","dormiraient"],aux:"avoir",pp:"dormi"},
+ {cr:"chanté",inf:"chanter",pres:["chante","chantes","chante","chantons","chantez","chantent"],imp:["chantais","chantais","chantait","chantions","chantiez","chantaient"],fut:["chanterai","chanteras","chantera","chanterons","chanterez","chanteront"],cond:["chanterais","chanterais","chanterait","chanterions","chanteriez","chanteraient"],aux:"avoir",pp:"chanté"}
+];
+var ETRE=["suis","es","est","sommes","êtes","sont"],ALLER=["vais","vas","va","allons","allez","vont"],ALLIMP=["allais","allais","allait","allions","alliez","allaient"];
+var NEGA=["je n'ai pas","tu n'as pas","il n'a pas","nous n'avons pas","vous n'avez pas","ils n'ont pas"],
+    NEGE=["je ne suis pas","tu n'es pas","il n'est pas","nous ne sommes pas","vous n'êtes pas","ils ne sont pas"],
+    POSA=["j'ai","tu as","il a","nous avons","vous avez","ils ont"],
+    POSE=["je suis","tu es","il est","nous sommes","vous êtes","ils sont"];
+function S(p,w){return (p===0&&/^[aâeéèêiîoôuû]/.test(w))?"j'"+w:PROF[p]+" "+w}
+function N(p,w){return /^[aâeéèêiîoôuû]/.test(w)?PROF[p]+" n'"+w:S(p,"ne "+w)}
+
+function conj(){
+  var p=+document.getElementById("pro").value,
+      m=document.getElementById("mar").value,
+      v=VRB[+document.getElementById("ver").value],
+      ng=document.getElementById("neg").checked;
+  /* créole */
+  var map={ka:"ka",te:"té",teka:"té ka",kay:"kay",tekay:"té kay",ke:"ké",apwe:"apwé",poko:"poko"};
+  var phraseCr;
+  if(m==="poko"){phraseCr=PRO[p]+" poko "+v.cr+"."+(ng?" (pa déjà dedans — poko dit « pas encore » 😉)":"")}
+  else{phraseCr=PRO[p]+(ng?" pa ":" ")+map[m]+" "+v.cr+"."}
+  /* français */
+  var fr,
+      pres = ng?N(p,v.pres[p]+" pas"):S(p,v.pres[p]),
+      impf = ng?N(p,v.imp[p]+" pas"):S(p,v.imp[p]),
+      fut  = ng?N(p,v.fut[p]+" pas"):S(p,v.fut[p]),
+      cond = ng?N(p,v.cond[p]+" pas"):S(p,v.cond[p]),
+      part = ng?"pas en train de "+v.inf:S(p,ETRE[p])+" en train de "+v.inf,
+      pca  = (v.aux==="être"?(ng?NEGE:POSE):(ng?NEGA:POSA))[p]+" "+v.pp,
+      fpa  = (ng?N(p,ALLER[p]+" pas"):S(p,ALLER[p]))+" "+v.inf;
+  switch(m){
+    case "ka": fr=pres+" / "+part;break
+    case "te": fr=pca+" · ou "+impf;break
+    case "teka": fr=impf+" / "+part;break
+    case "kay": fr=fut+" / "+fpa;break
+    case "tekay": fr=(ng?N(p,ALLIMP[p]+" pas"):S(p,ALLIMP[p]))+" "+v.inf+" (« futur vu d'hier »)";break
+    case "ke": fr=cond;break
+    case "apwe": fr=part;break
+    case "poko": fr=(v.aux==="être"?NEGE:NEGA)[p]+" encore "+v.pp;break
+  }
+  document.getElementById("outCr").textContent=phraseCr;
+  document.getElementById("outFr").textContent=fr;
+}
+document.getElementById("pro").onchange=conj;document.getElementById("mar").onchange=conj;
+document.getElementById("ver").onchange=conj;document.getElementById("neg").onchange=conj;
+conj();
+
+/* ===== quiz ===== */
+var Q=[
+ {q:"« Mwen ka manjé » peut vouloir dire…",c:["j'ai mangé","je mange / je suis en train de manger","je mangerai"],a:1,why:"ka couvre le présent et le progressif — le contexte tranche."},
+ {q:"Pour raconter ce qui s'est passé hier, le marqueur est…",c:["kay","ké","té"],a:2,why:"té marque le passé : Mwen té o mache yè."},
+ {q:"« I té ka fè soley yè » correspond à…",c:["il faisait beau hier","il fera beau demain","il ferait beau si…"],a:0,why:"té + ka = passé en cours, notre imparfait."},
+ {q:"Pour annoncer « je viendrai demain » on dit…",c:["Mwen té vini demen","Mwen kay vini denmen","Mwen ké vini denmen"],a:1,why:"kay = futur proche. Et demen, pas denmen au sens strict ? Les deux s'entendent : la page garde demen comme à la leçon 3."},
+ {q:"Au marché, « Mwen ké ni dé mango, souplé » veut dire…",c:["je vais prendre deux mangues","j'ai voulu deux mangues","je voudrais deux mangues, s'il vous plaît"],a:2,why:"ké = conditionnel : parfait pour la politesse."},
+ {q:"Quelle phrase est BIEN construite ?",c:["Mwen té manjé pa","Mwen pa kay alé","Mwen kay pa alé té"],a:1,why:"Ordre du train : pronom → pa → marqueur → verbe. Mwen · pa · kay · alé."}
+];
+var rep=new Array(Q.length).fill(-1);
+function draw(){
+  var h="";
+  for(var i=0;i<Q.length;i++){
+    h+='<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls="";if(rep[i]>=0){if(j===Q[i].a)cls=" bien";else if(j===rep[i])cls=" rate"}
+      h+='<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h+='</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0)h+=(rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h+='</div></div>';
+  }
+  document.getElementById('quiz').innerHTML=h;
+  if(rep.indexOf(-1)<0){
+    var s=0;rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent='🏁 Score : '+s+' / '+Q.length+
+      (s===6?' — Parfait ! Ou konjigé kon on gran !':
+       (s>=4?' — Byen ! Relis les marqueurs qui coincent.':' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+  }
+}
+function ch(i,j){if(rep[i]<0){rep[i]=j;draw()}}
+draw();
+</script>
+</body>
+</html>
