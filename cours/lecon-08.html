@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 8 — La semaine passée, la semaine prochaine · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+.step.done{background:#e4f2e5;color:var(--feuille)}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 8 · Progression</div>
+  <h1>La semaine passée, la semaine prochaine</h1>
+  <p>Raconter ce qu'on a fait hier, annoncer ce qu'on fera demain : c'est la vie d'une conversation. On reprend les jours de la leçon 3, on ajoute yè, demen et les deux petits marqueurs magiques — té et kay — et tout s'organise !</p>
+</header>
+
+<!-- BARRE DE PROGRESSION -->
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS DE RÉFÉRENCE ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Rappel express : les 7 jours (leçon 3)</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">lendi · madi · mèkredi · jédi</td><td class="fr">lundi · mardi · mercredi · jeudi</td></tr>
+  <tr><td class="cr">vandredi · sanmdi · dimanch</td><td class="fr">vendredi · samedi · dimanche</td></tr>
+  <tr><td class="cr">Jòdi a sé lendi.</td><td class="fr">Aujourd'hui c'est lundi.</td></tr>
+  <tr><td class="cr">Demen sé madi.</td><td class="fr">Demain c'est mardi.</td></tr>
+  <tr><td class="cr">Yè té dimanch.</td><td class="fr">Hier c'était dimanche.</td></tr>
+</table>
+</div>
+
+<h3>Hier · aujourd'hui · demain</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">yè</td><td class="fr">hier — <em>I té ka fè soley yè.</em> = il a fait beau hier (rappel leçon 4).</td></tr>
+  <tr><td class="cr">jòdi a</td><td class="fr">aujourd'hui — <em>Jòdi a mwen ka travay.</em></td></tr>
+  <tr><td class="cr">demen</td><td class="fr">demain — <em>Demen mwen kay domi.</em></td></tr>
+  <tr><td class="cr">avan yè</td><td class="fr">avant-hier — <em>Avan yè mwen té o mache.</em></td></tr>
+  <tr><td class="cr">apwè demen</td><td class="fr">après-demain — <em>Apwè demen sé jédi.</em></td></tr>
+</table>
+</div>
+
+<h3>Situer la semaine</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">sémain pase a</td><td class="fr">la semaine dernière / passée — <em>Mwen té malad sémain pase a.</em></td></tr>
+  <tr><td class="cr">sémain sa a</td><td class="fr">cette semaine-ci</td></tr>
+  <tr><td class="cr">sémain pwochen a</td><td class="fr">la semaine prochaine — <em>Sémain pwochen a, mwen kay ni fig.</em></td></tr>
+  <tr><td class="cr">sémain / mo / lané</td><td class="fr">semaine / mois / année (pour situer plus loin, on dit <em>mo pwochen</em>, <em>lané pase</em>…)</td></tr>
+</table>
+</div>
+
+<div class="note-warning">
+  <strong>Point de grammaire important — les deux petits marqueurs du temps :</strong>
+
+  • <strong>té</strong> marque le passé : <em>Mwen <b>té</b> o mache yè.</em> = j'étais au marché hier.
+
+  • <strong>kay</strong> annonce le futur (« va », « va faire ») : <em>Mwen <b>kay</b> vini denmen.</em> = je viens demain / je viendrai demain.
+
+  Ces deux lettres changent toute la phrase — le reste ne bouge pas !
+</div>
+
+<div class="note">
+  <strong>Petit mot de Man Tine :</strong> le marché, c'est du lendi o sanmdi. <em>Dimanch matin<button class="jm" data-mot="matin" type="button" aria-label="Écouter matin"></button>, mwen ka domi !</em> — dimanche matin, je dors ! Demande toujours <em>ki lè</em> et <em>alò</em> avant de promettre un rendez-vous.
+</div>
+
+<div class="note">
+  <strong>Ti mot culturel :</strong> <em>fig</em>, en créole, c'est la <b>banane</b> — pas la figue ! <em>Denmen mwen kay ni fig</em> = demain j'aurai des bananes. Et <em>jòdi a</em> peut se rencontrer dans d'autres graphies (<em>jòdlá</em>, <em>an jounen jòdlá</em>) : garde celle de la leçon 3, on reste cohérents.
+</div>
+
+<!-- ========== 2. AVENTURE INTERACTIVE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : Le planning du marché</h3>
+  <p>Tu reviens voir Man Tine, comme promis à la leçon 7. Elle te raconte sa semaine : ce qui s'est passé, ce qui arrive. Écoute bien les marqueurs té et kay !</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Pour parler d'hier, elle place <em>té</em> avant le verbe. <em>Lapli</em> = la pluie, <em>soley</em> = le soleil (rappel leçon 4).
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Konman sémain pase a té fèt, Man Tine ?</span></div>
+    <div><span class="a">Man Tine — Dé jou, lapli té ka tonbé ; mèkredi-a, i té ka fè soley. Yè, mwen té ni mango ja an lo !</span></div>
+    <div><span class="b">Toi — É jòdi a, sé koté mango yo ?</span></div>
+    <div><span class="a">Man Tine — Yo fèmen ! Denmen mwen kay ni nouvo, é fig frè.</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> Pour annoncer la suite, elle passe au <em>kay</em> : à toi de fixer ton retour…
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="a">Man Tine — É alò ou kay tounen ?</span></div>
+    <div><span class="b">Toi — Mwen kay tounen sanmdi pwochen !</span></div>
+    <div><span class="a">Man Tine — Byen kon sa ! Sanmdi a, a dé lè, toulouboutou nou !</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> raconte TA semaine en 3 phrases modèles : <em>Yè, mwen té ……</em> · <em>Jòdi a mwen ka ……</em> · <em>Demen, mwen kay ……</em> — avec tes vraies activités de la leçon 5.</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ACTIVE ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. Répétition à voix haute</h3>
+  <p>Dis chaque phrase 3 fois (lentement → normalement → naturellement) :</p>
+  <ol>
+    <li>Yè té dimanch.</li>
+    <li>Jòdi a sé lendi.</li>
+    <li>Demen sé madi.</li>
+    <li>Mwen té o mache yè.</li>
+    <li>Mwen kay vini denmen.</li>
+    <li>Sémain pwochen a, mwen kay tounen !</li>
+  </ol>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à reconstruire</h3>
+  <p>Remets les mots dans le bon ordre, puis dis-les à voix haute :</p>
+  <p>1. té / Mwen / yè / mache / o / . → <span class="say">………………</span></p>
+  <p>2. kay / Mwen / vini / denmen / . → <span class="say">………………</span></p>
+  <p>3. sé / Jòdi / a / lendi / . → <span class="say">………………</span></p>
+  <p>4. pase / té / Sémain / bel / a / . → <span class="say">………………</span></p>
+  <p style="font-size:.88rem;color:#7d5c66;margin-bottom:0">
+    Réponses : 1. Mwen té o mache yè. · 2. Mwen kay vini denmen. · 3. Jòdi a sé lendi. · 4. Sémain pase a té bel.
+  </p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>Complète sans regarder le cours si possible :</p>
+  <p>1. Hier → <span class="say">………</span></p>
+  <p>2. Après-demain → <span class="say">apwè ………</span></p>
+  <p>3. La semaine prochaine → <span class="say">sémain ……… a</span></p>
+  <p>4. J'étais au marché hier → Mwen <span class="say">………</span> o mache yè</p>
+  <p>5. Je viendrai demain → Mwen <span class="say">………</span> vini denmen</p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS & RÉVISION ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Refaire la liste des jours sans hésiter (leçon 3 validée !)</li>
+    <li>Dire hier (<em>yè</em>), aujourd'hui (<em>jòdi a</em>), demain (<em>demen</em>)</li>
+    <li>Dire avant-hier (<em>avan yè</em>) et après-demain (<em>apwè demen</em>)</li>
+    <li>Situer la semaine (<em>sémain pase a</em> / <em>sa a</em> / <em>pwochen a</em>)</li>
+    <li>Marquer le passé avec <em>té</em> (<em>Mwen té …</em>)</li>
+    <li>Annoncer le futur proche avec <em>kay</em> (<em>Mwen kay …</em>)</li>
+    <li>Te méfier du piège <em>fig</em> = banane !</li>
+  </ul>
+
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  Yè · jòdi a · demen · sémain pase a · sémain pwochen a · Mwen té … · Mwen kay …</p>
+</div>
+
+<footer>
+  Leçon 8 terminée ? Douvan ! Uit leçons, sé on séri bel !
+
+  Prochaine étape : retour à <strong>l'accueil</strong> — expressions & proverbes, flashcards, et les rubriques « à venir » qui grandissent ti pa ti pa.
+
+  Chak jou sé on don. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"« Yè » veut dire…", c:["demain","aujourd'hui","hier"], a:2, why:"Yè = hier. Yè té dimanch."},
+  {q:"Le marqueur « kay » sert à…", c:["annoncer le futur proche (« va »)","raconter le passé","négocier au marché"], a:0, why:"Mwen kay vini denmen = je viens demain / je viendrai."},
+  {q:"« Mwen té o mache yè. » signifie…", c:["Je vais au marché demain","J'étais au marché hier","Je suis au marché en ce moment"], a:1, why:"Té = passé, et yè le confirme."},
+  {q:"« Sémain pwochen a » désigne…", c:["la semaine prochaine","la semaine passée","cette semaine-ci"], a:0, why:"Pwochen = prochain(e). Pase = passé, sa a = …-ci : la logique est régulière !"},
+  {q:"Comment dit-on « après-demain » ?", c:["avan yè","apwè demen","jòdi a"], a:1, why:"Apwè = après. Avan yè, c'est l'inverse : avant-hier."},
+  {q:"« Jòdi a sé vandredi. Demen sé… »", c:["sanmdi","jédi","dimanch"], a:0, why:"Après vandredi vient sanmdi — la liste de la leçon 3 continue à rouler !"}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===6 ? ' — Parfait ! Sémain pase a té bel, sémain pwochen kay sétoub !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('08',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/mots.js"></script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>

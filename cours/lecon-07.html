@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 7 — Poser des questions · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+.step.done{background:#e4f2e5;color:var(--feuille)}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 7 · Progression</div>
+  <h1>Sa, ki, ki jan, alò — Poser des questions</h1>
+  <p>Une question bien posée ouvre toutes les portes d'une conversation. À travers le cours, une petite aventure autour du marché, et la mémorisation habituelle, tu sauras demander quoi, qui, comment, où, quand, combien… et pourquoi !</p>
+</header>
+
+<!-- BARRE DE PROGRESSION -->
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS DE RÉFÉRENCE ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Les petits mots qui interrogent</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">Sa … ?</td><td class="fr">Quoi ? Qu'est-ce que ? — <em>Sa i ka di a ?</em> (quoi de neuf, rappel leçon 1)</td></tr>
+  <tr><td class="cr">Ki moun ?</td><td class="fr">Qui ? (pour une personne) — <em>Sé ki moun la ?</em> = c'est qui, ce monsieur ?</td></tr>
+  <tr><td class="cr">Ki jan … ?</td><td class="fr">Comment ? — <em>Ki jan ou yé ?</em> = comment vas-tu ?</td></tr>
+  <tr><td class="cr">Kilès ?</td><td class="fr">Lequel, laquelle ? — <em>Kilès ou lé ?</em> = lequel veux-tu ?</td></tr>
+  <tr><td class="cr">Koté ?</td><td class="fr">Où ? (rappel leçon 1 : <em>Koté ou fèt ?</em>)</td></tr>
+  <tr><td class="cr">Konben … ?</td><td class="fr">Combien ? (rappel leçon 3 : <em>Konben mango ou lé ?</em>)</td></tr>
+  <tr><td class="cr">Ki lè ?</td><td class="fr">À quelle heure ? (rappel leçon 3)</td></tr>
+  <tr><td class="cr">Alò … ?</td><td class="fr">Quand ? — <em>Alò ou kay vini ?</em> = quand viendras-tu ?</td></tr>
+  <tr><td class="cr">Poutji ?</td><td class="fr">Pourquoi ? — <em>Poutji ou ka ri ?</em> = pourquoi ris-tu ?</td></tr>
+</table>
+</div>
+
+<div class="note-warning">
+  <strong>Point de grammaire important :</strong>
+
+  Pas d'inversion comme en français ! On pose le mot-question d'abord, puis on parle normalement :
+
+  <em>Ki jan</em> + <em>ou</em> + <em>yé</em> → <strong>Ki jan ou yé ?</strong>
+
+  Pour une question qui attend « oui » ou « non », on monte l'intonation, ou on commence par <em>És</em> :
+
+  <strong>És ou lé manjé ?</strong> = est-ce que tu veux manger ?
+</div>
+
+<h3>Répondre sans répéter toute la phrase</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">Wi / Non</td><td class="fr">Oui / Non</td></tr>
+  <tr><td class="cr">Pétèt</td><td class="fr">Peut-être</td></tr>
+  <tr><td class="cr">Mwen pa sav.</td><td class="fr">Je ne sais pas.</td></tr>
+  <tr><td class="cr">Mèsi an lo !</td><td class="fr">Merci beaucoup ! (an lo = beaucoup)</td></tr>
+  <tr><td class="cr">Souplé<button class="jm" data-mot="souple" type="button" aria-label="Écouter souplé"></button></td><td class="fr">S'il te plaît (pour adoucir n'importe quelle demande — rappel leçon 6)</td></tr>
+</table>
+</div>
+
+<div class="note">
+  <strong>Petit mot de Man Tine :</strong> la question la plus utile de toute ta vie de voyageur, c'est <em>« Ki jan »</em> — « comment ». <em>Ki jan sa ka di an kréyol ?</em> = comment ça se dit en créole ? Avec elle, les locuteurs deviennent tes professeurs.
+</div>
+
+<div class="note">
+  <strong>ou</strong> ou <strong>zot</strong>, toujours : avec une personne inconnue ou plus âgée, la question passe par <b>zot</b> — <em>Ki jan zot yé ?</em>, <em>Koté zot fèt ?</em> — exactement comme en français avec « vous ».
+</div>
+
+<!-- ========== 2. AVENTURE INTERACTIVE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : Tu cherches ton chemin près du marché</h3>
+  <p>Tu t'es un peu perdu·e autour des étals. Man Tine te voit tourner en rond. À toi de poser les bonnes questions pour t'en sortir !</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Commence poliment, puis demande « où » avec <em>koté</em>. Un petit <em>souplé</em> adoucit tout.
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Eskizé mwen, souplé… koté sé mango yo ?</span></div>
+    <div><span class="a">Man Tine — O fon mache-a, la-ba ! Sa ou ka chèché égzaktéman ?</span></div>
+    <div><span class="b">Toi — Mwen ka chèché mango ja, souplé.</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> Maintenant, enchaîne avec « combien »… et elle finira peut-être par te demander « quand » tu reviens — prépare déjà la leçon 8 !
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="a">Man Tine — Konben ou lé ?</span></div>
+    <div><span class="b">Toi — Dé kilo, souplé. Kilès sé pli bon ?</span></div>
+    <div><span class="a">Man Tine — Sa-a la ! É alò ou kay tounen ?</span></div>
+    <div><span class="b">Toi — Denmen, sémain pwochen !</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> rejoue la scène en changeant la marchandise (<em>fig</em> la banane, <em>zaboka</em> l'avocat…) et la quantité. Chaque question doit commencer par son petit mot : koté, sa, konben, kilès, alò.</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ACTIVE ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. Répétition à voix haute</h3>
+  <p>Dis chaque question 3 fois (lentement → normalement → naturellement) :</p>
+  <ol>
+    <li>Sa ou lé ?</li>
+    <li>Ki jan ou yé ?</li>
+    <li>Kilès ou lé ?</li>
+    <li>Alò ou kay vini ?</li>
+    <li>Poutji ou ka ri ?</li>
+    <li>És ou lé manjé ?</li>
+  </ol>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à reconstruire</h3>
+  <p>Remets les mots dans le bon ordre, puis dis-les à voix haute :</p>
+  <p>1. yé / Ki / ou / jan / ? → <span class="say">………………</span></p>
+  <p>2. kay / Alò / vini / ou / ? → <span class="say">………………</span></p>
+  <p>3. ou / lé / Sa / ? → <span class="say">………………</span></p>
+  <p>4. ri / Poutji / ka / ou / ? → <span class="say">………………</span></p>
+  <p style="font-size:.88rem;color:#7d5c66;margin-bottom:0">
+    Réponses : 1. Ki jan ou yé ? · 2. Alò ou kay vini ? · 3. Sa ou lé ? · 4. Poutji ou ka ri ?
+  </p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>Complète sans regarder le cours si possible :</p>
+  <p>1. Pour demander « qui ? » (une personne) → <span class="say">……… moun ?</span></p>
+  <p>2. Pour demander « lequel ? » → <span class="say">……… ou lé ?</span></p>
+  <p>3. Pour demander « quand ? » → <span class="say">……… ou kay vini ?</span></p>
+  <p>4. Pour demander « pourquoi ? » → <span class="say">……… ou ka ri ?</span></p>
+  <p>5. Question oui/non : « Tu veux manger ? » → <span class="say">És ou ……… manjé ?</span></p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS & RÉVISION ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Demander « quoi ? » avec <em>Sa … ?</em> et « qui ? » avec <em>Ki moun ?</em></li>
+    <li>Demander « comment ? » avec <em>Ki jan … ?</em> (<em>Ki jan ou yé ?</em>)</li>
+    <li>Demander « lequel ? » avec <em>Kilès ?</em></li>
+    <li>Réutiliser <em>koté</em> (où), <em>konben</em> (combien) et <em>ki lè</em> (quelle heure)</li>
+    <li>Demander « quand ? » avec <em>Alò … ?</em> et « pourquoi ? » avec <em>Poutji ?</em></li>
+    <li>Poser une question oui/non avec l'intonation ou <em>És … ?</em></li>
+    <li>Répondre brièvement : <em>Wi / Non / Pétèt / Mwen pa sav</em></li>
+  </ul>
+
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  Ki jan ou yé ? · Kilès ou lé ? · Alò ou kay vini ? · Poutji ou ka ri ? · És ou lé manjé ?</p>
+</div>
+
+<footer>
+  Leçon 7 terminée ? Ou ka pose kesyon kon on gran !
+
+  Prochaine étape : <strong>Leçon 8 — La semaine passée, la semaine prochaine</strong>
+
+  Ti pa ti pa, zwazo ka fè nich a li. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"Pour demander « comment vas-tu ? » on dit…", c:["Sa ou fè ?","Ki jan ou yé ?","Ki non ou ?"], a:1, why:"Ki jan = comment, et yé = es/est : Ki jan ou yé ?"},
+  {q:"Le petit mot pour demander « quoi ? » est…", c:["Sa","Ki","Alò"], a:0, why:"Sa … ? = quoi / qu'est-ce que, comme dans Sa ou fè ?"},
+  {q:"« Kilès ou lé ? » veut dire…", c:["Combien en veux-tu ?","Où vas-tu ?","Lequel veux-tu ?"], a:2, why:"Kilès = lequel / laquelle. Lé, c'est vouloir (rappel leçon 3)."},
+  {q:"Pour une question qui attend « oui » ou « non », on peut commencer par…", c:["És ou lé … ?","Poutji ou ka … ?","Alò ou kay … ?"], a:0, why:"Pas d'inversion : intonation montante, ou És au début."},
+  {q:"« Alò » sert à demander…", c:["quand","où","pourquoi"], a:0, why:"Alò … ? = quand ? : Alò ou kay vini ?"},
+  {q:"« Poutji ou ka ri ? » signifie…", c:["Qui ris-tu ?","Quand ris-tu ?","Pourquoi ris-tu ?"], a:2, why:"Poutji = pourquoi. Ka ri = rire, un verbe d'action, donc ka est bien à sa place."}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===6 ? ' — Parfait ! Ou ka pose kesyon kon on gran !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('07',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/mots.js"></script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>
