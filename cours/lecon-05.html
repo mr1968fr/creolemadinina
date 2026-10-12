@@ -81,9 +81,9 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
   <tr><td class="cr">lévé</td><td class="fr">se lever, se réveiller</td></tr>
   <tr><td class="cr">manjé</td><td class="fr">manger</td></tr>
   <tr><td class="cr">bwè</td><td class="fr">boire</td></tr>
-  <tr><td class="cr">alé</td><td class="fr">aller</td></tr>
-  <tr><td class="cr">travay</td><td class="fr">travailler</td></tr>
-  <tr><td class="cr">jwé</td><td class="fr">jouer</td></tr>
+  <tr><td class="cr">alé<button class="jm" data-mot="ale" type="button" aria-label="Écouter ale"></button></td><td class="fr">aller</td></tr>
+  <tr><td class="cr">travay<button class="jm" data-mot="travay" type="button" aria-label="Écouter travay"></button></td><td class="fr">travailler</td></tr>
+  <tr><td class="cr">jwé<button class="jm" data-mot="jwe" type="button" aria-label="Écouter jwe"></button></td><td class="fr">jouer</td></tr>
   <tr><td class="cr">domi</td><td class="fr">dormir</td></tr>
 </table>
 </div>
@@ -91,8 +91,8 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 <h3>Les moments de la journée</h3>
 <div class="box">
 <table>
-  <tr><td class="cr">matin</td><td class="fr">le matin, ce matin</td></tr>
-  <tr><td class="cr">midi</td><td class="fr">midi, le moment du repas</td></tr>
+  <tr><td class="cr">matin<button class="jm" data-mot="matin" type="button" aria-label="Écouter matin"></button></td><td class="fr">le matin, ce matin</td></tr>
+  <tr><td class="cr">midi<button class="jm" data-mot="midi" type="button" aria-label="Écouter midi"></button></td><td class="fr">midi, le moment du repas</td></tr>
   <tr><td class="cr">aswè</td><td class="fr">ce soir, le soir</td></tr>
 </table>
 </div>
@@ -253,6 +253,7 @@ function draw(){
 function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
 draw();
 </script>
+<script src="../js/mots.js"></script>
 <script src="../js/profil.js"></script>
 <script>if(window.MADININA)MADININA.puce('#chipP');</script>
 </body>

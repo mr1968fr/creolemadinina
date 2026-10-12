@@ -98,7 +98,7 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
   <tr><td class="cr">onz</td><td class="fr">11</td></tr>
   <tr><td class="cr">douz</td><td class="fr">12</td></tr>
   <tr><td class="cr">ven</td><td class="fr">20</td></tr>
-  <tr><td class="cr">san</td><td class="fr">100</td></tr>
+  <tr><td class="cr">san<button class="jm" data-mot="san" type="button" aria-label="Écouter san"></button></td><td class="fr">100</td></tr>
 </table>
 </div>
 
@@ -112,14 +112,44 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
   <b>ni</b> = avoir — comme « ka » dans <em>mwen ka manjé</em>, il accompagne les verbes.
 </div>
 
+<h3>Les jours de la semaine</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">lendi</td><td class="fr">lundi</td></tr>
+  <tr><td class="cr">madi</td><td class="fr">mardi</td></tr>
+  <tr><td class="cr">mèkredi</td><td class="fr">mercredi</td></tr>
+  <tr><td class="cr">jédi</td><td class="fr">jeudi</td></tr>
+  <tr><td class="cr">vandredi</td><td class="fr">vendredi</td></tr>
+  <tr><td class="cr">sanmdi</td><td class="fr">samedi</td></tr>
+  <tr><td class="cr">dimanch</td><td class="fr">dimanche</td></tr>
+</table>
+</div>
+
+<div class="note">
+  <strong>Dire « aujourd'hui » et « demain » :</strong>
+
+  <em>Jòdi a sé lendi.</em> = Aujourd'hui c'est lundi.
+
+  <em>Demen sé madi.</em> = Demain c'est mardi.
+
+  <em>Yè té dimanch.</em> = Hier c'était dimanche (té = était, le passé).
+
+  Petit truc de mémoire : on dirait le français avec un sourire — madi, mèkredi, jédi… ça se devine à l'oreille après deux répétitions 😉
+</div>
+
+<h3>L'heure : « Ki lè ? »</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">Ki lè ?</td><td class="fr">Quelle heure est-il ?</td></tr>
+  <tr><td class="cr">Twa lè.</td><td class="fr">Trois heures. (nombre + lè)</td></tr>
+  <tr><td class="cr">Madi, a dé lè !</td><td class="fr">Mardi, à deux heures ! (prendre rendez-vous)</td></tr>
+  <tr><td class="cr">midi</td><td class="fr">midi, 12 h</td></tr>
+  <tr><td class="cr">minwi</td><td class="fr">minuit, 0 h</td></tr>
+</table>
+</div>
+
 <div class="note-warning">
-  <strong>Les jours de la semaine :</strong>
-
-  lendi · madi · mèkredi · jédi · vandredi · sanmdi · dimanch
-
-  <em>Jòdi a sé lendi.</em> = Aujourd'hui c'est lundi. · <em>Demen sé madi.</em>
-
-  Et l'heure : <em>Ki lè ?</em> — <em>Lè katrè.</em> (Il est quatre heures.) — à faire confirmer à l'oreille, chacun a sa petite musique 😉
+  <strong>À faire valider à l'oreille de la maison :</strong> pour les demies et les minutes, chaque île — parfois chaque famille — a sa petite musique. La structure sûre : <b>nombre + lè</b>. Les finesse (« et demie », « moins le quart ») : on écoute les anciens et on note ! Dès qu'on a la voix de la maison, je l'ajoute ici, avec le son. 🎧
 </div>
 
 <!-- ========== 2. AVENTURE ========== -->
@@ -208,7 +238,7 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 
 <script>
 var Q = [
-  {q:"« Twa » = ?", c:["2","4","3"], a:2, why:"yonn, dé, twa : twa = 3."},
+  {q:"« Ki lè ? », c'est pour demander…", c:["quelle heure est-il ?","quel jour est-il ?","où es-tu ?"], a:0, why:"Ki lè = quelle heure ; a twa lè = à trois heures."},
   {q:"Sept se dit…", c:["sis","sèt","senk"], a:1, why:"sèt = 7 · sis = 6 · senk = 5."},
   {q:"« Konben ? » sert à demander…", c:["combien ?","l'heure ?","comment tu t'appelles ?"], a:0, why:"Konben = combien — le premier mot du compteur."},
   {q:"« Mwen ni dé timoun » veut dire…", c:["J'ai quatre enfants","Je vois deux enfants","J'ai deux enfants"], a:2, why:"ni = avoir, dé = 2."},
@@ -250,6 +280,7 @@ function draw(){
 function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
 draw();
 </script>
+<script src="../js/mots.js"></script>
 <script src="../js/profil.js"></script>
 <script>if(window.MADININA)MADININA.puce('#chipP');</script>
 </body>

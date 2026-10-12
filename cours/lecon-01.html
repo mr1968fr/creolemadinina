@@ -80,11 +80,11 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 <h3>Expressions essentielles</h3>
 <div class="box">
 <table>
-  <tr><td class="cr">Bonjou !</td><td class="fr">Bonjour ! (toute la journée)</td></tr>
+  <tr><td class="cr">Bonjou !<button class="jm" data-mot="bonjou" type="button" aria-label="Écouter bonjou"></button></td><td class="fr">Bonjour ! (toute la journée)</td></tr>
   <tr><td class="cr">Byenswa !</td><td class="fr">Bonsoir ! (à partir de la tombée du jour)</td></tr>
-  <tr><td class="cr">Sa ou fè ?</td><td class="fr">Comment vas-tu ? / Qu’est-ce que tu fais ?</td></tr>
+  <tr><td class="cr">Sa ou fè ?<button class="jm" data-mot="sa-ou-fe" type="button" aria-label="Écouter sa-ou-fe"></button></td><td class="fr">Comment vas-tu ? / Qu’est-ce que tu fais ?</td></tr>
   <tr><td class="cr">Sa i ka di a ?</td><td class="fr">Quoi de neuf ? / Qu’est-ce qui se dit ?</td></tr>
-  <tr><td class="cr">Mwen byen, mèsi.</td><td class="fr">Je vais bien, merci.</td></tr>
+  <tr><td class="cr">Mwen byen, mèsi.<button class="jm" data-mot="merci" type="button" aria-label="Écouter merci"></button></td><td class="fr">Je vais bien, merci.</td></tr>
   <tr><td class="cr">Anyen non, é ou mèm ?</td><td class="fr">Rien de spécial, et toi ?</td></tr>
   <tr><td class="cr">Ki non ou / zot ?</td><td class="fr">Comment tu t’appelles / vous appelez-vous ?</td></tr>
   <tr><td class="cr">Non mwen sé …</td><td class="fr">Je m’appelle …</td></tr>
@@ -102,6 +102,21 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
   Le marqueur <em>ka</em> s’utilise avec les verbes d’action :
 
   <em>Mwen ka manjé</em> · <em>Mwen ka palé</em> · <em>I ka di</em>…
+</div>
+
+<h3>D’où l’on vient, où l’on vit</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">Koté ou fèt ?</td><td class="fr">Où es-tu né·e ? D’où viens-tu ?</td></tr>
+  <tr><td class="cr">Mwen fèt a Matinik.</td><td class="fr">Je suis né·e en Martinique.</td></tr>
+  <tr><td class="cr">Mwen fèt an Lafrans.</td><td class="fr">Je suis né·e en France métropolitaine.</td></tr>
+  <tr><td class="cr">Koté ou ka viv ?</td><td class="fr">Où vis-tu ?</td></tr>
+  <tr><td class="cr">Mwen ka viv La Varenne.</td><td class="fr">J’habite La Varenne (mets le tien !).</td></tr>
+</table>
+</div>
+
+<div class="note">
+  <strong>Petit mot de Man Tine :</strong> au marché, avec une amie, tu entendras peut-être <em>« Koté ou bab’w ? »</em> — littéralement « d’où vient ton Babylone », c’est le « d’où viens-tu » affectueux et familier. Avec une inconnue ou quelqu’un d’âgé, reste sur <em>Koté zot fèt ?</em>, qui garde le respect de <b>zot</b>.
 </div>
 
 <div class="note">
@@ -197,6 +212,7 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
     <li>Demander des nouvelles de deux façons (<em>Sa ou fè ?</em> et <em>Sa i ka di a ?</em>)</li>
     <li>Répondre naturellement (<em>Mwen byen</em> / <em>Anyen non</em>)</li>
     <li>Te présenter (<em>Non mwen sé …</em>)</li>
+    <li>Dire d'où tu viens et où tu vis (<em>Koté ou fèt ? · Mwen fèt … · Mwen ka viv …</em>)</li>
     <li>Utiliser <em>ou</em> et <em>zot</em> correctement</li>
   </ul>
 
@@ -258,6 +274,7 @@ function draw(){
 function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
 draw();
 </script>
+<script src="../js/mots.js"></script>
 <script src="../js/profil.js"></script>
 <script>if(window.MADININA)MADININA.puce('#chipP');</script>
 </body>

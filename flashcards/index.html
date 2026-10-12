@@ -121,6 +121,7 @@ footer a{color:#ffd98a;font-weight:700}
       <button class="listen" onclick="ecouter()">🔊 Écouter</button>
       <button class="btn-ok" id="okBtn" onclick="marquer()">✔ Je sais</button>
       <button class="btn-nav" onclick="melanger()">🔀 Mélanger</button>
+      <small id="sonHint" style="display:block;margin-top:8px;color:#8a8f7d;font-size:.75rem"></small>
       <button class="btn-nav" onclick="nav(1)">Suivante →</button>
     </div>
   </div>
@@ -212,8 +213,16 @@ function suCartesToutes(){
 function felicitations(){
   alert("Bravo ! Ou konnet tout kat la yo !\nTu connais toutes les cartes de ce paquet. Ti pa ti pa, zwazo ka fè nich a li 🌺");
 }
+var CARDSON={"bonjou":"bonjou","sa ou fè":"sa-ou-fe","mwen byen, mèsi":"merci","mèsi":"merci"};
+function normSon(s){return s.toLowerCase().replace(/[!?.,;:]/g,"").trim();}
 function ecouter(){
   var c=CARDS[ordre[idx]];
+  /* priorité : vraie voix enregistrée (banque de mots) si elle existe */
+  if(window.MADMOTS && CARDSON[normSon(c.cr)] && MADMOTS.jouerMot(CARDSON[normSon(c.cr)])===true){
+    var hint=document.getElementById("sonHint");if(hint)hint.textContent="🎙 vraie voix (radio)";
+    return;
+  }
+  var hint=document.getElementById("sonHint");if(hint)hint.textContent="🤖 voix de l'appareil";
   if(!("speechSynthesis" in window))return;
   var u=new SpeechSynthesisUtterance(c.cr);
   u.lang="fr-FR";u.rate=.8;
@@ -239,5 +248,6 @@ document.addEventListener("keydown",function(e){
 });
 relancer();
 </script>
+<script src="../js/mots.js"></script>
 </body>
 </html>

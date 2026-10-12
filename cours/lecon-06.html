@@ -91,7 +91,7 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 <table>
   <tr><td class="cr">Konben sa kouté ?</td><td class="fr">Combien ça coûte ?</td></tr>
   <tr><td class="cr">Ban mwen …</td><td class="fr">Donne-moi … / donnez-moi …</td></tr>
-  <tr><td class="cr">… souplé</td><td class="fr">… s'il te plaît / s'il vous plaît</td></tr>
+  <tr><td class="cr">… souplé<button class="jm" data-mot="souple" type="button" aria-label="Écouter souple"></button></td><td class="fr">… s'il te plaît / s'il vous plaît</td></tr>
   <tr><td class="cr">Mèsi !</td><td class="fr">Merci !</td></tr>
   <tr><td class="cr">Sa kouté … euro</td><td class="fr">Ça coûte … euros</td></tr>
 </table>
@@ -244,6 +244,7 @@ function draw(){
 function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
 draw();
 </script>
+<script src="../js/mots.js"></script>
 <script src="../js/profil.js"></script>
 <script>if(window.MADININA)MADININA.puce('#chipP');</script>
 </body>
