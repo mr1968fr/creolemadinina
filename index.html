@@ -2,187 +2,439 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Créole Madinina — Apprendre le créole, pas à pas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14543f">
+<title>Créole Madinina — Ti pa ti pa</title>
 <style>
 :root{
-  --hibis:#c2185b; --lagon:#0097a7; --madras:#f9a825; --feuille:#2e7d32;
-  --sable:#fff8f0; --ink:#3a222c; --card:#ffffff; --line:#f0dfd9;
+  --green:#14543f;--green2:#20765a;--mint:#e4f3eb;--yellow:#f5c451;
+  --sand:#fbf6ec;--paper:#fffefa;--ink:#24332f;--muted:#66766f;
+  --coral:#c45b3c;--line:#e5e5d9;--blue:#e8f1f7;--shadow:0 12px 32px #173b2b12;
+  --radius:22px;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.page{max-width:1100px;margin:auto;padding:0 18px 64px}
-
-/* ---- barre du haut ---- */
-.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 2px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.06em;font-size:.95rem}
-.brand .dot{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;background:linear-gradient(135deg,var(--hibis),#f06292);color:#fff}
-nav.menu{display:flex;gap:16px;flex-wrap:wrap}
-nav.menu a{text-decoration:none;color:var(--ink);font-weight:700;font-size:.9rem;opacity:.8}
-nav.menu a:hover{opacity:1;color:var(--hibis)}
-
-/* ---- hero ---- */
-.hero{margin-top:6px;border-radius:26px;overflow:hidden;position:relative;color:#fff;
-  background:linear-gradient(120deg,#c2185b 0%,#d84315 55%,#f9a825 100%);}
-.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.18}
-.hero .inn{position:relative;padding:52px 34px 46px;max-width:640px}
-.hero .kicker{font:800 .78rem system-ui;letter-spacing:.22em;text-transform:uppercase;opacity:.9}
-.hero h1{margin:.25em 0 .2em;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05}
-.hero h1 span{color:#ffe9a8}
-.hero p{margin:.4em 0 0;font-size:1.05rem;opacity:.95;line-height:1.55}
-.hero .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.hero .tags i{font-style:normal;background:#ffffff26;border:1px solid #ffffff4d;padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:700}
-
-/* ---- phrase du jour ---- */
-.jour{display:flex;gap:16px;align-items:center;margin:22px 0 6px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--lagon);border-radius:18px;padding:18px 22px;box-shadow:0 4px 14px #7b324721}
-.jour .ico{font-size:2rem}
-.jour .creole{font-size:1.25rem;font-weight:800;color:var(--lagon)}
-.jour .trad{color:#8a6d75;font-size:.95rem;margin-top:2px}
-.jour .lbl{font:800 .7rem system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--hibis);margin-bottom:4px}
-
-/* ---- grille ---- */
-h2.sec{margin:34px 4px 14px;font-size:1.3rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.tile{position:relative;display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 18px 18px;box-shadow:0 4px 14px #7b324714;transition:transform .15s,box-shadow .15s;border-top:4px solid var(--c)}
-.tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px #7b324726}
-.tile .tico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.35rem;margin-bottom:12px;background:var(--bg)}
-.tile h3{margin:.15em 0 .35em;font-size:1.05rem}
-.tile p{margin:0;font-size:.86rem;line-height:1.5;color:#7d5c66}
-.tile .badge{position:absolute;top:14px;right:14px;font:800 .66rem system-ui;letter-spacing:.08em;text-transform:uppercase;background:var(--bg);color:var(--c);padding:4px 9px;border-radius:999px}
-
-footer{margin-top:44px;text-align:center;color:#a98b93;font-size:.85rem;line-height:1.7}
-footer b{color:var(--hibis)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input{font:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e5a900;outline-offset:3px}
+a{color:inherit}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1180px;margin:auto;padding:16px 22px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.03em}
+.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--green);color:var(--yellow);font-size:23px}
+.brand small{display:block;font-size:.72rem;font-weight:650;color:var(--muted);letter-spacing:.02em}
+.top-actions{display:flex;gap:8px;align-items:center}
+.pill{border:1px solid var(--line);background:#fffefa;border-radius:999px;padding:8px 12px;font-size:.84rem;font-weight:750}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#104832,#20765a);color:white}
+.hero-inner{max-width:1180px;margin:auto;padding:42px 22px 62px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff55;background:#ffffff12;border-radius:999px;padding:7px 12px;font-size:.8rem;font-weight:800;letter-spacing:.04em}
+.hero h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.01;letter-spacing:-.055em;margin:18px 0}
+.hero h1 span{color:var(--yellow)}
+.hero p{max-width:610px;color:#e4f3eb;font-size:1.08rem}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{border:0;border-radius:13px;padding:12px 17px;font-weight:850;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(.98)}
+.btn-primary{background:var(--yellow);color:#25332e}
+.btn-light{background:white;color:var(--green)}
+.btn-outline{background:transparent;color:inherit;border:1px solid currentColor}
+.btn-green{background:var(--green);color:white}
+.btn-soft{background:var(--mint);color:var(--green)}
+.btn:disabled{opacity:.42;cursor:not-allowed;transform:none}
+.hero-art{position:relative;min-height:285px;display:grid;place-items:center}
+.island-art{width:min(100%,430px);filter:drop-shadow(0 18px 18px #062d1d55)}
+main{max-width:1180px;margin:auto;padding:0 22px 60px}
+.dashboard{display:grid;grid-template-columns:1fr 300px;gap:18px;margin-top:-24px;position:relative}
+.panel{background:var(--paper);border:1px solid #eae8dc;border-radius:var(--radius);box-shadow:var(--shadow)}
+.mission-banner{padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mission-banner h2{margin:0 0 4px;font-size:1.3rem}
+.mission-banner p{margin:0;color:var(--muted)}
+.progress-side{min-width:140px}
+.progress-label{display:flex;justify-content:space-between;gap:8px;font-size:.78rem;font-weight:800;margin-bottom:7px}
+.progress-track{height:9px;background:#e9ece3;border-radius:99px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--green2);border-radius:99px;transition:width .3s}
+.streak{padding:20px;display:flex;align-items:center;gap:13px}
+.streak-icon{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;background:#fff0c4;font-size:25px}
+.streak strong{display:block}.streak small{color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:40px 0 16px}
+.section-head h2{font-size:clamp(1.5rem,3vw,2rem);margin:0;letter-spacing:-.035em}
+.section-head p{margin:5px 0 0;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:999px;background:var(--mint);color:var(--green);font-size:.75rem;font-weight:850}
+.lesson-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+.activity{overflow:hidden}
+.activity-top{padding:22px 24px;background:#f1f5e9;border-bottom:1px solid var(--line)}
+.activity-top-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.activity-top h3{font-size:1.35rem;margin:10px 0 0;letter-spacing:-.03em}
+.activity-body{padding:24px}
+.scene{display:flex;gap:15px;align-items:flex-start;margin-bottom:22px}
+.avatar{flex:0 0 58px;height:58px;border-radius:19px;background:#ffe5bd;display:grid;place-items:center;font-size:31px}
+.bubble{background:#f5f3eb;border-radius:4px 18px 18px 18px;padding:15px 17px;flex:1}
+.bubble .speaker{font-size:.75rem;color:var(--muted);font-weight:850;text-transform:uppercase;letter-spacing:.05em}
+.kreyol{font-size:clamp(1.4rem,3vw,2rem);font-weight:900;line-height:1.2;color:var(--green);margin:6px 0}
+.translation{color:var(--muted);margin:6px 0 0}
+.pron{font-size:.9rem;color:var(--coral);margin-top:6px}
+.activity-instruction{font-weight:850;font-size:1.07rem;margin:18px 0 12px}
+.options{display:grid;gap:9px}
+.option{width:100%;display:flex;align-items:center;gap:11px;text-align:left;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:white;color:var(--ink);font-weight:700}
+.option:hover{border-color:#7bb59a;background:#f7fbf7}
+.option.selected{border-color:var(--green2);background:var(--mint)}
+.option.correct{border-color:#28855e;background:#e2f5e9}
+.option.wrong{border-color:#d88a71;background:#fff0e9}
+.option-letter{width:29px;height:29px;border-radius:9px;background:#f0f0e8;display:grid;place-items:center;font-size:.8rem;font-weight:900;flex:0 0 29px}
+.feedback{margin-top:15px;padding:14px 16px;border-radius:14px;background:var(--mint);border:1px solid #c7e5d2}
+.feedback.warn{background:#fff2e8;border-color:#f1d1c0}
+.feedback strong{display:block;margin-bottom:3px}
+.controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+.companion{padding:20px;position:sticky;top:16px}
+.companion-head{display:flex;align-items:center;gap:11px;margin-bottom:13px}
+.companion-avatar{width:47px;height:47px;display:grid;place-items:center;background:#fbe5bd;border-radius:16px;font-size:27px}
+.companion h3{margin:0;font-size:1.05rem}
+.companion .sub{color:var(--muted);font-size:.8rem}
+.companion-message{background:#f4f5ed;border-radius:4px 16px 16px 16px;padding:14px;font-size:.94rem}
+.companion-actions{display:grid;gap:8px;margin-top:12px}
+.companion-actions button{border:1px solid var(--line);background:white;border-radius:11px;text-align:left;padding:10px 12px;font-weight:750;color:var(--green)}
+.companion-actions button:hover{background:var(--mint)}
+.wordbank{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.word-chip{border:1px solid #cddbd1;background:white;border-radius:11px;padding:9px 12px;font-weight:800;color:var(--green)}
+.word-chip:disabled{opacity:.4;cursor:default}
+.answer-zone{min-height:54px;border:2px dashed #b8c8ba;border-radius:14px;padding:8px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.answer-zone:empty:before{content:"Choisis les mots dans l'ordre…";color:#829087;font-size:.9rem;padding:7px}
+.fill-input{width:100%;padding:13px 14px;border:1.5px solid #ccd8cc;border-radius:13px;background:white}
+.audio-box{background:#eef5f0;border:1px solid #d4e7d9;padding:15px;border-radius:15px;margin:14px 0}
+.audio-box audio{width:100%;margin-top:9px}
+.audio-status{font-size:.85rem;color:var(--muted);margin-top:6px}
+.activities-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.activity-card{padding:18px;border:1px solid var(--line);background:var(--paper);border-radius:18px;text-align:left;box-shadow:0 5px 15px #173b2b08}
+.activity-card:hover{transform:translateY(-2px);border-color:#a7cdb6}
+.activity-card .emoji{font-size:27px}
+.activity-card h3{font-size:1rem;margin:9px 0 5px}
+.activity-card p{font-size:.85rem;color:var(--muted);margin:0}
+.activity-card .status{display:inline-block;font-size:.72rem;font-weight:850;color:var(--green);background:var(--mint);padding:4px 8px;border-radius:99px;margin-top:12px}
+.vocab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.vocab{padding:16px;background:white;border:1px solid var(--line);border-radius:16px}
+.vocab strong{display:block;color:var(--green);font-size:1.15rem}
+.vocab small{color:var(--muted)}
+.vocab button{margin-top:8px;background:none;border:0;color:var(--coral);font-weight:800;padding:0}
+.culture{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.culture-card{padding:22px;border-radius:var(--radius);background:#fff0d1;border:1px solid #f0dba9}
+.culture-card:nth-child(2){background:#e8f1f7;border-color:#d4e3ed}
+.culture-card h3{margin:0 0 8px}
+.culture-card p{margin:0}
+.notice{margin-top:22px;padding:16px 18px;border-left:5px solid var(--yellow);background:#fff9e9;border-radius:0 14px 14px 0;font-size:.9rem}
+.notice strong{display:block;margin-bottom:3px}
+footer{background:#18382d;color:#e3eee6;padding:30px 22px;text-align:center}
+footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
+.modal-backdrop{position:fixed;inset:0;background:#10291f99;display:none;place-items:center;padding:18px;z-index:20}
+.modal-backdrop.open{display:grid}
+.modal{background:var(--paper);border-radius:22px;max-width:480px;width:100%;padding:24px;box-shadow:0 20px 70px #0003}
+.modal h2{margin-top:0}
+.modal p{color:var(--muted)}
+.modal-actions{display:flex;gap:9px;justify-content:flex-end;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#173f30;color:white;padding:12px 18px;border-radius:13px;box-shadow:var(--shadow);z-index:30;display:none;max-width:90vw}
+.toast.show{display:block;animation:pop .2s ease}
+@keyframes pop{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+.hidden{display:none!important}
+@media(max-width:850px){.hero-inner{grid-template-columns:1fr;padding-top:34px}.hero-art{min-height:190px}.island-art{max-width:310px}.dashboard,.lesson-layout{grid-template-columns:1fr}.streak{display:none}.companion{position:static}.activities-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.topbar{padding:12px 15px}.top-actions .pill:first-child{display:none}.hero-inner{padding:28px 17px 48px}.hero-art{min-height:145px}.island-art{max-width:245px}.hero h1{font-size:2.6rem}main{padding:0 14px 40px}.dashboard{margin-top:-20px}.mission-banner{padding:18px;align-items:flex-start;flex-direction:column}.progress-side{width:100%}.activity-body{padding:17px}.activity-top{padding:18px}.scene{gap:10px}.avatar{flex-basis:46px;height:46px;font-size:25px;border-radius:15px}.section-head{align-items:flex-start;flex-direction:column;margin-top:30px}.activities-grid{gap:9px}.activity-card{padding:14px}.vocab-grid,.culture{grid-template-columns:1fr}.controls .btn{flex:1}.topbar .brand{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* Rubriques du site (liens vers les sections) */
+.rub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.rub-card{display:block;text-decoration:none;padding:18px;border:1px solid var(--line);background:var(--paper);border-radius:18px;box-shadow:0 5px 15px #173b2b08;transition:transform .15s,border-color .15s}
+.rub-card:hover{transform:translateY(-2px);border-color:#a7cdb6}
+.rub-card .emoji{font-size:26px}
+.rub-card h3{font-size:1rem;margin:8px 0 4px}
+.rub-card p{font-size:.84rem;color:var(--muted);margin:0}
+.rub-card .st{display:inline-block;font-size:.7rem;font-weight:850;color:var(--green);background:var(--mint);padding:4px 8px;border-radius:99px;margin-top:10px}
+.rub-card .st.soon{color:#8a7a52;background:#f6efd9}
+@media(max-width:850px){.rub-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.rub-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="page">
-
-<div class="top">
-<div class="brand"><span class="dot">🌺</span>CREOLE MADININA</div>
-<nav class="menu">
-<a href="#cours">Cours</a>
-<a href="#vocab">Vocabulaire</a>
-<a href="#quiz">Quiz</a>
-<a href="#culture">Culture</a>
+<nav class="topbar" aria-label="Navigation principale">
+  <div class="brand"><div class="brand-mark" aria-hidden="true">✿</div><div>Créole Madinina<small>Apprendre le kréyol Matinik, ti pa ti pa</small></div></div>
+  <div class="top-actions"><span class="pill" id="levelPill">🌱 Débutant</span><button class="pill" id="resetBtn" type="button" title="Recommencer le parcours">↺ Réinitialiser</button></div>
 </nav>
-</div>
 
 <header class="hero">
-<svg viewBox="0 0 1000 300" preserveAspectRatio="none">
-<circle cx="880" cy="20" r="130" fill="#fff"/>
-<circle cx="940" cy="150" r="70" fill="#fff"/>
-<path d="M0 300 Q120 180 260 260 T520 240 T800 270 T1000 230 V300 Z" fill="#fff"/>
-</svg>
-<div class="inn">
-<div class="kicker">L’île aux fleurs parle</div>
-<h1>Bonjou ! <span>Sa ou lé aprann</span>,<br>ti pa ti pa.</h1>
-<p>Le créole de Martinique, en petites marches : cours guidés, mots du quotidien, dialogues, expressions de chez nous — et des quiz pour vérifier que ça reste. Sa ou lé sav, i ka roukonté tout-suite.</p>
-<div class="tags">
-<i>🗣 Parler</i><i>📖 Lire</i><i>✍ Écrire</i><i>🎶 Chanté</i>
-</div>
-</div>
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">☀️ BONJOU, BIENVENUE À MADININA</span>
+      <h1>Une langue vivante.<br><span>Une rencontre.</span></h1>
+      <p>Fais tes premiers pas en créole martiniquais à travers de petites scènes de la vie quotidienne. Tu peux essayer, te tromper, demander un indice et recommencer. <strong>Pa ni pwoblèm !</strong></p>
+      <div class="hero-cta"><a class="btn btn-primary" href="#mission">Commencer ma première mission <span aria-hidden="true">→</span></a><a class="btn btn-outline" href="#comment-ca-marche">Découvrir le parcours</a></div>
+    </div>
+    <div class="hero-art" aria-label="Illustration stylisée de la Martinique">
+      <svg class="island-art" viewBox="0 0 430 300" role="img" aria-label="Paysage illustré : mer, soleil, palmiers et île tropicale">
+        <circle cx="296" cy="76" r="43" fill="#f5c451"/>
+        <g stroke="#f5c451" stroke-width="4" stroke-linecap="round" opacity=".9"><path d="M296 18v-9M296 134v-9M238 76h-9M363 76h-9M255 35l-7-7M344 124l-7-7M337 35l7-7M248 124l7-7"/></g>
+        <path d="M20 208Q80 174 140 205T260 204T410 199V285H20Z" fill="#7cc4bd"/>
+        <path d="M20 235Q80 214 145 235T280 232T410 226V285H20Z" fill="#368e87"/>
+        <path d="M89 207Q112 167 141 133Q162 107 190 125Q215 140 236 177L270 210Z" fill="#315f49"/>
+        <path d="M125 158Q153 123 177 126Q194 127 209 147L188 157L171 151L150 174Z" fill="#709b64"/>
+        <path d="M77 221Q115 207 151 218T224 219T298 214T401 218" stroke="#d7f0d9" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <g transform="translate(65 100)"><path d="M31 99Q38 65 39 31" stroke="#e5b36a" stroke-width="8" stroke-linecap="round"/><path d="M39 34Q5 8 0 23Q16 39 39 39Q17 0 36 1Q47 15 43 35Q56 1 68 10Q65 28 44 39Q79 22 81 39Q63 49 43 43" fill="#72b36b"/></g>
+        <g transform="translate(317 131) scale(.8)"><path d="M31 99Q38 65 39 31" stroke="#e5b36a" stroke-width="8" stroke-linecap="round"/><path d="M39 34Q5 8 0 23Q16 39 39 39Q17 0 36 1Q47 15 43 35Q56 1 68 10Q65 28 44 39Q79 22 81 39Q63 49 43 43" fill="#72b36b"/></g>
+        <g transform="translate(235 203)"><path d="M0 19L20 0L40 19Z" fill="#fff1cf"/><rect x="4" y="19" width="32" height="25" rx="2" fill="#f5c451"/><rect x="17" y="28" width="8" height="16" fill="#c45b3c"/><rect x="9" y="24" width="6" height="7" fill="#5d9b9a"/><rect x="26" y="24" width="6" height="7" fill="#5d9b9a"/></g>
+        <g fill="#fff1cf" opacity=".85"><path d="M30 65q9-9 18 0q9-9 18 0q-9 3-18 3q-9 0-18-3Z"/><path d="M354 173q7-7 14 0q7-7 14 0q-7 3-14 3q-7 0-14-3Z"/></g>
+      </svg>
+    </div>
+  </div>
 </header>
 
-<div class="jour">
-<span class="ico">🌤</span>
-<div>
-<div class="lbl">La phrase du jour</div>
-<div class="creole" id="pcr">…</div>
-<div class="trad" id="pfr">…</div>
+<main>
+  <section class="dashboard" aria-label="Ta progression">
+    <div class="panel mission-banner">
+      <div><span class="tag">🎒 TON CARNET DE VOYAGE</span><h2 id="progressTitle">Premiers pas : faire connaissance</h2><p id="progressText">Une petite mission, quatre façons d'apprendre.</p></div>
+      <div class="progress-side"><div class="progress-label"><span>Ta progression</span><span id="progressPercent">0 %</span></div><div class="progress-track" role="progressbar" aria-label="Progression des activités" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar"><div class="progress-fill" id="progressFill"></div></div></div>
+    </div>
+    <div class="panel streak"><div class="streak-icon">🌺</div><div><strong><span id="successCount">0</span> activité réussie</strong><small id="reviewCount">Ton carnet est prêt à se remplir.</small></div></div>
+  </section>
+
+  <section id="mission">
+    <div class="section-head"><div><span class="tag">MISSION 01 · 5–10 MIN</span><h2>Une première rencontre</h2><p>Tu arrives au marché. Man Tine t'accueille et t'aide à trouver tes mots.</p></div><span class="tag">Pas de note, pas de pression 💚</span></div>
+    <div class="lesson-layout">
+      <div class="panel activity">
+        <div class="activity-top">
+          <div class="activity-top-row"><span class="tag" id="activityTag">ACTIVITÉ 1 SUR 4</span><span id="activityIcon" aria-hidden="true">👂</span></div>
+          <h3 id="activityTitle">Écouter ou lire</h3>
+        </div>
+        <div class="activity-body" id="activityBody" aria-live="polite"></div>
+      </div>
+      <aside class="panel companion" aria-label="Ton compagnon d'apprentissage">
+        <div class="companion-head"><div class="companion-avatar" aria-hidden="true">🧑🏾‍🌾</div><div><h3>Man Tine</h3><div class="sub">Ta guide · Toujours de ton côté</div></div></div>
+        <div class="companion-message" id="companionMessage">Bonjou ! Bienvenue au marché. On va avancer ti pa ti pa — petit à petit. Tu n'as pas besoin de tout retenir dès aujourd'hui.</div>
+        <div class="companion-actions">
+          <button type="button" id="hintBtn">💡 Donne-moi un indice</button>
+          <button type="button" id="explainBtn">🧭 Explique autrement</button>
+          <button type="button" id="reviewBtn">📒 Voir mon carnet de révision</button>
+        </div>
+        <p style="font-size:.78rem;color:var(--muted);margin:14px 0 0">Astuce : lire à voix haute aide à mémoriser. Tu peux prendre ton temps.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="comment-ca-marche">
+    <div class="section-head"><div><h2>Quatre petits pas pour apprendre</h2><p>Chaque activité travaille une compétence différente.</p></div></div>
+    <div class="activities-grid">
+      <button class="activity-card" data-go="0" type="button"><span class="emoji">👂</span><h3>1. Écouter ou lire</h3><p>Découvre une expression dans son contexte.</p><span class="status" id="status0">À découvrir</span></button>
+      <button class="activity-card" data-go="1" type="button"><span class="emoji">💬</span><h3>2. Choisir une réponse</h3><p>Fais avancer la conversation.</p><span class="status" id="status1">À découvrir</span></button>
+      <button class="activity-card" data-go="2" type="button"><span class="emoji">🧩</span><h3>3. Remettre en ordre</h3><p>Construis une phrase mot par mot.</p><span class="status" id="status2">À découvrir</span></button>
+      <button class="activity-card" data-go="3" type="button"><span class="emoji">✍️</span><h3>4. Compléter</h3><p>Retrouve le mot qui manque.</p><span class="status" id="status3">À découvrir</span></button>
+    </div>
+  </section>
+
+  <section id="rubriques">
+    <div class="section-head"><div><h2>Toutes les rubriques</h2><p>Au-delà de la mission 01, le site grandit section par section.</p></div></div>
+    <div class="rub-grid">
+      <a class="rub-card" href="cours/"><span class="emoji">🌺</span><h3>Les cours</h3><p>Leçons progressives — la leçon 1 « Bonjou ! Saluer et se présenter » est disponible, avec quiz.</p><span class="st">✓ En ligne</span></a>
+      <a class="rub-card" href="prononciation/"><span class="emoji">🔤</span><h3>Prononciation pour francophones</h3><p>Le créole se lit presque comme il s'écrit : les sons qui changent, étape par étape.</p><span class="st">✓ Nouveau</span></a>
+      <a class="rub-card" href="expressions/"><span class="emoji">💬</span><h3>Expressions & proverbes</h3><p>Les images qui font la richesse de la langue : réflexe de la vie antillaise.</p><span class="st">✓ En ligne</span></a>
+      <a class="rub-card" href="vocabulaire/"><span class="emoji">🌊</span><h3>Vocabulaire</h3><p>Lexiques thématiques : marché, maison, plage, fruits péyi.</p><span class="st soon">à venir</span></a>
+      <a class="rub-card" href="dialogues/"><span class="emoji">🗣️</span><h3>Dialogues</h3><p>Des scènes de la vraie vie, pour entendre le rythme de la langue.</p><span class="st soon">à venir</span></a>
+      <a class="rub-card" href="cuisine/"><span class="emoji">🥘</span><h3>La langue à table</h3><p>Colombo, accras, dombré : le vocabulaire de la cuisine créole.</p><span class="st soon">à venir</span></a>
+      <a class="rub-card" href="chansons/"><span class="emoji">🎶</span><h3>Chansons & contes</h3><p>Zouk, biguine, contes de Compè Lapin : apprendre en fredonnant.</p><span class="st soon">à venir</span></a>
+      <a class="rub-card" href="ile/"><span class="emoji">🏝️</span><h3>Madinina</h3><p>Pourquoi « l'île aux fleurs » ? Noms de lieux, de plantes et de gens.</p><span class="st soon">à venir</span></a>
+    </div>
+  </section>
+
+  <section id="mon-carnet">
+    <div class="section-head"><div><h2>Mon petit carnet de créole</h2><p>Les expressions de la mission, à revoir quand tu veux.</p></div><span class="tag">📒 Révision douce</span></div>
+    <div class="vocab-grid" id="vocabGrid"></div>
+    <div class="notice"><strong>Une langue vivante mérite des sources vivantes.</strong>Les formulations présentées ici sont des exemples pédagogiques de départ. Elles doivent être vérifiées par une personne compétente en créole martiniquais, notamment pour les variantes, l'orthographe et les nuances de contexte. Aucun audio artificiel n'est présenté comme une voix authentique.</div>
+  </section>
+
+  <section>
+    <div class="section-head"><div><h2>La culture fait partie du voyage</h2><p>Apprendre une langue, c'est aussi découvrir les personnes et les lieux.</p></div></div>
+    <div class="culture">
+      <article class="culture-card"><h3>🌴 Ti pa ti pa</h3><p>« Petit à petit » : l'idée de progresser par étapes. On garde cette devise pour apprendre sans se décourager. La formulation exacte du proverbe complet est à faire valider avant publication.</p></article>
+      <article class="culture-card"><h3>🗣️ Une langue à part entière</h3><p>Le créole martiniquais a ses structures, ses usages et ses variations. Le but n'est pas de remplacer chaque mot français, mais de comprendre comment la langue fonctionne dans les situations réelles.</p></article>
+      <article class="culture-card"><h3>🤝 Respect et contexte</h3><p>Le créole est une langue de proximité et d'identité, portée avec affection par celles et ceux qui la parlent. Apprends-la d'abord pour écouter et comprendre, avec bienveillance. L'effort est presque toujours accueilli avec un sourire — c'est l'intention qui compte, pas la perfection de l'accent.</p></article>
+      <article class="culture-card"><h3>🔗 Pour aller plus loin</h3><p>Des sources vivantes pour vérifier et approfondir : le dictionnaire en ligne <a href="https://www.potomitan.info/" target="_blank" rel="noopener" style="font-weight:700">potomitan.info</a>, la méthode Assimil (livre + audio), la radio et podcasts d'aujourd'hui (RCI Martinique), et la musique — zouk, biguine — pour l'oreille.</p></article>
+    </div>
+  </section>
+</main>
+<footer><strong>Créole Madinina · Ti pa ti pa 🌺</strong><p>Une première étape pour oser comprendre et parler. Fait pour apprendre avec curiosité, patience et respect.</p><p>Cette version fonctionne localement dans un navigateur. La progression est enregistrée sur cet appareil si le stockage du navigateur est disponible.</p></footer>
+
+<div class="modal-backdrop" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewHeading">
+  <div class="modal"><h2 id="reviewHeading">📒 Ton carnet de révision</h2><div id="reviewContent"></div><div class="modal-actions"><button class="btn btn-green" id="closeReview">Retour à la mission</button></div></div>
 </div>
+<div class="modal-backdrop" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetHeading">
+  <div class="modal"><h2 id="resetHeading">Recommencer le voyage ?</h2><p>Ta progression locale et tes activités réussies seront remises à zéro sur cet appareil.</p><div class="modal-actions"><button class="btn btn-soft" id="cancelReset">Continuer mon voyage</button><button class="btn btn-green" id="confirmReset">Recommencer</button></div></div>
 </div>
+<div class="toast" id="toast" role="status"></div>
 
-<h2 class="sec">Par où commencer ?</h2>
-<div class="grid">
-
-<a class="tile" href="cours/" style="--c:#c2185b;--bg:#fce4ec">
-<span class="badge">à venir</span>
-<div class="tico">🌺</div>
-<h3>Les cours</h3>
-<p>Leçons progressives : saluer, se présenter, la famille, les nombres, le temps qu’il fait, raconter sa journée.</p>
-</a>
-
-<a class="tile" href="vocabulaire/" style="--c:#0097a7;--bg:#e0f2f5">
-<span class="badge">à venir</span>
-<div class="tico">🌊</div>
-<h3>Vocabulaire</h3>
-<p>Lexiques thématiques : le marché, la maison, la plage, les fruits et légumes péyi, les petits mots qui changent tout.</p>
-</a>
-
-<a class="tile" href="dialogues/" style="--c:#f9a825;--bg:#fff6dd">
-<span class="badge">à venir</span>
-<div class="tico">🗣</div>
-<h3>Dialogues</h3>
-<p>Des scènes de la vraie vie : au marché, chez la voisine, au bar de plage — pour entendre le rythme de la langue.</p>
-</a>
-
-<a class="tile" href="quiz/" style="--c:#2e7d32;--bg:#e4f2e5">
-<span class="badge">à venir</span>
-<div class="tico">✅</div>
-<h3>Quiz</h3>
-<p>Petits QCM au fil des leçons pour vérifier. On se trompe, on revoit, on retente — c’est comme ça qu’on avance.</p>
-</a>
-
-<a class="tile" href="expressions/" style="--c:#8e24aa;--bg:#f3e5f5">
-<span class="badge">à venir</span>
-<div class="tico">💬</div>
-<h3>Expressions & proverbes</h3>
-<p>« Pa vanté canaval avan mi-carême » — les images qui font la richesse du créole, avec leur histoire.</p>
-</a>
-
-<a class="tile" href="cuisine/" style="--c:#d84315;--bg:#fde9e2">
-<span class="badge">à venir</span>
-<div class="tico">🥘</div>
-<h3>La langue à table</h3>
-<p>Colombo, accras, dombré, ti-punch pour les grands : le vocabulaire de la cuisine et de la table créoles.</p>
-</a>
-
-<a class="tile" href="chansons/" style="--c:#3949ab;--bg:#e8eaf6">
-<span class="badge">à venir</span>
-<div class="tico">🎶</div>
-<h3>Chansons & contes</h3>
-<p>Zouk, biguine, contes de Compè Lapin : apprendre en écoutant et en fredonnant.</p>
-</a>
-
-<a class="tile" href="ile/" style="--c:#00796b;--bg:#e0f2f1">
-<span class="badge">à venir</span>
-<div class="tico">🏝</div>
-<h3>Madinina</h3>
-<p>Pourquoi « l’île aux fleurs » ? Petite géographie des mots : les noms de lieux, de plantes et de gens.</p>
-</a>
-
-</div>
-
-<footer>
-Fait avec amour pour la langue <b>kréyol</b> 🌺<br>
-Ti pa ti pa, zwazo ka fé nich a li — petit à petit, l’oiseau fait son nid.
-</footer>
-
-</div>
 <script>
-var PHRASES=[
-["Sa ou fè ?","Comment vas-tu ? / Qu'est-ce que tu fais ?"],
-["Mwen kontan wè zot.","Je suis content(e) de vous voir."],
-["Pa ni pwoblem.","Pas de problème / il n'y a pas de souci."],
-["Man ka fè a men.","Je m'en occupe. / J'y vais pas à pas."],
-["Sé grenn diri ka fè sak diri.","Ce sont les grains de riz qui font le sac de riz : chaque petit pas compte."],
-["Ki mannyè ?","Comment ça va ? / De quelle manière ?"],
-["Zot ka fè sa !","Vous formez un joli couple ! (à utiliser avec malice…)"],
-["Mwen té vlé di zot on bagay.","Je voulais vous dire quelque chose."],
-["An nou ay !","Allons-y ! / On y va !"],
-["Bon fêt ! / Bon anivèsè !","Bon anniversaire !"],
-["Ou ka antann ?","Tu m'entends ? / Tu comprends ?"],
-["Mwen pé pa.","Je ne peux pas. / Je n'y arrive pas."],
-["Sa ki pli bel, sé lanmou.","Rien de plus beau que l'amour."],
-["An ti moman.","Tout de suite / dans un petit moment."],
-["Kenbe fem !","Tiens bon ! / Courage !"]
-];
-(function(){
-  var d=new Date();
-  var n=Math.floor((d-new Date(d.getFullYear(),0,0))/86400000);
-  var p=PHRASES[n%PHRASES.length];
-  document.getElementById('pcr').textContent='« '+p[0]+' »';
-  document.getElementById('pfr').textContent=p[1];
+(() => {
+  "use strict";
+  const activities = [
+    {title:"Écouter ou lire",icon:"👂",tag:"ACTIVITÉ 1 SUR 4"},
+    {title:"Choisir une réponse",icon:"💬",tag:"ACTIVITÉ 2 SUR 4"},
+    {title:"Remettre en ordre",icon:"🧩",tag:"ACTIVITÉ 3 SUR 4"},
+    {title:"Compléter la phrase",icon:"✍️",tag:"ACTIVITÉ 4 SUR 4"}
+  ];
+  const vocabulary = [
+    {word:"Bonjou",meaning:"Bonjour",context:"Pour saluer pendant la journée."},
+    {word:"Bonswè",meaning:"Bonsoir",context:"Salutation du soir — graphie à valider."},
+    {word:"Sa ou fè ?",meaning:"Comment vas-tu ? / Qu'est-ce que tu fais ?",context:"Le sens dépend de la situation."},
+    {word:"Mwen byen, mèsi.",meaning:"Je vais bien, merci.",context:"Exemple de réponse à une prise de nouvelles."},
+    {word:"É ou menm ?",meaning:"Et toi ?",context:"Pour retourner la question — graphie à valider."},
+    {word:"A pli ta",meaning:"À plus tard",context:"Pour prendre congé — usage à vérifier."}
+  ];
+  const defaultState = {done:[false,false,false,false],attempts:[0,0,0,0],review:[],current:0,correct:[false,false,false,false]};
+  let state = loadState();
+  let selectedChoice = null;
+  let orderedWords = [];
+  let fillChecked = false;
+  let hintShown = false;
+  const $ = id => document.getElementById(id);
+  function loadState(){
+    try { const saved=JSON.parse(localStorage.getItem("madininaV2Progress")||"null"); if(saved && Array.isArray(saved.done) && saved.done.length===4) return {...defaultState,...saved}; } catch(e){}
+    return JSON.parse(JSON.stringify(defaultState));
+  }
+  function saveState(){try{localStorage.setItem("madininaV2Progress",JSON.stringify(state));}catch(e){}}
+  function setCompanion(message){$("companionMessage").textContent=message;}
+  function toast(message){const t=$("toast");t.textContent=message;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2600);}
+  function render(){
+    const done=state.done.filter(Boolean).length;
+    $("progressFill").style.width=(done/4*100)+"%";
+    $("progressPercent").textContent=Math.round(done/4*100)+" %";
+    $("progressBar").setAttribute("aria-valuenow",String(done/4*100));
+    $("successCount").textContent=done;
+    $("reviewCount").textContent=state.review.length ? state.review.length+" expression(s) à revoir" : "Ton carnet est prêt à se remplir.";
+    $("levelPill").textContent=done===4?"🌺 Mission réussie":done>=2?"🌿 Tu progresses":"🌱 Débutant";
+    activities.forEach((a,i)=>{$("status"+i).textContent=state.done[i]?"✓ Réussie":i===state.current?"En cours":"À découvrir";});
+    renderVocab();
+    renderActivity();
+  }
+  function renderVocab(){
+    $("vocabGrid").innerHTML="";
+    vocabulary.forEach((v,i)=>{
+      const card=document.createElement("article");card.className="vocab";
+      const strong=document.createElement("strong");strong.textContent=v.word;
+      const meaning=document.createElement("div");meaning.textContent=v.meaning;
+      const small=document.createElement("small");small.textContent=v.context;
+      const button=document.createElement("button");button.type="button";button.textContent=state.review.includes(i)?"✓ Dans mes révisions":"＋ À revoir";
+      button.addEventListener("click",()=>{if(state.review.includes(i)){state.review=state.review.filter(n=>n!==i);toast("Expression retirée des révisions.");}else{state.review.push(i);toast("Ajoutée à ton carnet. Bonne idée !");}saveState();render();});
+      card.append(strong,meaning,small,button);$("vocabGrid").append(card);
+    });
+  }
+  function scene(phrase,translation,speaker="Man Tine",avatar="🧑🏾‍🌾",pron=""){
+    return `<div class="scene"><div class="avatar" aria-hidden="true">${avatar}</div><div class="bubble"><div class="speaker">${speaker}</div><div class="kreyol">${phrase}</div><div class="translation">${translation}</div>${pron?`<div class="pron">${pron}</div>`:""}</div></div>`;
+  }
+  function audioPanel(){
+    return `<div class="audio-box"><strong>🎧 Écoute la voix d'un locuteur</strong><p style="margin:5px 0">Aucun enregistrement authentique n'est fourni dans cette version. Pour ajouter une voix réelle, place un fichier audio validé dans le dossier du site et renseigne son chemin ci-dessous.</p><label for="audioPath" style="font-size:.86rem;font-weight:750">Chemin du fichier audio (facultatif)</label><input class="fill-input" id="audioPath" type="text" placeholder="ex. audio/bonjou-sa-ou-fe.mp3" autocomplete="off"><div class="controls"><button class="btn btn-green" id="loadAudio" type="button">Charger cet audio</button><button class="btn btn-soft" id="sayIt" type="button">🔈 Lire le texte avec la voix du navigateur</button></div><audio id="authAudio" controls class="hidden"></audio><div class="audio-status" id="audioStatus">La lecture par synthèse vocale est facultative et n'est pas une prononciation authentique garantie.</div></div>`;
+  }
+  function renderActivity(){
+    const i=state.current;
+    $("activityTag").textContent=activities[i].tag;
+    $("activityTitle").textContent=activities[i].title;
+    $("activityIcon").textContent=activities[i].icon;
+    const body=$("activityBody");
+    if(i===0){
+      body.innerHTML=scene("Bonjou ! Sa ou fè ?","Bonjour ! Comment vas-tu ? / Qu'est-ce que tu fais ?")+"<p>Man Tine t'accueille au marché. Lis la phrase doucement. Essaie de la dire à voix haute, puis révèle le sens si tu veux.</p><button class='btn btn-soft' id='revealTranslation' type='button'>👀 Masquer / afficher la traduction</button>"+audioPanel()+"<div class='feedback'><strong>À retenir</strong>Une même expression peut prendre des nuances différentes selon le contexte, le ton et la personne à qui l'on parle.</div><div class='controls'><button class='btn btn-green' id='markRead' type='button'>J'ai essayé, continuer →</button></div>";
+      $("revealTranslation").addEventListener("click",()=>{const tr=body.querySelector(".translation");tr.classList.toggle("hidden");});
+      $("markRead").addEventListener("click",()=>completeCurrent("Bravo ! Tu as pris le temps d'écouter ou de lire la phrase. On passe à une petite conversation."));
+      $("loadAudio").addEventListener("click",()=>{
+        const path=$("audioPath").value.trim();const audio=$("authAudio");
+        if(!path){$("audioStatus").textContent="Entre le chemin d'un fichier audio que tu as obtenu auprès d'un locuteur ou d'une source autorisée.";return;}
+        audio.src=path;audio.classList.remove("hidden");audio.load();$("audioStatus").textContent="Fichier chargé si le chemin est correct. Vérifie que l'enregistrement est bien une voix martiniquaise validée.";
+      });
+      $("sayIt").addEventListener("click",()=>{
+        if(!("speechSynthesis" in window)){ $("audioStatus").textContent="La synthèse vocale n'est pas disponible dans ce navigateur.";return;}
+        const utterance=new SpeechSynthesisUtterance("Bonjou. Sa ou fè ?");
+        utterance.lang="fr-FR";utterance.rate=.82;
+        $("audioStatus").textContent="Lecture par la voix système en français : ce n'est pas une prononciation authentique du créole martiniquais.";
+        window.speechSynthesis.cancel();window.speechSynthesis.speak(utterance);
+      });
+    } else if(i===1){
+      body.innerHTML=scene("Sa ou fè ?","Comment vas-tu ? / Qu'est-ce que tu fais ?","Man Tine","🧑🏾‍🌾")+"<p class='activity-instruction'>Tu veux répondre que tu vas bien et remercier. Que choisis-tu ?</p><div class='options' id='choiceOptions'></div><div id='choiceFeedback'></div><div class='controls'><button class='btn btn-green' id='checkChoice' type='button'>Vérifier ma réponse</button><button class='btn btn-soft' id='retryChoice' type='button'>Réessayer</button></div>";
+      const options=[["Mwen byen, mèsi.","good"],["A pli ta !","bye"],["Mwen pa sav.","unknown"]];
+      const box=$("choiceOptions");
+      options.forEach(([label,val],n)=>{const b=document.createElement("button");b.type="button";b.className="option";b.innerHTML=`<span class="option-letter">${String.fromCharCode(65+n)}</span><span>${label}</span>`;b.addEventListener("click",()=>{selectedChoice=val;box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");});box.append(b);});
+      $("checkChoice").addEventListener("click",()=>{
+        state.attempts[1]++;
+        const fb=$("choiceFeedback");
+        if(selectedChoice==="good"){fb.innerHTML="<div class='feedback'><strong>Wi ! Bien joué ! 🌺</strong>« Mwen byen, mèsi » est ici la réponse attendue : « Je vais bien, merci. » Tu peux ensuite retourner la question, selon le contexte.</div>";completeCurrent("Ou fè sa byen ! Tu as choisi une réponse adaptée. « Ou fè sa byen » est un exemple à faire valider avant diffusion.");}
+        else if(!selectedChoice){fb.innerHTML="<div class='feedback warn'><strong>Prends ton temps.</strong>Choisis une proposition avant de vérifier. Tu peux aussi me demander un indice.</div>";}
+        else {fb.innerHTML="<div class='feedback warn'><strong>Pas tout à fait — c'est normal.</strong>Cette expression ne répond pas directement à la question. Relis les trois propositions et cherche celle qui exprime comment tu vas.</div>";setCompanion("Tu n'as rien perdu. Ici, on cherche une réponse qui parle de ton état, pas un au revoir. Essaie encore.");}
+        saveState();
+      });
+      $("retryChoice").addEventListener("click",()=>{selectedChoice=null;$("choiceFeedback").innerHTML="";box.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));setCompanion("On recommence tranquillement. Cherche la réponse qui dit comment tu vas et qui remercie.");});
+    } else if(i===2){
+      body.innerHTML=scene("Mwen byen, mèsi.","Je vais bien, merci.","Tu construis la réponse","🧩")+"<p class='activity-instruction'>Remets les mots dans l'ordre pour construire la réponse.</p><div class='answer-zone' id='answerZone' aria-label='Ta phrase construite'></div><div class='wordbank' id='wordBank'></div><div id='orderFeedback'></div><div class='controls'><button class='btn btn-green' id='checkOrder' type='button'>Vérifier la phrase</button><button class='btn btn-soft' id='clearOrder' type='button'>Tout recommencer</button></div>";
+      const words=["Mwen","byen,","mèsi."];
+      function drawWords(){
+        const bank=$("wordBank"),zone=$("answerZone");bank.innerHTML="";zone.innerHTML="";
+        words.forEach((w,idx)=>{if(orderedWords.includes(idx))return;const b=document.createElement("button");b.type="button";b.className="word-chip";b.textContent=w;b.addEventListener("click",()=>{orderedWords.push(idx);drawWords();});bank.append(b);});
+        orderedWords.forEach((idx,pos)=>{const b=document.createElement("button");b.type="button";b.className="word-chip";b.textContent=words[idx]+" ×";b.title="Retirer ce mot";b.addEventListener("click",()=>{orderedWords.splice(pos,1);drawWords();});zone.append(b);});
+      }
+      drawWords();
+      $("checkOrder").addEventListener("click",()=>{state.attempts[2]++;const correct=orderedWords.join(",")==="0,1,2";$("orderFeedback").innerHTML=correct?"<div class='feedback'><strong>Parfait ! 🧩</strong>Tu as remis la phrase dans le bon ordre. Répète-la à voix haute une fois.</div>":"<div class='feedback warn'><strong>Presque.</strong>Commence par « Mwen », puis ajoute le mot qui signifie « bien », et termine par le remerciement. Tu peux déplacer les mots en cliquant dessus.</div>";if(correct)completeCurrent("Belle construction ! Tu viens de reconstruire la phrase mot par mot.");else setCompanion("Tu peux déplacer les mots en cliquant sur ceux de la phrase. L'ordre attendu est sujet, puis le reste de la réponse.");saveState();});
+      $("clearOrder").addEventListener("click",()=>{orderedWords=[];drawWords();$("orderFeedback").innerHTML="";});
+    } else {
+      body.innerHTML=scene("É ou menm ?","Et toi ?","Man Tine","🧑🏾‍🌾")+"<p class='activity-instruction'>Complète la phrase : « Mwen ___, mèsi. »</p><p>Choisis le mot qui signifie ici « bien ».</p><div class='options' id='fillOptions'></div><div id='fillFeedback'></div><div class='controls'><button class='btn btn-green' id='checkFill' type='button'>Vérifier</button><button class='btn btn-soft' id='retryFill' type='button'>Réessayer</button></div>";
+      [["byen","good"],["ta","late"],["non","no"]].forEach(([label,val],n)=>{const b=document.createElement("button");b.type="button";b.className="option";b.innerHTML=`<span class="option-letter">${String.fromCharCode(65+n)}</span><span>${label}</span>`;b.addEventListener("click",()=>{fillChecked=val; $("fillOptions").querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");});$("fillOptions").append(b);});
+      $("checkFill").addEventListener("click",()=>{state.attempts[3]++;if(fillChecked==="good"){ $("fillFeedback").innerHTML="<div class='feedback'><strong>Oui, tu l'as ! ✨</strong>« Mwen byen, mèsi » est l'exemple de réponse retenu pour cette activité. Garde en tête que l'orthographe et les usages sont à valider avec une personne compétente.</div>";completeCurrent("Tu as terminé les quatre activités de la première mission. Prends un instant pour savourer ce premier pas !");}else if(!fillChecked){$("fillFeedback").innerHTML="<div class='feedback warn'>Choisis une réponse avant de vérifier. Tu peux demander un indice.</div>";}else{$("fillFeedback").innerHTML="<div class='feedback warn'><strong>Encore un essai ?</strong>Le mot recherché commence par « by- ». Regarde l'expression complète dans ton carnet.</div>";setCompanion("Indice : le mot attendu ressemble à « byen ». Tu peux revenir à l'expression complète dans ton carnet.");}saveState();});
+      $("retryFill").addEventListener("click",()=>{fillChecked=false;$("fillFeedback").innerHTML="";$("fillOptions").querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));});
+    }
+    if(state.done[i]){
+      const doneMsg=document.createElement("div");doneMsg.className="feedback";doneMsg.innerHTML="<strong>✓ Activité déjà réussie</strong>Tu peux la refaire autant de fois que tu veux, ou passer à l'étape suivante.";
+      body.append(doneMsg);
+      const next=document.createElement("div");next.className="controls";next.innerHTML=`<button class="btn btn-green" id="nextActivity">${i===3?"Revoir la mission ↻":"Activité suivante →"}</button>`;body.append(next);
+      $("nextActivity").addEventListener("click",()=>goTo((i+1)%4));
+    }
+  }
+  function completeCurrent(message){
+    const i=state.current;
+    if(!state.done[i]){state.done[i]=true;state.correct[i]=true;saveState();renderProgressOnly();}
+    setCompanion(message);
+    const done=state.done.filter(Boolean).length;
+    if(done===4){$("progressTitle").textContent="Mission 01 accomplie !";$("progressText").textContent="Tu as fait tes premiers pas. Reviens demain pour réviser ou ajoute tes expressions préférées au carnet.";toast("Mission terminée ! Ou ka fè sa ! 🌺");}
+    else toast("Activité réussie ! Une étape de plus 🌿");
+    renderProgressOnly();
+  }
+  function renderProgressOnly(){
+    const done=state.done.filter(Boolean).length;
+    $("progressFill").style.width=(done/4*100)+"%";$("progressPercent").textContent=Math.round(done/4*100)+" %";$("progressBar").setAttribute("aria-valuenow",String(done/4*100));
+    $("successCount").textContent=done;$("reviewCount").textContent=state.review.length?state.review.length+" expression(s) à revoir":"Ton carnet est prêt à se remplir.";
+    $("levelPill").textContent=done===4?"🌺 Mission réussie":done>=2?"🌿 Tu progresses":"🌱 Débutant";
+    activities.forEach((a,i)=>{$("status"+i).textContent=state.done[i]?"✓ Réussie":i===state.current?"En cours":"À découvrir";});
+  }
+  function goTo(i){state.current=i;selectedChoice=null;orderedWords=[];fillChecked=false;hintShown=false;saveState();render();$("mission").scrollIntoView({behavior:"smooth",block:"start"});}
+  $("hintBtn").addEventListener("click",()=>{
+    const hints=[
+      "Essaie de repérer le rythme de la phrase. « Bonjou » est la salutation. Lis ensuite la phrase entière à voix haute, sans chercher à tout analyser.",
+      "Cherche la réponse qui exprime comment tu vas. « Mwen byen, mèsi » est l'exemple de réponse attendu dans cette scène.",
+      "Commence par « Mwen ». Ensuite vient « byen, », puis « mèsi. » Tu peux retirer un mot en cliquant dessus.",
+      "Le mot recherché est « byen ». Regarde le carnet si tu veux revoir la phrase complète."
+    ];
+    setCompanion(hints[state.current]);toast("Indice affiché : prends ton temps.");
+  });
+  $("explainBtn").addEventListener("click",()=>{
+    const explanations=[
+      "Tu découvres une formule de salutation et de prise de nouvelles. Les mots ne se traduisent pas toujours un par un : c'est la situation qui aide à comprendre.",
+      "La question peut se comprendre comme une prise de nouvelles ou une question sur ce que fait la personne. Dans cette scène, on attend une réponse disant que tu vas bien.",
+      "Dans l'exemple « Mwen byen, mèsi », les éléments se suivent dans cet ordre. Appuie sur les mots pour les placer, puis appuie sur un mot placé pour le retirer.",
+      "On cherche à compléter « Mwen byen, mèsi ». Le carnet te donne le sens et le contexte de l'expression entière."
+    ];
+    setCompanion(explanations[state.current]);
+  });
+  $("reviewBtn").addEventListener("click",openReview);
+  function openReview(){
+    const box=$("reviewContent");box.innerHTML="";
+    if(!state.review.length){const p=document.createElement("p");p.textContent="Ton carnet de révision est vide pour l'instant. Dans la liste d'expressions plus bas, touche « + À revoir » pour ajouter celles que tu veux retenir.";box.append(p);}
+    else state.review.forEach(idx=>{const v=vocabulary[idx];const p=document.createElement("p");p.innerHTML=`<strong style="color:var(--green)">${v.word}</strong><br>${v.meaning}<br><small>${v.context}</small>`;box.append(p);});
+    $("reviewModal").classList.add("open");$("closeReview").focus();
+  }
+  $("closeReview").addEventListener("click",()=>$("reviewModal").classList.remove("open"));
+  $("reviewModal").addEventListener("click",e=>{if(e.target===$("reviewModal"))$("reviewModal").classList.remove("open");});
+  $("resetBtn").addEventListener("click",()=>$("resetModal").classList.add("open"));
+  $("cancelReset").addEventListener("click",()=>$("resetModal").classList.remove("open"));
+  $("confirmReset").addEventListener("click",()=>{state=JSON.parse(JSON.stringify(defaultState));saveState();$("resetModal").classList.remove("open");setCompanion("Bonjou ! On recommence ensemble, sans pression. Chaque répétition est une occasion d'apprendre.");render();goTo(0);toast("Ton parcours est reparti de zéro.");});
+  $("resetModal").addEventListener("click",e=>{if(e.target===$("resetModal"))$("resetModal").classList.remove("open");});
+  document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>goTo(Number(b.dataset.go))));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".modal-backdrop.open").forEach(m=>m.classList.remove("open"));});
+  render();
 })();
 </script>
 </body>
