@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 3 — Konben timoun ? · Compter · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 3 · Progression</div>
+  <h1>Yonn, dé, twa — Compter</h1>
+  <p>Compter ses mangos, donner son âge, parler des jours : les nombres ouvrent le marché, l'école et la conversation.</p>
+</header>
+
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Les nombres de 0 à 10</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">zewo</td><td class="fr">0</td></tr>
+  <tr><td class="cr">yonn</td><td class="fr">1</td></tr>
+  <tr><td class="cr">dé</td><td class="fr">2 (comme le français, mais bien ouvert)</td></tr>
+  <tr><td class="cr">twa</td><td class="fr">3</td></tr>
+  <tr><td class="cr">kat</td><td class="fr">4</td></tr>
+  <tr><td class="cr">senk</td><td class="fr">5</td></tr>
+  <tr><td class="cr">sis</td><td class="fr">6</td></tr>
+  <tr><td class="cr">sèt</td><td class="fr">7</td></tr>
+  <tr><td class="cr">uit</td><td class="fr">8</td></tr>
+  <tr><td class="cr">nèf</td><td class="fr">9</td></tr>
+  <tr><td class="cr">dis</td><td class="fr">10</td></tr>
+</table>
+</div>
+
+<h3>Aller plus loin, ti pa ti pa</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">onz</td><td class="fr">11</td></tr>
+  <tr><td class="cr">douz</td><td class="fr">12</td></tr>
+  <tr><td class="cr">ven</td><td class="fr">20</td></tr>
+  <tr><td class="cr">san</td><td class="fr">100</td></tr>
+</table>
+</div>
+
+<div class="note">
+  <strong>« Konben…? » = combien ?</strong>
+
+  Konben timoun ou ni ? = Combien d'enfants as-tu ?
+
+  <em>Mwen ni dé timoun.</em> = J'ai deux enfants.
+
+  <b>ni</b> = avoir — comme « ka » dans <em>mwen ka manjé</em>, il accompagne les verbes.
+</div>
+
+<div class="note-warning">
+  <strong>Les jours de la semaine :</strong>
+
+  lendi · madi · mèkredi · jédi · vandredi · sanmdi · dimanch
+
+  <em>Jòdi a sé lendi.</em> = Aujourd'hui c'est lundi. · <em>Demen sé madi.</em>
+
+  Et l'heure : <em>Ki lè ?</em> — <em>Lè katrè.</em> (Il est quatre heures.) — à faire confirmer à l'oreille, chacun a sa petite musique 😉
+</div>
+
+<!-- ========== 2. AVENTURE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : Man Tine s'y connaît en compte</h3>
+  <p>Tu achètes des mangos pour la fanmi. Man Tine sourit et te met à l'épreuve, doucement, comme toujours.</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Elle te demande : « Konben mango ou lé ? » (Combien de mangos veux-tu ?) — réponds avec un nombre.
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="a">Man Tine — Bonjou ! Konben mango ou lé ?</span></div>
+    <div><span class="b">Toi — Bonjou ! ……… mango, souplé. (dé / twa / kat…)</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> Elle te demande maintenant ce qu'on mange ce soir : « Konben moun manjé aswè ? »
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="a">Man Tine — Konben moun manjé aswè ?</span></div>
+    <div><span class="b">Toi — ……… moun. (donne le vrai nombre de ta famille !)</span></div>
+    <div><span class="a">Man Tine — Bèl fanmi an ou !</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> compte en créole ce qui t'entoure : yonn liv, dé kreyon, twa chéz… jusqu'à dis (10).</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. La comptine</h3>
+  <p>Compte à voix haute 3 fois, en tapant dans les mains sur chaque nombre :</p>
+  <p style="font-size:1.1rem;font-weight:800;color:var(--hibis)">yonn · dé · twa · kat · senk · sis · sèt · uit · nèf · dis</p>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à construire</h3>
+  <p>Réponds en entier avec « Mwen ni … » :</p>
+  <p>1. Combien as-tu de sœurs ? → <span class="say">Mwen ni ……… sè.</span></p>
+  <p>2. Combien as-tu de frères ? → <span class="say">Mwen ni ……… frè.</span></p>
+  <p>3. Combien de mangos as-tu mangées ? → <span class="say">Mwen ni manjé ……… mango.</span></p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>1. 4 en créole → <span class="say">………</span></p>
+  <p>2. 7 en créole → <span class="say">………</span></p>
+  <p>3. 5 en créole → <span class="say">………</span></p>
+  <p>4. 9 en créole → <span class="say">………</span></p>
+  <p>5. Combien ? → <span class="say">K………</span></p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Compter de 0 à 10, plus onz, douz, ven, san</li>
+    <li>Demander « Konben…? » et répondre avec « Mwen ni … »</li>
+    <li>Nommer les jours de la semaine</li>
+  </ul>
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  dé · twa · sèt · nèf · Konben · Mwen ni … · lendi → dimanch</p>
+</div>
+
+<footer>
+  Leçon 3 terminée ? Bravo !
+
+  Prochaine étape : <strong>Leçon 4 — Le temps qu'il fait</strong>
+
+  Yonn pa yonn pa ka fè gran. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"« Twa » = ?", c:["2","4","3"], a:2, why:"yonn, dé, twa : twa = 3."},
+  {q:"Sept se dit…", c:["sis","sèt","senk"], a:1, why:"sèt = 7 · sis = 6 · senk = 5."},
+  {q:"« Konben ? » sert à demander…", c:["combien ?","l'heure ?","comment tu t'appelles ?"], a:0, why:"Konben = combien — le premier mot du compteur."},
+  {q:"« Mwen ni dé timoun » veut dire…", c:["J'ai quatre enfants","Je vois deux enfants","J'ai deux enfants"], a:2, why:"ni = avoir, dé = 2."},
+  {q:"« San » vaut…", c:["10","20","100"], a:2, why:"san = 100 ; ven = 20 ; dis = 10."},
+  {q:"« Jòdi a sé lendi » signifie…", c:["Demain c'est lundi","Aujourd'hui c'est lundi","J'écoute lundi"], a:1, why:"jòdi a = aujourd'hui ; demen = demain."}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===Q.length ? ' — Parfait ! Ou ka konté byen !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('03',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>

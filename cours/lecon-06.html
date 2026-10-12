@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 6 — Konben sa kouté ? · Au marché · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 6 · Progression</div>
+  <h1>Konben sa kouté ? — Au marché</h1>
+  <p>Le grand retour chez Man Tine — mais cette fois, c'est toi qui passes commande. Fruits, prix, et les mots magiques de la politesse.</p>
+</header>
+
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Les fruits du marché</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">mango</td><td class="fr">mangue</td></tr>
+  <tr><td class="cr">anana</td><td class="fr">ananas</td></tr>
+  <tr><td class="cr">fig</td><td class="fr">banane (attention : ce n'est pas « figue » !)</td></tr>
+  <tr><td class="cr">ji a koko</td><td class="fr">l'eau de coco</td></tr>
+  <tr><td class="cr">kann</td><td class="fr">canne à sucre</td></tr>
+</table>
+</div>
+
+<h3>Commander et demander le prix</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">Konben sa kouté ?</td><td class="fr">Combien ça coûte ?</td></tr>
+  <tr><td class="cr">Ban mwen …</td><td class="fr">Donne-moi … / donnez-moi …</td></tr>
+  <tr><td class="cr">… souplé</td><td class="fr">… s'il te plaît / s'il vous plaît</td></tr>
+  <tr><td class="cr">Mèsi !</td><td class="fr">Merci !</td></tr>
+  <tr><td class="cr">Sa kouté … euro</td><td class="fr">Ça coûte … euros</td></tr>
+</table>
+</div>
+
+<div class="note">
+  <strong>Tout se combine avec les leçons 2 et 3 :</strong>
+
+  « Ban mwen <b>twòl</b> mango, souplé. » → mango = mangue, twòl = trois.
+
+  « Konben sa kouté ? » → « Sa kouté <b>kat</b> euro. »
+
+  Le prix tombe toujours entre « Konben sa kouté » et la réponse en euro.
+</div>
+
+<div class="note-warning">
+  <strong>Le piège « fig » :</strong> aux Antilles, une fig c'est une petite banane — pas un fruit violet ! Et une banane « classique » s'appelle banan. Demande toujours en montrant du doigt, le sourire fait le reste.
+</div>
+
+<!-- ========== 2. AVENTURE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : toi de l'autre côté de l'étal</h3>
+  <p>Réponse sympathique de Man Tine quand elle te voit arriver au marché : son sourire, ses étales de couleurs — mango, anana, fig, ji a koko. Cette fois, c'est TOI qui demandes.</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Montre le fruit qui te fait envie et utilise la formule magique : « Konben sa kouté ? »
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Bonjou Man Tine ! Konben sa kouté anana ?</span></div>
+    <div><span class="a">Man Tine — Twòl euro, chè ! E noubel anana, an-mwayè an ni (tout frais du matin) !</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> Commande ce que tu veux : nombre (leçon 3) + fruit + souplé. Puis remercie : « Mèsi ! »
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Ban mwen dé anana é on ti ji a koko, souplé.</span></div>
+    <div><span class="a">Man Tine — Byen alò ! Sa kouté siz euro a tout.</span></div>
+    <div><span class="b">Toi — Mèsi anpil, Man Tine ! A dominin ! (à bientôt !)</span></div>
+    <div><span class="a">Man Tine — A dominin, chè ! Byen jou !</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> rédige ton propre mini-dialogue de marché : 1 bonjour, 1 question de prix, 1 commande, 1 remerciement. Vocabulary : mango, anana, fig, ji a koko, kann.</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. Répétition à voix haute</h3>
+  <p>1. Konben sa kouté ? (le prix)</p>
+  <p>2. Ban mwen … souplé (commander)</p>
+  <p>3. mango — anana — fig — ji a koko — kann</p>
+  <p>4. Sa kouté … euro · Mèsi anpil !</p>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à construire</h3>
+  <p>1. « Je veux deux mangues, s'il te plaît » → <span class="say">………………</span></p>
+  <p>2. « Ça coûte cinq euros » → <span class="say">………………</span></p>
+  <p>3. « Combien coûte l'eau de coco ? » → <span class="say">………………</span></p>
+  <p style="font-size:.88rem;color:#7d5c66;margin-bottom:0">
+    Réponses : 1. Ban mwen dé mango, souplé. · 2. Sa kouté senk euro. · 3. Konben sa kouté ji a koko ?
+  </p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>1. Combien ça coûte ? → Konben sa …………… ?</p>
+  <p>2. une mangue → on ……………</p>
+  <p>3. la banane (antillaise) → la ……………</p>
+  <p>4. s'il te plaît → ……………</p>
+  <p>5. Donne-moi trois ananas → Ban mwen …………… anana.</p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Demander un prix : Konben sa kouté ?</li>
+    <li>Commander poliment : Ban mwen … souplé</li>
+    <li>Nommer 5 fruits/creations du marché (mango, anana, fig, ji a koko, kann)</li>
+  </ul>
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  konben sa kouté · ban mwen … souplé · sa kouté … euro · mèsi anpil</p>
+</div>
+
+<footer>
+  Leçon 6 terminée ? Douvan ! En avant vers la suite !
+
+  Prochaine étape : <strong>Leçon 7 — Poser des questions</strong>
+
+  Chak jou sé on don. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"« Konben sa kouté ? », c'est pour…", c:["dire bonjour","demander le prix","remercier"], a:1, why:"Konben = combien · c'est LA question du marché."},
+  {q:"« fig » aux Antilles désigne…", c:["une figue","une mangue","une banane"], a:2, why:"Attention au faux-ami ! fig = petite banane."},
+  {q:"Pour commander, on commence par :", c:["Ban mwen …","Konben …","Mèsi …"], a:0, why:"Ban mwen = donnez-moi, suivi du fruit et de « souplé »."},
+  {q:"« Ban mwen twòl mango, souplé » signifie…", c:["donne-moi trois mangues s'il te plaît","donne-moi trois ananas","je vend trois mangues"], a:0, why:"twòl = trois (leçon 3) · mango = mangue."},
+  {q:"Le marchand annonce « Sa kouté kat euro ». Le prix est…", c:["2 €","4 €","8 €"], a:1, why:"kat = quatre (leçon 3)."},
+  {q:"« ji a koko », c'est…", c:["le jus de canne","l'eau de coco","le lait de coco"], a:1, why:"ji = jus/eau · koko = coco : l'eau de coco."}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===Q.length ? ' — Parfait ! Direction le marché !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('06',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>

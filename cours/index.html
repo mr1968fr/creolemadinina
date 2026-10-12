@@ -29,7 +29,7 @@ footer{margin-top:34px;text-align:center;color:#a98b93;font-size:.85rem}
 </head>
 <body>
 <div class="page">
-<div class="top"><a class="retour" href="../index.html">🌺 ← Accueil Créole Madinina</a></div>
+<div class="top" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><a class="retour" href="../index.html">🌺 ← Accueil Créole Madinina</a><span id="chipP"></span></div>
 
 <header class="hero">
 <div class="kicker">Section cours</div>
@@ -37,41 +37,41 @@ footer{margin-top:34px;text-align:center;color:#a98b93;font-size:.85rem}
 <p>Chaque leçon = un petit pas : un peu de vocabulaire, un dialogue, des exemples, et un mini-quiz pour vérifier. Commence par la leçon 1, les autres ouvriront au fil du temps.</p>
 </header>
 
-<a class="lesson open" href="lecon-01.html">
+<a class="lesson open" href="lecon-01.html" data-lecon="01">
 <span class="num">1</span>
 <div><h3>Bonjou ! — Saluer et se présenter</h3><p>Dire bonjour, demander des nouvelles, donner son nom et d'où l'on vient.</p></div>
 <span class="badge">disponible</span>
 </a>
 
-<div class="lesson soon">
+<a class="lesson open" href="lecon-02.html" data-lecon="02">
 <span class="num">2</span>
 <div><h3>La famille</h3><p>Manman, papa, zanfan, piti piti : présenter les siens.</p></div>
-<span class="badge">à venir</span>
-</div>
+<span class="badge">disponible</span>
+</a>
 
-<div class="lesson soon">
+<a class="lesson open" href="lecon-03.html" data-lecon="03">
 <span class="num">3</span>
 <div><h3>Compter</h3><p>Les nombres, l'heure, les jours de la semaine.</p></div>
-<span class="badge">à venir</span>
-</div>
+<span class="badge">disponible</span>
+</a>
 
-<div class="lesson soon">
+<a class="lesson open" href="lecon-04.html" data-lecon="04">
 <span class="num">4</span>
 <div><h3>Le temps qu'il fait</h3><p>Soleil, pluie, cyclone : parler météo comme tout le monde.</p></div>
-<span class="badge">à venir</span>
-</div>
+<span class="badge">disponible</span>
+</a>
 
-<div class="lesson soon">
+<a class="lesson open" href="lecon-05.html" data-lecon="05">
 <span class="num">5</span>
 <div><h3>Raconter sa journée</h3><p>Se lever, manger, travailler, dormir : la routine au quotidien.</p></div>
-<span class="badge">à venir</span>
-</div>
+<span class="badge">disponible</span>
+</a>
 
-<div class="lesson soon">
+<a class="lesson open" href="lecon-06.html" data-lecon="06">
 <span class="num">6</span>
 <div><h3>Au marché</h3><p>Demander, marchander, remercier : les gestes du marché créole.</p></div>
-<span class="badge">à venir</span>
-</div>
+<span class="badge">disponible</span>
+</a>
 
 <div class="lesson soon">
 <span class="num">7</span>
@@ -87,5 +87,20 @@ footer{margin-top:34px;text-align:center;color:#a98b93;font-size:.85rem}
 
 <footer>Ti pa ti pa — les leçons arrivent les unes après les autres. 🌺</footer>
 </div>
+<script src="../js/profil.js"></script>
+<script>
+if(window.MADININA){
+  MADININA.puce('#chipP');
+  var fini = MADININA.lecons();
+  document.querySelectorAll('a.lesson[data-lecon]').forEach(function(el){
+    var n = el.getAttribute('data-lecon');
+    var b = el.querySelector('.badge');
+    if(fini[n] && fini[n].ok){
+      b.textContent = '✔ ' + (fini[n].quiz != null ? fini[n].quiz.s + '/' + fini[n].quiz.t : 'terminée');
+      b.style.color = '#2e7d32'; b.style.background = '#e4f2e5';
+    }
+  });
+}
+</script>
 </body>
 </html>

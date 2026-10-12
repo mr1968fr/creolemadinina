@@ -57,7 +57,7 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 <body>
 <div class="page">
 
-<div class="top"><a class="retour" href="index.html">🌺 ← Les cours</a></div>
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
 
 <header class="hero">
   <div class="kicker">Leçon 1 · Progression</div>
@@ -252,10 +252,13 @@ function draw(){
       (s===6 ? ' — Parfait ! Ou ka alé byen !' :
        (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
     document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('01',s,Q.length);
   }
 }
 function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
 draw();
 </script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
 </body>
 </html>

@@ -152,7 +152,7 @@ footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
 <body>
 <nav class="topbar" aria-label="Navigation principale">
   <div class="brand"><div class="brand-mark" aria-hidden="true">✿</div><div>Créole Madinina<small>Apprendre le kréyol Matinik, ti pa ti pa</small></div></div>
-  <div class="top-actions"><span class="pill" id="levelPill">🌱 Débutant</span><button class="pill" id="resetBtn" type="button" title="Recommencer le parcours">↺ Réinitialiser</button></div>
+  <div class="top-actions"><span id="chipP"></span><span class="pill" id="levelPill">🌱 Débutant</span><button class="pill" id="resetBtn" type="button" title="Recommencer le parcours">↺ Réinitialiser</button></div>
 </nav>
 
 <header class="hero">
@@ -226,7 +226,8 @@ footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
   <section id="rubriques">
     <div class="section-head"><div><h2>Toutes les rubriques</h2><p>Au-delà de la mission 01, le site grandit section par section.</p></div></div>
     <div class="rub-grid">
-      <a class="rub-card" href="cours/"><span class="emoji">🌺</span><h3>Les cours</h3><p>Leçons progressives — la leçon 1 « Bonjou ! Saluer et se présenter » est disponible, avec quiz.</p><span class="st">✓ En ligne</span></a>
+      <a class="rub-card" href="mon-espace/"><span class="emoji">👤</span><h3>Mon espace</h3><p>Crée ton profil (sur cet appareil), connecte-toi et suis tes leçons terminées et tes meilleurs scores aux quiz.</p><span class="st">✓ Nouveau</span></a>
+      <a class="rub-card" href="cours/"><span class="emoji">🌺</span><h3>Les cours</h3><p>Leçons progressives — six leçons disponibles avec quiz, du bonjour au marché. Ton suivi s'affiche si tu es connecté.</p><span class="st">✓ En ligne</span></a>
       <a class="rub-card" href="prononciation/"><span class="emoji">🔤</span><h3>Prononciation pour francophones</h3><p>Le créole se lit presque comme il s'écrit : les sons qui changent, étape par étape.</p><span class="st">✓ Nouveau</span></a>
       <a class="rub-card" href="expressions/"><span class="emoji">💬</span><h3>Expressions & proverbes</h3><p>Les images qui font la richesse de la langue : réflexe de la vie antillaise.</p><span class="st">✓ En ligne</span></a>
       <a class="rub-card" href="flashcards/"><span class="emoji">🃏</span><h3>Flashcards du pays</h3><p>Révise les mots avec des cartes décorées de colibris, hibiscus et plages. Tes réussites sont mémorisées.</p><span class="st">✓ Nouveau</span></a>
@@ -438,5 +439,7 @@ footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
   render();
 })();
 </script>
+<script src="js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP','mon-espace/');</script>
 </body>
 </html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14543f">
+<title>Mon espace — Créole Madinina</title>
+<style>
+:root{--green:#14543f;--green2:#20765a;--mint:#e4f3eb;--yellow:#f5c451;--sand:#fbf6ec;--paper:#fffefa;--ink:#24332f;--muted:#66766f;--coral:#c45b3c;--line:#e5e5d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.topbar{display:flex;align-items:center;justify-content:space-between;max-width:880px;margin:auto;padding:16px 22px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850}
+.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:var(--green);color:var(--yellow);font-size:21px}
+.brand small{display:block;font-size:.72rem;color:var(--muted);font-weight:650}
+.retour{color:var(--green);font-weight:800;text-decoration:none;font-size:.9rem;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px}
+.hero{background:linear-gradient(120deg,#104832,#20765a);color:#fff;margin:0 0 8px}
+.hero-inner{max-width:880px;margin:auto;padding:32px 22px 40px}
+.hero h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:10px 0 6px;letter-spacing:-.03em}
+.hero h1 span{color:var(--yellow)}
+.hero p{color:#e4f3eb;margin:0;max-width:600px}
+.eyebrow{display:inline-flex;border:1px solid #ffffff55;background:#ffffff12;border-radius:999px;padding:7px 12px;font-size:.8rem;font-weight:800;letter-spacing:.04em}
+main{max-width:880px;margin:auto;padding:8px 22px 60px}
+.pan{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 22px #173b2b0f;margin-bottom:18px}
+.pan h2{margin:.1em 0 .5em;font-size:1.2rem;color:var(--green)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;color:var(--green);font-size:.9rem}
+.chips button.sel{background:var(--green);color:#fff;border-color:var(--green)}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px;max-width:340px}
+label{font-size:.82rem;font-weight:800;color:var(--green)}
+input{padding:11px 14px;border:1.5px solid var(--line);border-radius:11px;font:inherit}
+input:focus{outline:3px solid #e5a90066;border-color:var(--green)}
+.btn{border:0;border-radius:12px;padding:12px 20px;font-weight:800;cursor:pointer;font-size:.95rem}
+.btn-vert{background:var(--green);color:#fff}
+.btn-doux{background:var(--mint);color:var(--green);border:1px solid var(--line)}
+.btn-jaune{background:var(--yellow);color:#4a3a10}
+.statut{min-height:1.3em;font-weight:700;font-size:.88rem}
+.statut.ok{color:var(--green)}.statut.ko{color:var(--coral)}
+.lecon{display:flex;gap:14px;align-items:center;padding:12px 6px;border-bottom:1px dotted var(--line)}
+.lecon:last-child{border-bottom:0}
+.lecon .n{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:900;color:#fff;background:var(--green2);flex-shrink:0}
+.lecon .n.fait{background:var(--yellow);color:#4a3a10}
+.lecon .t{flex:1}
+.lecon .t b{display:block}
+.lecon .t small{color:var(--muted)}
+.lecon .score{font-weight:800;color:var(--green2);font-size:.9rem;white-space:nowrap}
+.lecon .score a{color:var(--coral);font-weight:800;text-decoration:none;margin-left:8px;font-size:.82rem}
+.barre{height:10px;background:#e5ece7;border-radius:99px;overflow:hidden;margin:14px 0 4px}
+.barre i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),var(--yellow));width:0%}
+.note{margin-top:16px;padding:14px 18px;border-left:5px solid var(--yellow);background:#fff9e9;border-radius:0 14px 14px 0;font-size:.88rem}
+.mini{font-size:.8rem;color:var(--muted);margin-top:6px}
+footer{background:#18382d;color:#c7d8ce;padding:26px 22px;text-align:center;font-size:.9rem}
+footer a{color:#ffd98a;font-weight:700}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <div class="brand"><div class="brand-mark">✿</div><div>Créole Madinina<small>Apprendre le kréyol Matinik, ti pa ti pa</small></div></div>
+  <a class="retour" href="../index.html">← Accueil</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">👤 MON ESPACE</span>
+    <h1>Ton suivi, <span>ti pa ti pa</span></h1>
+    <p>Un profil par personne, sur cet appareil. Les leçons terminées, le meilleur score et l'historique de chaque essai se gardent sous ton prénom — rien ne part sur internet.</p>
+  </div>
+</header>
+
+<main>
+  <!-- PANNEAU CONNEXION -->
+  <div class="pan" id="panLogin">
+    <h2>Qui es-tu ? 🌺</h2>
+    <div class="chips" id="chips"></div>
+    <fieldset>
+      <label for="code">Pseudo (minuscules)</label>
+      <input id="code" autocomplete="username" placeholder="ex. soso">
+      <label for="mdp">Mot de passe</label>
+      <input id="mdp" type="password" autocomplete="current-password" placeholder="••••••">
+    </fieldset>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+      <button class="btn btn-vert" onclick="connexion()">Entrer</button>
+      <button class="btn btn-jaune" onclick="creer()">Créer mon profil</button>
+    </div>
+    <p class="statut" id="statut"></p>
+    <p class="mini">💡 Le profil vit uniquement sur cet appareil : téléphone de SOSO = son suivi, tablette de la maison = le tien.</p>
+  </div>
+
+  <!-- PANNEAU SUIVI -->
+  <div class="pan" id="panSuivi" style="display:none">
+    <h2 id="hello">Bonjou !</h2>
+    <div class="barre"><i id="barre"></i></div>
+    <p id="suiviGlobal" style="font-weight:800;color:var(--green);margin:4px 0 14px"></p>
+    <div id="liste"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+      <a class="btn btn-vert" style="text-decoration:none" href="../cours/">📚 Continuer les leçons</a>
+      <button class="btn btn-doux" onclick="MADININA.deconnecter();location.reload()">Changer de profil</button>
+    </div>
+    <div class="note"><strong>🔒 Honnêteté technique.</strong>Ton mot de passe n'est jamais enregistré tel quel (empreinte salée). Mais tout reste local : un expert qui fouillerait l'appareil pourrait retrouver les données. C'est un suivi doux, pas un coffre-fort.</div>
+  </div>
+</main>
+
+<footer><strong>Créole Madinina · Ti pa ti pa 🌺</strong><br><a href="../index.html">← Retour à l'accueil</a></footer>
+
+<script src="../js/profil.js"></script>
+<script>
+var LECONS=[
+ ["01","Bonjou ! — Saluer et se présenter","Salutations, ou/zot, se présenter"],
+ ["02","La famille","Manman, papa, timoun, an mwen"],
+ ["03","Compter","Les nombres, l'heure, les jours"],
+ ["04","Le temps qu'il fait","Soley, lapli, van, cho"],
+ ["05","Raconter sa journée","Lévé, manjé, travay, domi — mwen ka…"],
+ ["06","Au marché","Konben sa koute ? Mango, anana, ji"]
+];
+
+function statut(t,ok){var s=document.getElementById("statut");s.textContent=t||"";s.className="statut "+(ok?"ok":"ko");}
+
+function peindreChips(){
+  var c=document.getElementById("chips"),codes=MADININA.listeCodes();
+  c.innerHTML=codes.map(function(x){return '<button data-c="'+x+'">👤 '+x+'</button>'}).join("");
+  c.querySelectorAll("button").forEach(function(b){b.onclick=function(){document.getElementById("code").value=b.dataset.c;document.getElementById("mdp").focus();}});
+}
+
+function connexion(){
+  var code=document.getElementById("code").value,mdp=document.getElementById("mdp").value;
+  MADININA.connecter(code,mdp).then(function(r){
+    if(r.ok)location.reload();
+    else statut(r.erreur,false);
+  });
+}
+function creer(){
+  var code=document.getElementById("code").value,mdp=document.getElementById("mdp").value;
+  MADININA.creer(code,mdp).then(function(r){
+    if(r.ok)location.reload();
+    else statut(r.erreur,false);
+  });
+}
+document.getElementById("mdp").addEventListener("keydown",function(e){if(e.key==="Enter")connexion();});
+document.getElementById("code").addEventListener("keydown",function(e){if(e.key==="Enter")document.getElementById("mdp").focus();});
+
+/* ----- affichage suivi ----- */
+var actif=MADININA.actif();
+if(actif){
+  document.getElementById("panLogin").style.display="none";
+  var pan=document.getElementById("panSuivi");pan.style.display="block";
+  document.getElementById("hello").textContent="Bonjou "+actif.charAt(0).toUpperCase()+actif.slice(1)+" ! 🌺";
+  var etats=MADININA.lecons()||{};
+  var fait=0,html="";
+  for(var i=0;i<LECONS.length;i++){
+    var id=LECONS[i][0],e=etats[id];
+    var ok=e&&e.ok;
+    if(ok)fait++;
+    var hist=(e&&e.hist)||[];
+    var detail="";
+    if(hist.length){
+      var derniers=hist.slice(-4).map(function(h){var j=h.d.split("-");return h.s+"/"+h.t+" le "+j[2]+"/"+j[1]}).join(" · ");
+      detail='<br><small style="color:var(--green2);font-weight:700">📈 '+hist.length+' essai'+(hist.length>1?'s':'')+' : '+(hist.length>4?'… ':'')+derniers+'</small>';
+    }
+    html+='<div class="lecon"><span class="n'+(ok?' fait':'')+'">'+(ok?'✓':'0'+parseInt(id))+'</span>'
+      +'<div class="t"><b>'+LECONS[i][1]+'</b><small>'+LECONS[i][2]+'</small>'+detail+'</div>'
+      +'<span class="score">'+(e&&e.quiz?(ok?'✔ terminée · quiz ':'quiz ')+e.quiz.s+'/'+e.quiz.t:'à faire')+'<a href="../cours/lecon-'+id+'.html">'+(ok?'revoir →':'y aller →')+'</a></span></div>';
+  }
+  document.getElementById("liste").innerHTML=html;
+  document.getElementById("barre").style.width=Math.round(100*fait/LECONS.length)+"%";
+  document.getElementById("suiviGlobal").textContent=fait===LECONS.length
+    ? "🎉 Toutes les leçons sont terminées — zwazo a fè nich a li !"
+    : fait+" leçon"+(fait>1?"s":"")+" terminée"+(fait>1?"s":"")+" sur "+LECONS.length+" — ti pa ti pa…";
+}else{
+  peindreChips();
+}
+</script>
+</body>
+</html>

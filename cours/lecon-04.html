@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 4 — I ka fè soley ? · Le temps qu'il fait · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 4 · Progression</div>
+  <h1>Soley ou lapli ? — Le temps qu'il fait</h1>
+  <p>Aux Antilles, le temps n'est pas un sujet de petite conversation : c'est la vie des jardins, de la plage et parfois la sécurité de tous. On en parle tous les jours.</p>
+</header>
+
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Les mots du ciel</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">soley</td><td class="fr">le soleil</td></tr>
+  <tr><td class="cr">lapli</td><td class="fr">la pluie</td></tr>
+  <tr><td class="cr">van</td><td class="fr">le vent</td></tr>
+  <tr><td class="cr">nyaj</td><td class="fr">le nuage</td></tr>
+  <tr><td class="cr">cho</td><td class="fr">chaud (lèmpli — il fait très chaud et humide)</td></tr>
+  <tr><td class="cr">fre</td><td class="fr">froid (« fraîcheur » : la petite brise du soir qu'on attend)</td></tr>
+  <tr><td class="cr">siklonn</td><td class="fr">le cyclone — un mot sérieux, pas un jeu</td></tr>
+</table>
+</div>
+
+<div class="note">
+  <strong>« I ka fè… » = il fait…</strong>
+
+  <em>I ka fè soley jòdi a.</em> = Il fait beau/du soleil aujourd'hui.
+
+  <em>I ka fè cho.</em> = Il fait chaud.
+
+  <em>Lapli ka tonbé.</em> = Il pleut (litt. la pluie tombe).
+
+  Le petit <b>ka</b> déjà rencontré : ici aussi, il accompagne l'action.
+</div>
+
+<div class="note-warning">
+  <strong>⚠ Le cyclone, c'est du sérieux :</strong>
+
+  La saison des cyclones court d'environ juin à novembre. Quand les sirènes et la radio préviennent, on prépare la maison, on écoute les consignes, on solidarise avec les voisins. Le créole d'alerte (RCI Martinique, France-Antilles) s'apprend aussi pour ça : comprendre vite peut sauver.
+</div>
+
+<!-- ========== 2. AVENTURE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : plage ou pas plage demain ?</h3>
+  <p>Tu veux aller à la plage demain avec ta famille. Man Tine lève les yeux au ciel, tâte le vent du doigt mouillé (méthode ancestrale officielle 😉).</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Demande-lui le temps qu'il fait aujourd'hui : « I ka fè ki tan jòdi a ? »
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Man Tine, i ka fè ki tan jòdi a ?</span></div>
+    <div><span class="a">Man Tine — I ka fè soley, mé nyaj la ka pwoche…</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> Nuages à l'horizon = possible pluie. Prépare le plan B : « Lapli ké tonbé ? » (va-t-il pleuvoir ?)
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — É demen ? Lapli ké tonbé ?</span></div>
+    <div><span class="a">Man Tine — Pétèt a matin an, atèmélan ké fè bèl wi !</span></div>
+    <div><span class="b">Toi — An nou ay laplas aswè-tan konsa !</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> regarde par la fenêtre et annonce la météo en créole : « I ka fè …… jòdi a ». Compte les nuages : yonn nyaj, dé nyaj…</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. Répétition à voix haute</h3>
+  <p>Dis chaque mot 3 fois, en mimant :</p>
+  <ol>
+    <li>soley ☀️ (cercle avec les bras)</li>
+    <li>lapli 🌧 (doigts qui tombent)</li>
+    <li>van 🌬 (bras qui ondulent)</li>
+    <li>cho 🔥 (on s'évente)</li>
+    <li>fre 🍃 (on se frictionne doucement)</li>
+  </ol>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à construire</h3>
+  <p>Annonce la météo avec « I ka fè … » :</p>
+  <p>1. Il fait beau aujourd'hui → <span class="say">………………</span></p>
+  <p>2. Il fait chaud → <span class="say">………………</span></p>
+  <p>3. Il pleut (avec « tonbé ») → <span class="say">………………</span></p>
+  <p style="font-size:.88rem;color:#7d5c66;margin-bottom:0">
+    Réponses : 1. I ka fè soley jòdi a. · 2. I ka fè cho. · 3. Lapli ka tonbé.
+  </p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>1. la pluie → <span class="say">………</span></p>
+  <p>2. le vent → <span class="say">………</span></p>
+  <p>3. le nuage → <span class="say">………</span></p>
+  <p>4. chaud → <span class="say">………</span></p>
+  <p>5. le cyclone → <span class="say">………</span></p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Nommer soleil, pluie, vent, nuage (soley, lapli, van, nyaj)</li>
+    <li>Décrire le temps avec <em>I ka fè…</em> et <em>Lapli ka tonbé</em></li>
+    <li>Pourquoi le mot <em>siklonn</em> est un mot sérieux</li>
+  </ul>
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  soley · lapli ka tonbé · i ka fè cho · nyaj · fre</p>
+</div>
+
+<footer>
+  Leçon 4 terminée ? Bravo !
+
+  Prochaine étape : <strong>Leçon 5 — Raconter sa journée</strong>
+
+  Aprè lapli, soley. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"« Soley » signifie…", c:["le vent","le soleil","le nuage"], a:1, why:"Soley = soleil ; van = vent ; nyaj = nuage."},
+  {q:"Pour dire « il fait chaud » :", c:["I ka fè cho","I ka cho","Cho ka fè"], a:0, why:"I ka fè + météo : la construction du temps qu'il fait."},
+  {q:"« Lapli ka tonbé » veut dire…", c:["la pluie va arriver","il pleut","il a beaucoup plu"], a:1, why:"Litt. la pluie tombe = il pleut maintenant."},
+  {q:"« Van » = …", c:["la brise fraîche","la tempête","le vent"], a:2, why:"Van = vent ; siklonn = cyclone."},
+  {q:"La saison des cyclones, c'est environ…", c:["décembre à mars","juin à novembre","toute l'année pareil"], a:1, why:"On prépare la maison et on écoute les consignes dans cette période."},
+  {q:"« I ka fè soley jòdi a » signifie…", c:["il faisait beau hier","il fait beau aujourd'hui","il fera beau demain"], a:1, why:"jòdi a = aujourd'hui (vu à la leçon 3)."}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===Q.length ? ' — Parfait ! I ka fè soley sou ou !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('04',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>
