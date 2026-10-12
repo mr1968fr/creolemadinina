@@ -95,6 +95,15 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 </div>
 
 <div class="card">
+  <span class="tag">expression · 🎧 avec voix authentique</span>
+  <div class="cr">« Sa ka maché ? »</div>
+  <div class="lit">Littéralement : ça marche ?</div>
+  <div class="sens">Comment ça va ? Une autre façon, très courante, de prendre des nouvelles. Bonne voisine de « Sa ou fè ? » de la leçon 1.</div>
+  <audio controls src="../audio/sa-ka-mache.mp3" style="width:100%;margin-top:10px"></audio>
+  <p style="font-size:.78rem;color:#8a6d75;margin:8px 0 0">🎧 Extrait authentique avec la définition par le locuteur lui-même — merci au créateur (<a href="https://www.facebook.com/watch/?v=956056037425381" target="_blank" rel="noopener" style="font-weight:700">vidéo Facebook d'origine</a>).</p>
+</div>
+
+<div class="card">
   <span class="tag">expression</span>
   <div class="cr">« Kenbe fem ! »</div>
   <div class="lit">Littéralement : tiens fort !</div>
@@ -213,7 +222,7 @@ footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
 <div class="acquis">
   <p><strong>À la fin de cette page, tu connais :</strong></p>
   <ul>
-    <li>6 expressions courantes de la vie quotidienne</li>
+    <li>7 expressions courantes de la vie quotidienne</li>
     <li>3 proverbes très utilisés en Martinique</li>
     <li>Le sens profond derrière les images du créole</li>
   </ul>
@@ -238,7 +247,8 @@ var Q = [
   {q:"Pour encourager quelqu’un qui est fatigué, on dit…", c:["An doudou","Kenbe fem !","Ka viré-touné"], a:1, why:"Kenbe fem ! = tiens bon, courage."},
   {q:"« An nou ay ! » sert à…", c:["Dire au revoir","Demander des nouvelles","Lancer un mouvement / Allons-y"], a:2, why:"An nou ay ! = Allons-y ! On bouge !"},
   {q:"Le proverbe « Ti pa ti pa, zwazo ka fè nich a li » parle de…", c:["La persévérance","La vitesse","La nourriture"], a:0, why:"Petit à petit, l’oiseau fait son nid → la persévérance paie."},
-  {q:"« Pa vanté canaval avan mi-carême » signifie…", c:["Le carnaval est fini","Il faut danser","Ne chante pas victoire trop tôt"], a:2, why:"Ne vends pas la peau de l’ours avant de l’avoir tué."}
+  {q:"« Pa vanté canaval avan mi-carême » signifie…", c:["Le carnaval est fini","Il faut danser","Ne chante pas victoire trop tôt"], a:2, why:"Ne vends pas la peau de l’ours avant de l’avoir tué."},
+  {q:"« Sa ka maché ? » signifie…", c:["Ça va mal, ça casse","Comment ça va ?","Ça marche sur la route"], a:1, why:"Ça ressemble à « ça marche », mais c'est une façon de prendre des nouvelles !"}
 ];
 
 var rep = new Array(Q.length).fill(-1);
@@ -266,8 +276,8 @@ function draw(){
     var sc=document.getElementById('score');
     sc.style.display='block';
     sc.textContent = '🏁 Score : '+s+' / '+Q.length +
-      (s===6 ? ' — Parfait ! Ou ka kenbe fem !' :
-       (s>=4 ? ' — Byen ! Relis les expressions.' : ' — Recommence, ti pa ti pa.'));
+      (s===7 ? ' — Parfait ! Ou ka kenbe fem !' :
+       (s>=5 ? ' — Byen ! Relis les expressions.' : ' — Recommence, ti pa ti pa.'));
     document.getElementById('reco').style.display='inline-block';
   }
 }
