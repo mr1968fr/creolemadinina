@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 9 — Koté plaj la yé ? Se déplacer · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+.step.done{background:#e4f2e5;color:var(--feuille)}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 9 · Progression</div>
+  <h1>Koté plaj la yé ? — Se déplacer et demander son chemin</h1>
+  <p>Perdu sur la route du marché ? Pas de panique : avec koté, a dwèt, a goch et tou dwèt, tu trouves ton chemin partout — et tu peux même guider les autres. Les questions de la leçon 7 te resservent déjà !</p>
+</header>
+
+<!-- BARRE DE PROGRESSION -->
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS DE RÉFÉRENCE ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Demander son chemin (rappel leçon 7)</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">Koté plaj la yé ?</td><td class="fr">Où est la plage ?</td></tr>
+  <tr><td class="cr">Koté mache a yé ?</td><td class="fr">Où est le marché ? (attention : <em>mache</em> = marché, pas « marcher » !)</td></tr>
+  <tr><td class="cr">Ki jan pou ale a legliz la ?</td><td class="fr">Comment aller à l'église ?</td></tr>
+  <tr><td class="cr">Pardon, ki lè taksi a ka pasé ?</td><td class="fr">Excusez-moi, à quelle heure passe le taxi ?</td></tr>
+</table>
+</div>
+
+<h3>Les directions : les quatre mots magiques</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">a dwèt</td><td class="fr">à droite — <em>Tounen a dwèt la !</em> = tourne à droite !</td></tr>
+  <tr><td class="cr">a goch</td><td class="fr">à gauche — <em>Pran a goch opwè mache a.</em> = prends à gauche près du marché.</td></tr>
+  <tr><td class="cr">tou dwèt</td><td class="fr">tout droit — <em>Alé tou dwèt, pa tounen !</em> = va tout droit, ne tourne pas !</td></tr>
+  <tr><td class="cr">tounen</td><td class="fr">tourner / revenir — <em>Tounen a dwèt, puis a goch.</em></td></tr>
+</table>
+</div>
+
+<h3>Situer : près, loin, devant, derrière</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">opwè</td><td class="fr">près de — <em>Plaj la opwè vilaj la.</em> = la plage est près du village.</td></tr>
+  <tr><td class="cr">lwen</td><td class="fr">loin — <em>I pa lwen !</em> = ce n'est pas loin !</td></tr>
+  <tr><td class="cr">douvan</td><td class="fr">devant — <em>Taxi a douvan legliz la.</em></td></tr>
+  <tr><td class="cr">dèyè</td><td class="fr">derrière — <em>Mache a dèyè legliz la.</em></td></tr>
+  <tr><td class="cr">chimen</td><td class="fr">le chemin / la route — <em>Pran ti chimen sa a.</em> = prends ce petit chemin.</td></tr>
+</table>
+</div>
+
+<h3>Se déplacer : verbes et moyens</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">ale<button class="jm" data-mot="ale" type="button" aria-label="Écouter ale"></button></td><td class="fr">aller — <em>Mwen kay ale a plaj la demen.</em></td></tr>
+  <tr><td class="cr">vini</td><td class="fr">venir — <em>Alò vini o mache !</em> = viens donc au marché !</td></tr>
+  <tr><td class="cr">tounen</td><td class="fr">revenir (et tourner !) — <em>Mwen kay tounen sanmdi.</em></td></tr>
+  <tr><td class="cr">a pye</td><td class="fr">à pied — <em>Nou ka ale a pye jòdi a.</em></td></tr>
+  <tr><td class="cr">an machin / an taksi</td><td class="fr">en voiture / en taxi — <em>An taksi i pli vit !</em> = en taxi c'est plus vite !</td></tr>
+</table>
+</div>
+
+<div class="note-warning">
+  <strong>Point de grammaire important — pour donner un ordre, le verbe seul suffit :</strong>
+
+  En créole, l'impératif n'a pas de marqueur ni de petit mot : <em>Alé !</em> = va ! · <em>Tounen a dwèt !</em> = tourne à droite ! · <em>Pran ti chimen an !</em> = prends le petit chemin !
+
+  Pour interdire, on ajoute simplement <strong>pa</strong> : <em>Pa alé lonmen !</em> = ne va pas plus loin !
+</div>
+
+<div class="note">
+  <strong>Petit mot de Man Tine :</strong> si tu ne trouves pas, dis-le franchement : <em>Mwen pèdi chimen mwen !</em> = je suis perdu ! Les gens t'aideront volontiers — et remercie toujours : <em>mèsi<button class="jm" data-mot="merci" type="button" aria-label="Écouter merci"></button> an lo !</em> (merci beaucoup !).
+</div>
+
+<div class="note">
+  <strong>Ti mot culturel :</strong> à Madinina, on « demande son chemin » à tout le monde, c'est normal et c'est même gentil. Une réponse commence souvent par <em>Alé …</em> ou <em>Pran …</em> : c'est l'impératif, personne ne te donne d'ordre, on t'indique la route avec le sourire !
+</div>
+
+<!-- ========== 2. AVENTURE INTERACTIVE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : Retrouver le chemin de la plage</h3>
+  <p>Samedi promis, samedi dû — tu reviens comme convenu à la leçon 8 ! Mais cette fois, c'est Man Tine qui t'attend à la plage… et tu t'es un peu perdu en chemin.</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Quand on ne sait plus, pas de honte : on annonce la situation, puis on demande. <em>pèdi</em> = perdu.
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Bonjou<button class="jm" data-mot="bonjou" type="button" aria-label="Écouter bonjou"></button> ! Mwen pèdi chimen mwen… Koté plaj la yé, souple ?</span></div>
+    <div><span class="a">Man Tine (au téléphone) — Alé tou dwèt, puis pran a goch opwè mache a. Plaj la pa lwen, i douvan pye mango a !</span></div>
+    <div><span class="b">Toi — Mèsi an lo, Man Tine ! Mwen ka vini a pye.</span></div>
+    <div><span class="a">Man Tine — Pa alé lonmen ! Si ou wè legliz la, té ale twò lwen — tounen dèyè !</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> Écoute bien les impératifs qu'elle te lance : <em>Alé …</em>, <em>pran …</em>, <em>tounen …</em> — et la petite interdiction <em>pa alé lonmen</em>.
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="b">Toi — Mwen wè pye mango a douvan mwen ! Plaj la sé a dwèt ?</span></div>
+    <div><span class="a">Man Tine — Jis la-a ! A dwèt ti chimen an, é ou fèt ! Mwen ni ji frè pou nou.</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> guide un ami imaginaire jusqu'à ta maison en 3 ordres modèles : <em>Alé ……</em> · <em>Pran …… opwè ……</em> · <em>Pa alé lonmen !</em> — et ajoute la distance : <em>i lwen</em> ou <em>i pa lwen</em>.</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ACTIVE ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. Répétition à voix haute</h3>
+  <p>Dis chaque phrase 3 fois (lentement → normalement → naturellement) :</p>
+  <ol>
+    <li>Koté plaj la yé ?</li>
+    <li>Alé tou dwèt !</li>
+    <li>Pran a goch opwè mache a.</li>
+    <li>Tounen a dwèt !</li>
+    <li>Plaj la pa lwen.</li>
+    <li>Mwen pèdi chimen mwen !</li>
+  </ol>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à reconstruire</h3>
+  <p>Remets les mots dans le bon ordre, puis dis-les à voix haute :</p>
+  <p>1. Koté / la / plaj / a yé / ? → <span class="say">………………</span></p>
+  <p>2. tou / Alé / dwèt / ! → <span class="say">………………</span></p>
+  <p>3. opwè / Pran / a goch / a / mache / . → <span class="say">………………</span></p>
+  <p>4. pèdi / Mwen / mwen / chimen / ! → <span class="say">………………</span></p>
+  <p style="font-size:.88rem;color:#7d5c66;margin-bottom:0">
+    Réponses : 1. Koté plaj la yé ? · 2. Alé tou dwèt ! · 3. Pran a goch opwè mache a. · 4. Mwen pèdi chimen mwen !
+  </p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>Complète sans regarder le cours si possible :</p>
+  <p>1. À droite → <span class="say">………</span></p>
+  <p>2. Tout droit → <span class="say">tou ………</span></p>
+  <p>3. Près du marché → <span class="say">………</span> mache a</p>
+  <p>4. Tourne à droite ! → <span class="say">………</span> a dwèt !</p>
+  <p>5. Ne va pas plus loin ! → <span class="say">………</span> alé lonmen !</p>
+  <p>6. À pied ou en taxi ? → <span class="say">A ………</span> ou an <span class="say">………</span> ?</p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS & RÉVISION ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Demander un lieu : <em>Koté … ?</em> et <em>Ki jan pou ale a … ?</em></li>
+    <li>Comprendre et donner les directions : <em>a dwèt</em>, <em>a goch</em>, <em>tou dwèt</em></li>
+    <li>Situer : <em>opwè</em> (près de), <em>lwen</em> (loin), <em>douvan</em>, <em>dèyè</em></li>
+    <li>Donner un ordre avec le seul impératif : <em>Alé !</em> · <em>Tounen !</em></li>
+    <li>Interdire avec <em>pa</em> : <em>Pa alé lonmen !</em></li>
+    <li>Dire comment tu te déplaces : <em>a pye</em> · <em>an machin</em> · <em>an taksi</em></li>
+    <li>Annoncer que tu es perdu : <em>Mwen pèdi chimen mwen !</em></li>
+  </ul>
+
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  Koté plaj la ? · Alé tou dwèt ! · Pran a goch / a dwèt · opwè / lwen · Pa alé lonmen ! · Mwen pèdi chimen mwen !</p>
+</div>
+
+<footer>
+  Leçon 9 terminée ? Tiboug, chimen an sé douvan ou !
+
+  Prochaine étape : la <strong>leçon 10</strong> — Man Tine fait la fête, et tu es invité. Amène ton sourire, on dansera an kreyol.
+
+  Chak pa, sé on bel vwayaj. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"« Koté » sert à demander…", c:["l'heure","un lieu / une direction","le prix"], a:1, why:"Koté plaj la ? = où est la plage ? (les questions de la leçon 7 continuent de servir !)"},
+  {q:"« Alé tou dwèt ! » veut dire…", c:["va tout droit","tourne à droite","revenez demain"], a:0, why:"Tou dwèt = tout droit. Attention au piège : a dwèt (à droite) et tou dwèt ne se ressemblent que sur le papier !"},
+  {q:"« Pran a goch opwè mache a. » : tu dois prendre à…", c:["droite, loin du marché","gauche, près du marché","gauche, derrière le marché"], a:1, why:"A goch = à gauche, opwè = près de : deux mots de la leçon dans une seule instruction."},
+  {q:"Pour dire « va ! » en créole, on utilise…", c:["le verbe seul : Alé !","kay alé !","té alé !"], a:0, why:"L'impératif n'a pas de marqueur : Alé ! Pran ! Tounen ! Kay annonce le futur, té le passé."},
+  {q:"« Mwen pèdi chimen mwen ! » signifie…", c:["j'ai trouvé mon chemin","je suis perdu","j'aime marcher"], a:1, why:"Pèdi = perdu. La phrase magique quand on ne trouve plus — elle déclenche toujours de l'aide !"},
+  {q:"« I pa lwen » : la plage est…", c:["très loin","proche","fermée"], a:1, why:"Lwen = loin, pa lwen = pas loin → proche. La négation pa fait tout le travail."}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===6 ? ' — Parfait ! Chimen an sé douvan ou, alé douvan !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('09',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/mots.js"></script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>

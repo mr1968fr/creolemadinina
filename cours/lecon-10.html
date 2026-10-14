@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leçon 10 — Fè la fèt ! Inviter et faire la fête · Créole Madinina</title>
+<style>
+:root{--hibis:#c2185b;--lagon:#0097a7;--madras:#f9a825;--feuille:#2e7d32;--sable:#fff8f0;--ink:#3a222c;--card:#fff;--line:#f0dfd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sable);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.page{max-width:880px;margin:auto;padding:0 18px 70px}
+.top{padding:18px 2px}
+a.retour{text-decoration:none;color:var(--hibis);font-weight:800}
+.hero{margin:6px 0 22px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#c2185b,#ec407a);padding:28px 26px}
+.hero .kicker{font:800 .75rem system-ui;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.hero h1{margin:.25em 0 .25em;font-size:clamp(1.55rem,4vw,2.15rem)}
+.hero p{margin:.2em 0 0;opacity:.95}
+.progress{display:flex;gap:6px;margin:18px 0 8px;flex-wrap:wrap}
+.step{flex:1;min-width:70px;text-align:center;padding:7px 4px;border-radius:10px;font-size:.78rem;font-weight:700;background:#f8e8ee;color:#8c4a63}
+.step.active{background:var(--hibis);color:#fff}
+.step.done{background:#e4f2e5;color:var(--feuille)}
+h2{font-size:1.22rem;margin:32px 0 12px;border-left:5px solid var(--hibis);padding-left:12px}
+h3{font-size:1.05rem;margin:18px 0 10px;color:var(--hibis)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 4px 12px #7b32470f;margin-bottom:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 6px;border-bottom:1px dotted var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.cr{font-weight:800;color:var(--hibis);width:40%}
+td.fr{color:#6d4f58;font-size:.93rem}
+.note{background:#e0f2f5;border-left:5px solid var(--lagon);border-radius:12px;padding:14px 18px;margin:14px 0}
+.note-warning{background:#fff8e6;border-left:5px solid var(--madras);border-radius:12px;padding:14px 18px;margin:14px 0}
+.aventure{background:linear-gradient(135deg,#fff0f5,#e8f7f9);border:2px dashed var(--hibis);border-radius:18px;padding:20px;margin:20px 0}
+.aventure h3{margin-top:0;color:var(--hibis)}
+.indice{background:#fff;border-radius:12px;padding:12px 16px;margin:10px 0;border-left:4px solid var(--madras);font-size:.95rem}
+.dialogue{font-family:Georgia,serif;font-size:1.06rem;line-height:2}
+.dialogue .a{color:var(--hibis);font-weight:800}
+.dialogue .b{color:var(--lagon);font-weight:800}
+.say{background:#f6eef0;border-radius:8px;padding:1px 5px}
+.exo{background:#f9f5f6;border-radius:14px;padding:16px 18px;margin:12px 0}
+.acquis{background:#e8f5e9;border-radius:14px;padding:16px 18px;margin:20px 0;border:1px solid #c8e6c9}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.q h4{margin:0 0 10px;font-size:1rem}
+.choix{display:flex;flex-direction:column;gap:8px}
+.choix button{text-align:left;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fffdf9;font:inherit;cursor:pointer}
+.choix button:hover{border-color:var(--lagon)}
+.choix button.bien{background:#e4f2e5;border-color:var(--feuille);font-weight:800}
+.choix button.rate{background:#fde9e2;border-color:#d84315}
+.fb{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.fb.ok{color:var(--feuille);font-weight:700}
+.fb.ko{color:#d84315;font-weight:700}
+.score{background:#fff6dd;border:1px solid var(--madras);border-radius:14px;padding:16px 20px;font-size:1.05rem;font-weight:800;display:none;margin-top:6px}
+button.big{margin-top:14px;padding:11px 22px;border-radius:12px;border:0;background:var(--hibis);color:#fff;font-weight:800;cursor:pointer}
+footer{margin-top:40px;text-align:center;color:#a98b93;font-size:.87rem}
+.pill{display:inline-block;background:var(--hibis);color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="top" style="display:flex;justify-content:space-between;align-items:center"><a class="retour" href="index.html">🌺 ← Les cours</a><span id="chipP"></span></div>
+
+<header class="hero">
+  <div class="kicker">Leçon 10 · Progression</div>
+  <h1>Fè la fèt ! — Inviter et faire la fête</h1>
+  <p>Une invitation, ça ne se refuse pas : avec anvi et pé, tu acceptes, tu proposes, tu remercies. Et à Madinina, une fête sans gwoka ni danse, ce n'est pas une fête — chak jou sé on don !</p>
+</header>
+
+<!-- BARRE DE PROGRESSION -->
+<div class="progress">
+  <div class="step active">1. Cours</div>
+  <div class="step">2. Aventure</div>
+  <div class="step">3. Mémorisation</div>
+  <div class="step">4. Quiz</div>
+  <div class="step">5. Acquis</div>
+</div>
+
+<!-- ========== 1. COURS DE RÉFÉRENCE ========== -->
+<h2><span class="pill">1</span> Cours de référence</h2>
+
+<h3>Inviter et répondre</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">fè la fèt</td><td class="fr">faire la fête — <em>Nou kay fè la fèt sanmdi swè !</em> = on fait la fête samedi soir !</td></tr>
+  <tr><td class="cr">anivèsè</td><td class="fr">anniversaire — <em>Sé anivèsè tifi ya !</em> = c'est l'anniversaire de la petite !</td></tr>
+  <tr><td class="cr">kado</td><td class="fr">cadeau — <em>Mwen ni on kado pou ou.</em> = j'ai un cadeau pour toi.</td></tr>
+  <tr><td class="cr">Alò vini !</td><td class="fr">viens donc ! — <em>Alò vini o fèt sa a, souple ?</em> = viens à cette fête, souple ?</td></tr>
+  <tr><td class="cr">Mwen kay la.</td><td class="fr">je serai là / j'y serai — la réponse qui fait plaisir !</td></tr>
+</table>
+</div>
+
+<h3>Deux grands verbes : anvi « vouloir » et pé « pouvoir »</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">anvi + verbe</td><td class="fr">avoir envie de, vouloir — <em>Mwen anvi danse !</em> = j'ai envie de danser !</td></tr>
+  <tr><td class="cr">anvi + nom</td><td class="fr">avoir envie de quelque chose — <em>Mwen anvi ji frè.</em> = j'ai envie de jus frais.</td></tr>
+  <tr><td class="cr">pé + verbe</td><td class="fr">pouvoir, être capable — <em>Mwen pé vini sanmdi.</em> = je peux venir samedi.</td></tr>
+  <tr><td class="cr">pa pé</td><td class="fr">ne pas pouvoir — <em>Mwen pa pé vini, mwen malad.</em> = je ne peux pas venir, je suis malade (rappel leçon 8).</td></tr>
+</table>
+</div>
+
+<h3>Le cœur de la fête</h3>
+<div class="box">
+<table>
+  <tr><td class="cr">mizik</td><td class="fr">musique — <em>Mizik-a bel an lo !</em> = la musique est très belle !</td></tr>
+  <tr><td class="cr">gwoka</td><td class="fr">le tambour traditionnel — <em>Gwoka a ka sonné !</em></td></tr>
+  <tr><td class="cr">bèlè</td><td class="fr">la danse et le chant traditionnels — <em>I ka danse bèlè.</em></td></tr>
+  <tr><td class="cr">chante / danse</td><td class="fr">chanter / danser — <em>Nou ka chante an kreyol<button class="jm" data-mot="kreyol" type="button" aria-label="Écouter kreyol"></button>.</em></td></tr>
+  <tr><td class="cr">wob madras<button class="jm" data-mot="madras" type="button" aria-label="Écouter madras"></button></td><td class="fr">la robe madras — <em>Wob madras la sé pou fèt yo.</em> = la robe madras est pour les fêtes.</td></tr>
+</table>
+</div>
+
+<div class="note-warning">
+  <strong>Point de grammaire important — anvi et pé se posent juste avant le verbe :</strong>
+
+  Comme té et kay (leçon 8), ils n'ont besoin de rien d'autre : <em>Mwen <b>anvi</b> manjé.</em> · <em>Ou <b>pé</b> chante ?</em>
+
+  Traduisez : <em>Nou anvi fè la fèt.</em> = on a envie de faire la fête. · <em>Zot pé vini ?</em> = vous pouvez venir ?
+</div>
+
+<div class="note">
+  <strong>Petit mot de Man Tine :</strong> quand on t'invite, on ne demande jamais ce que tu apporteras — la maison donne tout. Mais si tu insiste, propose : <em>Sa mwen ka pote ?</em> = qu'est-ce que je peux apporter ? Elle répondra : <em>Sèl souri'w !</em> = juste ton sourire !
+</div>
+
+<div class="note">
+  <strong>Ti mot culturel :</strong> le <em>gwoka</em> est le grand tambour de Guadeloupe et des Antilles : le joueur répond aux danseurs. La <em>bèlè</em>, c'est chant + danse ensemble, très vivant à Madinina. Aux fêtes de famille, on entend aussi la <em>biguine</em>, la danse des grands-parents.
+</div>
+
+<!-- ========== 2. AVENTURE INTERACTIVE ========== -->
+<h2><span class="pill">2</span> L'aventure avec Man Tine</h2>
+
+<div class="aventure">
+  <h3>🌺 Situation : L'invitation de Man Tine</h3>
+  <p>La plage t'a réconcilié avec les impératifs… et ce soir-là, Man Tine a une grande nouvelle : sa petite-fille fête son anniversaire samedi. Tu es invité, évidemment !</p>
+
+  <div class="indice">
+    <strong>Indice 1 :</strong> Écoute bien le couple <em>anvi</em> (l'envie) et <em>pé</em> (la possibilité) — ils volent toute la scène.
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="a">Man Tine — Sanmdi swè, sé anivèsè tifi kamwen. Nou kay fè la fèt lakay mwen ! Alò vini a dé lè, souple ?</span></div>
+    <div><span class="b">Toi — Mèsi an lo ! Mwen anvi vini é mwen pé vini. Sa mwen ka pote ?</span></div>
+    <div><span class="a">Man Tine — Sèl souri'w ! Mwen kay ni bèl manjé, mizik kreyol, é gwoka a kay sonné.</span></div>
+    <div><span class="b">Toi — Mwen kay la ! Mwen anvi aprann danse bèlè é tou.</span></div>
+    <div><span class="a">Man Tine — Mesye-dam, i kay fè bèlè ! Amenn zanzil-la, nou kay ri an lo.</span></div>
+  </div>
+
+  <div class="indice">
+    <strong>Indice 2 :</strong> <em>a dé lè</em> = à deux heures (leçon 3 refait surface !) · <em>kamwen</em> = à moi (tifi kamwen = ma petite-fille, rappel famille leçon 2).
+  </div>
+
+  <div class="box dialogue">
+    <div><span class="a">Man Tine — É pa bliye wob madras la ! Fèt san wob madras, sé pa on fèt.</span></div>
+    <div><span class="b">Toi — Byen kon sa ! Sanmdi a, a dé lè, mwen kay la !</span></div>
+  </div>
+
+  <p style="margin-bottom:0"><strong>Activité :</strong> rédige TA propre invitation en 3 phrases : <em>…… swè, nou kay fè la fèt !</em> · <em>Mwen kay ni …… é ……</em> · <em>Alò vini ! Zot pé vini ?</em> — puis une réponse polie avec <em>anvi</em> et <em>pé</em>.</p>
+</div>
+
+<!-- ========== 3. MÉMORISATION ACTIVE ========== -->
+<h2><span class="pill">3</span> Mémorisation active</h2>
+
+<div class="exo">
+  <h3>A. Répétition à voix haute</h3>
+  <p>Dis chaque phrase 3 fois (lentement → normalement → naturellement) :</p>
+  <ol>
+    <li>Nou kay fè la fèt sanmdi swè !</li>
+    <li>Alò vini, souple ?</li>
+    <li>Mwen anvi danse !</li>
+    <li>Mwen pé vini.</li>
+    <li>Sa mwen ka pote ?</li>
+    <li>Mwen kay la !</li>
+  </ol>
+</div>
+
+<div class="exo">
+  <h3>B. Phrases à reconstruire</h3>
+  <p>Remets les mots dans le bon ordre, puis dis-les à voix haute :</p>
+  <p>1. la / fè / Nou / fèt / sanmdi / swè / kay / ! → <span class="say">………………</span></p>
+  <p>2. danse / Mwen / anvi / ! → <span class="say">………………</span></p>
+  <p>3. vini / Zot / pé / ? → <span class="say">………………</span></p>
+  <p>4. mwen / Sa / ka pote / ? → <span class="say">………………</span></p>
+  <p style="font-size:.88rem;color:#7d5c66;margin-bottom:0">
+    Réponses : 1. Nou kay fè la fèt sanmdi swè ! · 2. Mwen anvi danse ! · 3. Zot pé vini ? · 4. Sa mwen ka pote ?
+  </p>
+</div>
+
+<div class="exo">
+  <h3>C. Exercice à compléter</h3>
+  <p>Complète sans regarder le cours si possible :</p>
+  <p>1. Faire la fête → <span class="say">………</span> la fèt</p>
+  <p>2. Cadeau → <span class="say">………</span></p>
+  <p>3. J'ai envie de chanter → Mwen <span class="say">………</span> chante</p>
+  <p>4. Tu peux venir ? → Ou <span class="say">………</span> vini ?</p>
+  <p>5. Je ne peux pas, je suis malade → Mwen <span class="say">………</span> pé, mwen malad</p>
+  <p>6. Le tambour traditionnel → <span class="say">………</span></p>
+</div>
+
+<!-- ========== 4. QUIZ ========== -->
+<h2><span class="pill">4</span> Quiz avec explications</h2>
+<div id="quiz"></div>
+<div class="score" id="score"></div>
+<button class="big" id="reco" style="display:none" onclick="location.reload()">🔄 Recommencer le quiz</button>
+
+<!-- ========== 5. ACQUIS & RÉVISION ========== -->
+<h2><span class="pill">5</span> Ce que tu as acquis</h2>
+<div class="acquis">
+  <p><strong>À la fin de cette leçon, tu sais :</strong></p>
+  <ul>
+    <li>Inviter : <em>Nou kay fè la fèt !</em> · <em>Alò vini !</em></li>
+    <li>Accepter avec le sourire : <em>Mwen kay la !</em></li>
+    <li>Dire tes envies avec <em>anvi</em> : <em>Mwen anvi danse !</em></li>
+    <li>Dire ce qui est possible avec <em>pé</em> : <em>Mwen pé vini.</em> · <em>Mwen pa pé, mwen malad.</em></li>
+    <li>Proposer ton aide : <em>Sa mwen ka pote ?</em></li>
+    <li>Nommer le cœur de la fête : <em>mizik</em> · <em>gwoka</em> · <em>bèlè</em> · <em>wob madras</em> · <em>kado</em></li>
+    <li>Te souvenir que <em>fèt</em> a deux familles : la <b>fête</b>, et le « fait » de <em>konman sa té fèt</em> (leçon 8) !</li>
+  </ul>
+
+  <p style="margin-bottom:0"><strong>Expressions à revoir demain :</strong>
+
+  Nou kay fè la fèt ! · Alò vini ! · Mwen anvi … · Mwen pé … · Sa mwen ka pote ? · Mwen kay la !</p>
+</div>
+
+<footer>
+  Leçon 10 terminée ? Mesye-dam, dis leçons té sétoub — sé on bèl vwayaj fini !
+
+  La suite de l'aventure : les rubriques de l'accueil — expressions & proverbes, flashcards, conjugaison — parfaites pour faire vivre tout ça chaque jour.
+
+  Fèt san wob madras, sé pa on fèt ; jou san kreyol, sé pa on jou. 🌺
+</footer>
+</div>
+
+<script>
+var Q = [
+  {q:"« Nou kay fè la fèt sanmdi swè ! » veut dire…", c:["on va dormir samedi soir","on fait la fête samedi soir","on travaille samedi"], a:1, why:"Fè fèt = faire la fête ; kay annonce le futur (leçon 8, toujours elle !)."},
+  {q:"« Mwen anvi danse » signifie…", c:["je peux danser","j'ai envie de danser","j'ai appris à danser"], a:1, why:"Anvi = envie / vouloir. Pour la possibilité, c'est pé : mwen pé danse = je peux danser."},
+  {q:"« Mwen pa pé vini, mwen malad. » : la personne…", c:["viendra quand même","ne peut pas venir (elle est malade)","a envie de venir"], a:1, why:"Pa pé = ne pas pouvoir, et malad explique pourquoi — deux mots déjà croisés à la leçon 8."},
+  {q:"« Alò vini ! » sert à…", c:["dire au revoir","inviter quelqu'un (« viens donc ! »)","demander son chemin"], a:1, why:"C'est l'invitation créole par excellence — chaleureuse et impérative à la fois."},
+  {q:"« Sa mwen ka pote ? » on le dit pour…", c:["négocier au marché","proposer d'apporter quelque chose","porter plainte"], a:1, why:"La phrase toute faite de l'invité poli ; la réponse typique : Sèl souri'w ! (juste ton sourire !)"},
+  {q:"Le « gwoka », c'est…", c:["un plat au poisson","le tambour traditionnel","la robe madras"], a:1, why:"Le grand tambour qui rythme la fête ; la bèlè, elle, mêle chant et danse."}
+];
+
+var rep = new Array(Q.length).fill(-1);
+
+function draw(){
+  var h = "";
+  for(var i=0;i<Q.length;i++){
+    h += '<div class="q"><h4>'+(i+1)+'. '+Q[i].q+'</h4><div class="choix">';
+    for(var j=0;j<Q[i].c.length;j++){
+      var cls = "";
+      if(rep[i]>=0){
+        if(j===Q[i].a) cls=" bien";
+        else if(j===rep[i]) cls=" rate";
+      }
+      h += '<button class="'+cls.trim()+'" onclick="ch('+i+','+j+')">'+Q[i].c[j]+'</button>';
+    }
+    h += '</div><div class="fb '+(rep[i]>=0?(rep[i]===Q[i].a?'ok':'ko'):'')+'">';
+    if(rep[i]>=0) h += (rep[i]===Q[i].a?'✓ ':'✗ ')+Q[i].why;
+    h += '</div></div>';
+  }
+  document.getElementById('quiz').innerHTML = h;
+
+  if(rep.indexOf(-1)<0){
+    var s=0; rep.forEach(function(v,i){if(v===Q[i].a)s++});
+    var sc=document.getElementById('score');
+    sc.style.display='block';
+    sc.textContent = '🏁 Score : '+s+' / '+Q.length +
+      (s===6 ? ' — Parfait ! Ou pé fè la fèt sété, mesye-dam !' :
+       (s>=4 ? ' — Byen ! Relis les points importants.' : ' — Recommence, ti pa ti pa.'));
+    document.getElementById('reco').style.display='inline-block';
+    if(window.MADININA)MADININA.scoreLecon('10',s,Q.length);
+  }
+}
+function ch(i,j){ if(rep[i]<0){rep[i]=j; draw();} }
+draw();
+</script>
+<script src="../js/mots.js"></script>
+<script src="../js/profil.js"></script>
+<script>if(window.MADININA)MADININA.puce('#chipP');</script>
+</body>
+</html>
