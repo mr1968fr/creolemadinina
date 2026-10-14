@@ -145,6 +145,8 @@ footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
 .rub-card p{font-size:.84rem;color:var(--muted);margin:0}
 .rub-card .st{display:inline-block;font-size:.7rem;font-weight:850;color:var(--green);background:var(--mint);padding:4px 8px;border-radius:99px;margin-top:10px}
 .rub-card .st.soon{color:#8a7a52;background:#f6efd9}
+.rub-card.soon-card{cursor:default;opacity:.85}
+.rub-card.soon-card:hover{transform:none;border-color:var(--line)}
 @media(max-width:850px){.rub-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.rub-grid{grid-template-columns:1fr}}
 </style>
@@ -232,11 +234,11 @@ footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
       <a class="rub-card" href="conjugaison/"><span class="emoji">⏳</span><h3>Conjugaison</h3><p>Le verbe ne change jamais : ka, té, kay, ké… Les petits marqueurs qui font voyager dans le temps, avec un conjugueur pour t'entraîner.</p><span class="st">✓ Nouveau</span></a>
       <a class="rub-card" href="expressions/"><span class="emoji">💬</span><h3>Expressions & proverbes</h3><p>Les images qui font la richesse de la langue : réflexe de la vie antillaise.</p><span class="st">✓ En ligne</span></a>
       <a class="rub-card" href="flashcards/"><span class="emoji">🃏</span><h3>Flashcards du pays</h3><p>Révise les mots avec des cartes décorées de colibris, hibiscus et plages. Tes réussites sont mémorisées.</p><span class="st">✓ Nouveau</span></a>
-      <a class="rub-card" href="vocabulaire/"><span class="emoji">🌊</span><h3>Vocabulaire</h3><p>Lexiques thématiques : marché, maison, plage, fruits péyi.</p><span class="st soon">à venir</span></a>
-      <a class="rub-card" href="dialogues/"><span class="emoji">🗣️</span><h3>Dialogues</h3><p>Des scènes de la vraie vie, pour entendre le rythme de la langue.</p><span class="st soon">à venir</span></a>
-      <a class="rub-card" href="cuisine/"><span class="emoji">🥘</span><h3>La langue à table</h3><p>Colombo, accras, dombré : le vocabulaire de la cuisine créole.</p><span class="st soon">à venir</span></a>
-      <a class="rub-card" href="chansons/"><span class="emoji">🎶</span><h3>Chansons & contes</h3><p>Zouk, biguine, contes de Compè Lapin : apprendre en fredonnant.</p><span class="st soon">à venir</span></a>
-      <a class="rub-card" href="ile/"><span class="emoji">🏝️</span><h3>Madinina</h3><p>Pourquoi « l'île aux fleurs » ? Noms de lieux, de plantes et de gens.</p><span class="st soon">à venir</span></a>
+      <div class="rub-card soon-card" aria-disabled="true"><span class="emoji">🌊</span><h3>Vocabulaire</h3><p>Lexiques thématiques : marché, maison, plage, fruits péyi.</p><span class="st soon">à venir</span></div>
+      <div class="rub-card soon-card" aria-disabled="true"><span class="emoji">🗣️</span><h3>Dialogues</h3><p>Des scènes de la vraie vie, pour entendre le rythme de la langue.</p><span class="st soon">à venir</span></div>
+      <div class="rub-card soon-card" aria-disabled="true"><span class="emoji">🥘</span><h3>La langue à table</h3><p>Colombo, accras, dombré : le vocabulaire de la cuisine créole.</p><span class="st soon">à venir</span></div>
+      <div class="rub-card soon-card" aria-disabled="true"><span class="emoji">🎶</span><h3>Chansons & contes</h3><p>Zouk, biguine, contes de Compè Lapin : apprendre en fredonnant.</p><span class="st soon">à venir</span></div>
+      <div class="rub-card soon-card" aria-disabled="true"><span class="emoji">🏝️</span><h3>Madinina</h3><p>Pourquoi « l'île aux fleurs » ? Noms de lieux, de plantes et de gens.</p><span class="st soon">à venir</span></div>
     </div>
   </section>
 
