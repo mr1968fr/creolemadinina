@@ -18,9 +18,10 @@ var BANQUE = {
   "matin":    ["matin_1","matin_2"], "midi": ["midi_1"],
   // leçon 6
   "souple":   ["souple_1"],
+  "aswe":     ["aswe_2"],
   // bonus chanson
   "foulard":  ["foulard_2"], "madras": ["madras_2"],
-  "kreyol":   ["kreyol_3","kreyol_4"]
+  "kreyol":   ["kreyol_1","kreyol_2","kreyol_4"]
 };
 
 var CHEMIN = null; /* calculé à la première utilisation */
