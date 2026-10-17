@@ -21,7 +21,11 @@ var BANQUE = {
   "aswe":     ["aswe_2"],
   // bonus chanson
   "foulard":  ["foulard_2"], "madras": ["madras_2"],
-  "kreyol":   ["kreyol_1","kreyol_2","kreyol_4"]
+  "kreyol":   ["kreyol_1","kreyol_2","kreyol_4"],
+  // vague 4 — episodes radio cibles (selection ecoutee du 18/10/2026)
+  "lendi":    ["lendi_1"], "dimanch": ["dimanch_1"],
+  "twa":      ["twa_1"], "sis": ["sis_1"], "dis": ["dis_1"],
+  "soley":    ["soley_1","soley_2"], "cho": ["cho_1"]
 };
 
 var CHEMIN = null; /* calculé à la première utilisation */
