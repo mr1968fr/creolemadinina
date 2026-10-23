@@ -359,7 +359,7 @@ footer p{max-width:750px;margin:6px auto;color:#c7d8ce;font-size:.9rem}
       $("checkChoice").addEventListener("click",()=>{
         state.attempts[1]++;
         const fb=$("choiceFeedback");
-        if(selectedChoice==="good"){fb.innerHTML="<div class='feedback'><strong>Wi ! Bien joué ! 🌺</strong>« Mwen byen, mèsi » est ici la réponse attendue : « Je vais bien, merci. » Tu peux ensuite retourner la question, selon le contexte.</div>";completeCurrent("Ou fè sa byen ! Tu as choisi une réponse adaptée. « Ou fè sa byen » est un exemple à faire valider avant diffusion.");}
+        if(selectedChoice==="good"){fb.innerHTML="<div class='feedback'><strong>Wi ! Bien joué ! 🌺</strong>« Mwen byen, mèsi » est ici la réponse attendue : « Je vais bien, merci. » Tu peux ensuite retourner la question, selon le contexte.</div>";completeCurrent("Ou fè sa byen ! Tu as choisi une réponse adaptée. « Ou fè sa byen » veut dire « tu as bien fait ça » : la forme est validée, et c'est exactement ce que tu viens de faire.");}
         else if(!selectedChoice){fb.innerHTML="<div class='feedback warn'><strong>Prends ton temps.</strong>Choisis une proposition avant de vérifier. Tu peux aussi me demander un indice.</div>";}
         else {fb.innerHTML="<div class='feedback warn'><strong>Pas tout à fait — c'est normal.</strong>Cette expression ne répond pas directement à la question. Relis les trois propositions et cherche celle qui exprime comment tu vas.</div>";setCompanion("Tu n'as rien perdu. Ici, on cherche une réponse qui parle de ton état, pas un au revoir. Essaie encore.");}
         saveState();
