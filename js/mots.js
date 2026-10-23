@@ -10,7 +10,7 @@ var BANQUE = {
   "bonjou":   ["bonjou_1","bonjou_2","bonjou_3"],
   "sa-ou-fe": ["sa-ou-fe_2","sa-ou-fe_4"],
   "merci":    ["merci_1","merci_2"],
-  "bonswè":  ["bonswè_1"],
+  "bonswè":   ["bonswè_1"],
   "parle":    ["parle_2","parle_3"],
   // leçon 3
   "san":      ["san_1","san_2","san_4"],
