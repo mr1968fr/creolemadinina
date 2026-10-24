@@ -213,21 +213,44 @@ function suCartesToutes(){
 function felicitations(){
   alert("Bravo ! Ou konnet tout kat la yo !\nTu connais toutes les cartes de ce paquet. Ti pa ti pa, zwazo ka fè nich a li 🌺");
 }
-var CARDSON={"bonjou":"bonjou","sa ou fè":"sa-ou-fe","mwen byen, mèsi":"merci","mèsi":"merci"};
-function normSon(s){return s.toLowerCase().replace(/[!?.,;:]/g,"").trim();}
+var CARDSON={
+  /* Correspondance carte -> mot de la banque (cle audio).
+     Les cles sont les NOMS DE CARTES normalises : meme regle que le site
+     (minuscules, accents retires, apostrophes supprimees, tirets).
+     Ecrit a la main : une carte sans extrait reste sans correspondance. */
+  "bonjou":          "bonjou",    /* Bonjou !         -> 3 voix */
+  "bonswe":          "bonswè",    /* Bonswè !         -> 1 voix (extrait a venir) */
+  "sa-ou-fe":        "sa-ou-fe",  /* Sa ou fè ?       -> 2 voix */
+  "mwen-byen-mesi":  "merci",     /* Mwen byen, mèsi. -> 2 voix */
+};
+function normSon(s){
+  /* Regle de nommage du site : minuscules, accents retires, apostrophes
+     supprimees, hors a-z0-9 devient un tiret, tirets extremes retires.
+     Ex. « Sa ou fè ? » -> « sa-ou-fe » ; « Mwen byen, mèsi. » -> « mwen-byen-mesi ». */
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+          .replace(/[\u2019']/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+}
 function ecouter(){
   var c=CARDS[ordre[idx]];
-  /* priorité : vraie voix enregistrée (banque de mots) si elle existe */
-  if(window.MADMOTS && CARDSON[normSon(c.cr)] && MADMOTS.jouerMot(CARDSON[normSon(c.cr)])===true){
-    var hint=document.getElementById("sonHint");if(hint)hint.textContent="🎙 vraie voix (radio)";
-    return;
+  var hint=document.getElementById("sonHint");
+  /* 1. Extrait authentique (banque de mots) : prioritaire */
+  if(window.MADMOTS && MADMOTS.BANQUE){
+    var cle = CARDSON[normSon(c.cr)];
+    if(cle && MADMOTS.BANQUE[cle] && MADMOTS.jouerMot(cle)===true){
+      var n = MADMOTS.BANQUE[cle].length;
+      if(hint) hint.textContent="🎙 Extrait authentique — "+cle+(n>1?" ("+n+" voix)":"");
+      return;
+    }
   }
-  var hint=document.getElementById("sonHint");if(hint)hint.textContent="🤖 voix de l'appareil";
+  /* 2. Repli : synthese vocale de l'appareil : ce n'est PAS une voix martiniquaise */
+  if(hint) hint.textContent="🤖 Voix de l'appareil — pas une voix martiniquaise authentique";
   if(!("speechSynthesis" in window))return;
   var u=new SpeechSynthesisUtterance(c.cr);
   u.lang="fr-FR";u.rate=.8;
-  window.speechSynthesis.cancel();window.speechSynthesis.speak(u);
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
 }
+
 function raz(){
   su={};
   try{localStorage.setItem(KEY,"{}");}catch(e){}
